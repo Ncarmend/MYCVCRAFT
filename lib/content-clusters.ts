@@ -118,7 +118,6 @@ const ARTICLE_CLUSTER: Record<string, ClusterId> = {
   "forem-actiris-vdab-quel-organisme-choisir": "job-search",
   "agences-interim-recrutement-belgique": "job-search",
   "chomage-belgique-2026-taux-statistiques-mesures": "job-search",
-  "combien-chomeurs-belgique-2026": "job-search",
   "sites-emploi-france-guide": "job-search",
   "inscription-france-travail-guide": "job-search",
   "apec-ou-france-travail": "job-search",
@@ -161,6 +160,17 @@ export function getArticleCluster(article: Article): ClusterId {
 
 export function getArticleCta(article: Article): CtaCopy {
   const key = CTA_OVERRIDE[article.slug] ?? CLUSTERS[getArticleCluster(article)].cta;
+  return CTAS[key][(article.lang ?? "en") as Lang];
+}
+
+/**
+ * Early CTA shown right after the intro. It points to the job-matching tool page,
+ * unless the closing CTA already does — then it offers the free CV builder instead,
+ * so the two CTAs never repeat each other.
+ */
+export function getArticleInlineCta(article: Article): CtaCopy {
+  const closing = CTA_OVERRIDE[article.slug] ?? CLUSTERS[getArticleCluster(article)].cta;
+  const key: CtaKey = closing === "match" ? "build" : "match";
   return CTAS[key][(article.lang ?? "en") as Lang];
 }
 

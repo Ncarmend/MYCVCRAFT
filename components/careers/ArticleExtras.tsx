@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, ListChecks } from "lucide-react";
 import type { Article } from "@/lib/articles";
-import { getArticleCta, getArticlePillar } from "@/lib/content-clusters";
+import { getArticleCta, getArticleInlineCta, getArticlePillar } from "@/lib/content-clusters";
 import { FAQSection } from "@/components/landing/FAQSection";
 
 type Lang = "en" | "fr" | "nl";
@@ -56,6 +56,26 @@ export function ArticleFaq({ article, lang }: { article: Article; lang: Lang }) 
         className="bg-white"
       />
     </div>
+  );
+}
+
+/** Compact CTA shown right after the intro, so readers see the tool before scrolling. */
+export function ArticleInlineCta({ article }: { article: Article }) {
+  const cta = getArticleInlineCta(article);
+  return (
+    <aside className="mb-10 flex flex-col gap-3 rounded-xl bg-emerald-50 px-5 py-4 ring-1 ring-emerald-200 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p className="text-sm font-bold text-slate-900">{cta.heading}</p>
+        <p className="mt-1 text-xs leading-relaxed text-slate-600">{cta.body}</p>
+      </div>
+      <Link
+        href={cta.href}
+        className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-emerald-800"
+      >
+        {cta.button}
+        <ArrowRight className="h-4 w-4" />
+      </Link>
+    </aside>
   );
 }
 

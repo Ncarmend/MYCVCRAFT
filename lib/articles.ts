@@ -1141,7 +1141,7 @@ export const articles: Article[] = [
   {
     slug: "onem-demarches-demandeurs-emploi-belgique",
     title: "ONEM : Quelles Démarches pour les Demandeurs d'Emploi en Belgique ?",
-    seoTitle: "ONEM : les démarches des demandeurs d'emploi",
+    seoTitle: "ONEM 2026 : démarches, allocations et réforme",
     description: "Le rôle de l'ONEM, les démarches à connaître pour percevoir des allocations de chômage, et les changements introduits par la réforme entrée en vigueur en mars 2026.",
     category: "OrganismesEmploi",
     lang: "fr",
@@ -1183,8 +1183,8 @@ export const articles: Article[] = [
   {
     slug: "forem-actiris-vdab-quel-organisme-choisir",
     title: "Le Forem, Actiris ou VDAB : Quel Service Choisir pour votre Recherche d'Emploi ?",
-    seoTitle: "Forem, Actiris ou VDAB : quel organisme choisir ?",
-    description: "Trois régions, trois services publics de l'emploi : comment savoir lequel vous concerne, et comment les utiliser si vous cherchez un emploi hors de votre région.",
+    seoTitle: "Forem, Actiris ou VDAB : lequel choisir en 2026 ?",
+    description: "Bruxelles, Wallonie ou Flandre : voyez en 1 minute quel service de l'emploi vous concerne, comment vous inscrire et comment chercher un job dans une autre région.",
     category: "OrganismesEmploi",
     lang: "fr",
     publishedAt: "2026-09-05",
@@ -1271,16 +1271,16 @@ export const articles: Article[] = [
   {
     slug: "chomage-belgique-2026-taux-statistiques-mesures",
     title: "Chômage en Belgique en 2026 : Taux de Chômage, Statistiques et Mesures Gouvernementales",
-    seoTitle: "Chômage en Belgique 2026 : taux et statistiques",
-    description: "Taux de chômage BIT, nombre de chômeurs indemnisés, réforme de l'assurance chômage : les chiffres officiels de Statbel et de l'ONEM, expliqués et mis à jour.",
+    seoTitle: "Chômage en Belgique 2026 : nombre de chômeurs et taux",
+    description: "Combien de chômeurs en Belgique en 2026 ? 211 973 indemnisés (ONEM, mai) et un taux BIT de 6,1 % (Statbel, T2) : les chiffres officiels expliqués.",
     category: "ChomageBelgique",
     lang: "fr",
     publishedAt: "2026-09-10",
-    updatedAt: "2026-09-18",
-    readingTime: 12,
+    updatedAt: "2026-12-01",
+    readingTime: 14,
     featured: true,
-    tags: ["chômage Belgique 2026", "taux de chômage Belgique", "ONEM", "Statbel", "réforme chômage 2026", "statistiques chômage"],
-    intro: "En résumé : au deuxième trimestre 2026, le taux de chômage BIT (Statbel) s'élève à 6,1% en Belgique — 4,0% en Flandre, 8,0% en Wallonie et 12,7% à Bruxelles. Ce taux ne doit pas être confondu avec le nombre de personnes effectivement indemnisées par l'ONEM : 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026, en baisse de 25% sur un an, principalement en raison de la réforme de l'assurance chômage entrée en vigueur le 1ᵉʳ mars 2026, qui limite désormais la durée des allocations dans le temps.\n\nCet article est traité comme un article de référence : il présente uniquement des données publiées par des sources officielles (Statbel, ONEM), avec la date exacte de chaque chiffre. Il est mis à jour au fil des publications statistiques. Dernière mise à jour : 18 septembre 2026.",
+    tags: ["chômage Belgique 2026", "nombre de chômeurs Belgique", "combien de chômeurs Belgique", "taux de chômage Belgique", "ONEM", "Statbel", "réforme chômage 2026", "statistiques chômage"],
+    intro: "En résumé : au deuxième trimestre 2026, le taux de chômage BIT (Statbel) s'élève à 6,1% en Belgique — 4,0% en Flandre, 8,0% en Wallonie et 12,7% à Bruxelles. Ce taux ne doit pas être confondu avec le nombre de personnes effectivement indemnisées par l'ONEM : 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026, en baisse de 25% sur un an, principalement en raison de la réforme de l'assurance chômage entrée en vigueur le 1ᵉʳ mars 2026, qui limite désormais la durée des allocations dans le temps.\n\nCet article est traité comme un article de référence : il présente uniquement des données publiées par des sources officielles (Statbel, ONEM), avec la date exacte de chaque chiffre. Il est mis à jour au fil des publications statistiques. Chiffres à jour au 18 septembre 2026.",
     sections: [
       {
         heading: "Le taux de chômage en Belgique (Statbel, 2ᵉ trimestre 2026)",
@@ -1302,6 +1302,20 @@ export const articles: Article[] = [
 <li><strong>Bruxelles :</strong> 35 449 personnes (-42,3% sur un an)</li>
 </ul>
 <p>À cela s'ajoutent 7 519 chômeurs complets indemnisés non-demandeurs d'emploi (personnes dispensées de recherche active, par exemple pour raisons d'âge ou de situation spécifique). Sur la durée du chômage, l'ONEM indique qu'en mai 2026, 54,1% des CCI-DE étaient au chômage depuis moins d'un an, 20,2% entre un et deux ans, et 25,7% depuis deux ans ou plus.</p>`,
+      },
+      {
+        heading: "Combien y a-t-il de chômeurs en Belgique en 2026 ?",
+        body: `<p>Il n'existe pas un seul chiffre du « nombre de chômeurs en Belgique », car deux définitions officielles coexistent. Selon la définition retenue, la réponse en 2026 est :</p>
+<ul>
+<li><strong>Environ 332 000 personnes</strong> sans emploi au sens du BIT (15 ans et plus) au deuxième trimestre 2026, selon <a href="https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage" target="_blank" rel="noopener noreferrer">Statbel</a>.</li>
+<li><strong>211 973 chômeurs complets indemnisés</strong> demandeurs d'emploi en mai 2026, selon l'<a href="https://www.onem.be/statistiques" target="_blank" rel="noopener noreferrer">ONEM</a>.</li>
+</ul>
+<p>Côté ONEM, la baisse s'est accélérée au fil de l'année :</p>
+<ul>
+<li><strong>Mars 2026 :</strong> 242 668 personnes (-19,7% par rapport à mars 2025, soit 59 430 personnes de moins)</li>
+<li><strong>Mai 2026 :</strong> 211 973 personnes (-25,0% par rapport à mai 2025, soit 70 814 personnes de moins)</li>
+</ul>
+<p>Ni Statbel ni l'ONEM ne publient de prévision chiffrée pour une année en cours : les deux organismes publient des constats, mois par mois ou trimestre par trimestre. Le chiffre « définitif » de 2026 ne sera donc connu qu'une fois l'année terminée. Toute annonce d'un total pour fin 2026 qui n'est pas directement sourcée auprès de Statbel ou de l'ONEM doit être considérée avec prudence. Pour suivre les chiffres au fil de l'année, consultez les <a href="https://www.onem.be/interactivestats" target="_blank" rel="noopener noreferrer">statistiques interactives de l'ONEM</a> (mensuelles) et la page emploi et chômage de Statbel (trimestrielle).</p>`,
       },
       {
         heading: "Taux de chômage BIT ou nombre de chômeurs indemnisés : ne pas confondre",
@@ -1343,55 +1357,15 @@ export const articles: Article[] = [
       {
         heading: "Foire aux questions (FAQ)",
         body: `<p><strong>Quelle est la différence entre le taux de chômage BIT et le nombre de chômeurs indemnisés ?</strong><br/>Le taux BIT de Statbel (6,1% au T2 2026) est une estimation statistique de toute personne sans emploi selon les critères internationaux ; le nombre de l'ONEM (211 973 en mai 2026) est un comptage administratif des personnes qui perçoivent effectivement une allocation.</p>
+<p><strong>Combien y a-t-il de chômeurs en Belgique en 2026 ?</strong><br/>Environ 332 000 personnes au sens du BIT au deuxième trimestre 2026 (Statbel), et 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026 (ONEM). Les deux chiffres mesurent des populations différentes.</p>
+<p><strong>Le nombre de chômeurs a-t-il vraiment baissé en 2026 ?</strong><br/>Le nombre de chômeurs indemnisés (ONEM) a nettement baissé, principalement du fait de la réforme ; le taux de chômage BIT (Statbel), plus stable, mesure une réalité différente. Une fin de droit ne signifie pas forcément un retour à l'emploi.</p>
+<p><strong>Peut-on prévoir le nombre de chômeurs fin 2026 ?</strong><br/>Non : ni Statbel ni l'ONEM ne publient de prévision chiffrée pour une année en cours, seulement des constats mensuels ou trimestriels déjà observés.</p>
 <p><strong>Qui est concerné par la réforme du chômage de mars 2026 ?</strong><br/>Toute personne percevant des allocations de chômage complet ou une allocation d'insertion, avec des mesures transitoires échelonnées selon l'ancienneté et la catégorie, et plusieurs exemptions prévues (55 ans et plus avec 30 ans de carrière, RCC, entre autres).</p>
 <p><strong>Où trouver les chiffres officiels et à jour du chômage en Belgique ?</strong><br/>Sur les pages statistiques de <a href="https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage" target="_blank" rel="noopener noreferrer">Statbel</a> (trimestrielles) et de l'<a href="https://www.onem.be/statistiques" target="_blank" rel="noopener noreferrer">ONEM</a> (mensuelles).</p>
 <p><strong>Que faire si mes allocations de chômage prennent fin ?</strong><br/>Vérifiez votre situation auprès de votre organisme de paiement, intensifiez votre recherche via votre service régional de l'emploi, et contactez le CPAS de votre commune si vos ressources deviennent insuffisantes.</p>`,
       },
     ],
-    conclusion: "Le chômage en Belgique se lit à travers plusieurs indicateurs complémentaires, jamais interchangeables : le taux de chômage BIT de Statbel (6,1% au deuxième trimestre 2026), le nombre de chômeurs indemnisés de l'ONEM (211 973 en mai 2026, en forte baisse), et des indicateurs régionaux spécifiques comme le taux administratif d'Actiris à Bruxelles. La réforme de l'assurance chômage entrée en vigueur le 1ᵉʳ mars 2026 explique une large part de l'évolution récente de ces chiffres, avec des mesures transitoires qui continueront à produire des effets statistiques dans les prochains mois. Cet article sera mis à jour à mesure que Statbel et l'ONEM publient de nouvelles données — retrouvez également notre article complémentaire <a href=\"/fr/careers/combien-chomeurs-belgique-2026\">combien y a-t-il de chômeurs en Belgique en 2026</a> pour le suivi mois par mois des chiffres. Si votre situation professionnelle est concernée par ces évolutions, la meilleure préparation reste une recherche d'emploi active et un dossier de candidature solide : créez votre CV professionnel avec CVixeo et consultez notre guide pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a>.",
-  },
-
-  {
-    slug: "combien-chomeurs-belgique-2026",
-    title: "Combien y a-t-il de Chômeurs en Belgique en 2026 ?",
-    description: "Le nombre de chômeurs en Belgique en 2026 dépend de la définition utilisée. Voici les chiffres officiels publiés à ce jour, et comment les lire correctement.",
-    category: "ChomageBelgique",
-    lang: "fr",
-    publishedAt: "2026-09-12",
-    updatedAt: "2026-09-18",
-    readingTime: 6,
-    tags: ["combien de chômeurs Belgique", "nombre de chômeurs 2026", "statistiques chômage Belgique", "ONEM", "Statbel"],
-    intro: "En résumé : il n'existe pas un seul chiffre du \"nombre de chômeurs en Belgique en 2026\", car deux définitions officielles coexistent et ne se recoupent pas. Au sens du chômage indemnisé (ONEM), la Belgique comptait 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026, en baisse marquée sur un an. Au sens du chômage BIT (Statbel), environ 332 000 personnes étaient sans emploi au deuxième trimestre 2026. Aucune de ces deux sources ne publie de \"prévision\" chiffrée pour la fin de l'année : les chiffres définitifs de 2026 ne seront connus qu'une fois l'année terminée.\n\nCette question, fréquemment posée, appelle une réponse nuancée plutôt qu'un chiffre unique. Voici ce que les sources officielles permettent réellement d'affirmer à ce jour, et pourquoi une prévision précise pour la fin de l'année ne peut pas être présentée comme certaine.",
-    sections: [
-      {
-        heading: "Ce que l'on sait avec certitude à ce jour",
-        body: `<p>Selon les statistiques mensuelles publiées par l'<a href="https://www.onem.be/statistiques" target="_blank" rel="noopener noreferrer">ONEM</a>, le nombre de chômeurs complets indemnisés demandeurs d'emploi (CCI-DE) a nettement diminué au cours de l'année 2026 :</p>
-<ul>
-<li><strong>Mars 2026 :</strong> 242 668 personnes (-19,7% par rapport à mars 2025, soit 59 430 personnes de moins)</li>
-<li><strong>Mai 2026 :</strong> 211 973 personnes (-25,0% par rapport à mai 2025, soit 70 814 personnes de moins)</li>
-</ul>
-<p>Cette baisse s'accélère mois après mois, ce que l'ONEM attribue explicitement à l'entrée en vigueur de la <a href="/fr/careers/onem-demarches-demandeurs-emploi-belgique">réforme de la réglementation du chômage</a> au 1ᵉʳ mars 2026, qui a produit ses premiers effets de fin de droit à partir de janvier 2026. Du côté du chômage au sens du Bureau International du Travail, Statbel dénombrait environ 332 000 personnes sans emploi (15 ans et plus) au deuxième trimestre 2026, pour un taux de chômage de 6,1% de la population active.</p>`,
-      },
-      {
-        heading: "Pourquoi il n'existe pas de \"chiffre final\" pour 2026",
-        body: `<p>Ni Statbel ni l'ONEM ne publient de prévision chiffrée du nombre de chômeurs pour une année en cours : les deux organismes publient des constats, mois par mois ou trimestre par trimestre, jamais des projections. Toute annonce d'un chiffre "définitif" pour 2026 avant la fin de l'année, ou toute affirmation d'un total nettement supérieur ou inférieur aux tendances observées, doit être considérée avec prudence si elle n'est pas directement sourcée auprès de Statbel ou de l'ONEM. Notre article de référence <a href="/fr/careers/chomage-belgique-2026-taux-statistiques-mesures">chômage en Belgique en 2026 : taux, statistiques et mesures gouvernementales</a> est mis à jour à chaque nouvelle publication officielle disponible.</p>`,
-      },
-      {
-        heading: "Deux chiffres, deux réalités différentes",
-        body: `<p>La confusion la plus fréquente consiste à comparer un chiffre à l'autre comme s'ils mesuraient la même chose. Le nombre de l'ONEM (211 973 en mai 2026) est un comptage administratif des personnes qui perçoivent effectivement une allocation de chômage. Le nombre de Statbel (environ 332 000) est une estimation statistique de toutes les personnes sans emploi selon la définition internationale du BIT, qu'elles perçoivent ou non une allocation. La baisse rapide du premier chiffre en 2026 reflète surtout l'effet de la réforme sur la durée d'indemnisation — elle ne signifie pas nécessairement que le même nombre de personnes a retrouvé un emploi, puisqu'une personne peut atteindre une fin de droit sans pour autant sortir du chômage au sens statistique.</p>`,
-      },
-      {
-        heading: "Où suivre l'évolution des chiffres au fil de l'année",
-        body: `<p>Pour suivre l'évolution réelle du chômage en Belgique tout au long de 2026, les sources à consulter directement sont les statistiques interactives de l'<a href="https://www.onem.be/interactivestats" target="_blank" rel="noopener noreferrer">ONEM</a>, mises à jour mensuellement, et la page <a href="https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage" target="_blank" rel="noopener noreferrer">emploi et chômage de Statbel</a>, mise à jour trimestriellement. Ces deux sources restent les références officielles ; les articles de presse ou les estimations tierces doivent toujours être recoupés avec elles avant d'être considérés comme fiables.</p>`,
-      },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Le nombre de chômeurs a-t-il vraiment baissé en 2026 ?</strong><br/>Le nombre de chômeurs indemnisés (ONEM) a nettement baissé, principalement du fait de la réforme ; le taux de chômage BIT (Statbel), plus stable, mesure une réalité différente.</p>
-<p><strong>Peut-on prévoir le nombre de chômeurs fin 2026 ?</strong><br/>Non : ni Statbel ni l'ONEM ne publient de prévision chiffrée pour une année en cours, seulement des constats mensuels ou trimestriels déjà observés.</p>
-<p><strong>Pourquoi les chiffres de l'ONEM et de Statbel sont-ils si différents ?</strong><br/>Parce qu'ils ne mesurent pas la même population : bénéficiaires effectifs d'une allocation pour l'ONEM, personnes sans emploi selon la définition internationale du BIT pour Statbel.</p>`,
-      },
-    ],
-    conclusion: "Répondre honnêtement à \"combien y a-t-il de chômeurs en Belgique en 2026\" suppose d'abord de préciser de quelle définition on parle, puis de citer un chiffre daté plutôt qu'une estimation approximative. À ce jour, les données officielles montrent une baisse marquée du nombre de chômeurs indemnisés, largement portée par la réforme entrée en vigueur en mars 2026, tandis que le taux de chômage BIT reste l'indicateur de référence pour les comparaisons internationales. Si votre recherche d'emploi est active en cette période de changement, un CV à jour reste votre meilleur atout : créez le vôtre avec CVixeo et consultez notre guide pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a>.",
+    conclusion: "Le chômage en Belgique se lit à travers plusieurs indicateurs complémentaires, jamais interchangeables : le taux de chômage BIT de Statbel (6,1% au deuxième trimestre 2026), le nombre de chômeurs indemnisés de l'ONEM (211 973 en mai 2026, en forte baisse), et des indicateurs régionaux spécifiques comme le taux administratif d'Actiris à Bruxelles. La réforme de l'assurance chômage entrée en vigueur le 1ᵉʳ mars 2026 explique une large part de l'évolution récente de ces chiffres, avec des mesures transitoires qui continueront à produire des effets statistiques dans les prochains mois. Cet article sera mis à jour à mesure que Statbel et l'ONEM publient de nouvelles données. Si votre situation professionnelle est concernée par ces évolutions, la meilleure préparation reste une recherche d'emploi active et un dossier de candidature solide : créez votre CV professionnel avec CVixeo et consultez notre guide pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a>.",
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -1656,7 +1630,7 @@ export const articles: Article[] = [
   {
     slug: "apec-ou-france-travail",
     title: "APEC ou France Travail : Quel Service Utiliser pour votre Recherche d'Emploi ?",
-    seoTitle: "APEC ou France Travail : quel service choisir ?",
+    seoTitle: "APEC ou France Travail : lequel choisir en 2026 ?",
     description: "Deux organismes, deux publics : comment choisir entre l'APEC et France Travail selon votre profil, et pourquoi les deux ne sont pas exclusifs.",
     category: "RechercheEmploiFrance",
     lang: "fr",
@@ -1740,7 +1714,7 @@ export const articles: Article[] = [
   {
     slug: "chomage-france-2026-taux-statistiques-tendances",
     title: "Chômage en France en 2026 : Taux de Chômage, Chiffres et Tendances",
-    seoTitle: "Chômage en France 2026 : chiffres et tendances",
+    seoTitle: "Chômage en France 2026 : taux et chiffres officiels",
     description: "Taux de chômage BIT, demandeurs d'emploi inscrits, chômage des jeunes : les chiffres officiels de l'INSEE et de la DARES, expliqués et mis à jour.",
     category: "ChomageFrance",
     lang: "fr",
@@ -2317,7 +2291,7 @@ export const articles: Article[] = [
   {
     slug: "werkloosheid-belgie-cijfers-regels",
     title: "Werkloosheid in België: Cijfers, Regels en Nuttige Informatie",
-    seoTitle: "Werkloosheid in België: cijfers en regels",
+    seoTitle: "Werkloosheid in België 2026: cijfers en nieuwe regels",
     description: "Werkloosheidsgraad, aantal uitkeringsgerechtigden, hervorming van de werkloosheidsverzekering: de officiële cijfers van Statbel en de RVA, uitgelegd en bijgewerkt.",
     category: "ChomageBelgique",
     lang: "nl",

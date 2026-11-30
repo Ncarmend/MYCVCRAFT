@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
   // pdfjs-dist is used for PDF text extraction in /api/resume/import.
   // mammoth is used for DOCX extraction.
   serverExternalPackages: ["@prisma/client", "pdfjs-dist", "mammoth"],
+  // Permanent (308) redirects for merged articles, so their search rankings move to the kept URL.
+  async redirects() {
+    return [
+      {
+        source: "/fr/careers/combien-chomeurs-belgique-2026",
+        destination: "/fr/careers/chomage-belgique-2026-taux-statistiques-mesures",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

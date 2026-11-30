@@ -110,7 +110,7 @@ The pillar is the commercial page that every article in the cluster links to; th
 
 ### Still to verify (data accuracy)
 
-- chomage-belgique-2026-taux-statistiques-mesures, combien-chomeurs-belgique-2026, werkloosheid-belgie-cijfers-regels and chomage-france-2026-taux-statistiques-tendances contain precise 2026 figures (Statbel, ONEM, INSEE/DARES). **Check each figure against the official source before relying on it,** and add the publication date next to each one.
+- chomage-belgique-2026-taux-statistiques-mesures (now includes the former combien-chomeurs-belgique-2026), werkloosheid-belgie-cijfers-regels and chomage-france-2026-taux-statistiques-tendances contain precise 2026 figures (Statbel, ONEM, INSEE/DARES). **Check each figure against the official source before relying on it,** and add the publication date next to each one.
 - 10-resume-mistakes-that-prevent-interview cites a CareerBuilder survey (77% of hiring managers disqualify for typos). That's a real but old survey (2013); add the year or remove it.
 - skills-most-sought-after-by-recruiters-2026 cites the WEF "44% of core skills will change". Add the exact report name (*Future of Jobs Report 2023*).
 
@@ -121,7 +121,7 @@ The pillar is the commercial page that every article in the cluster links to; th
 | mettre-en-valeur-competences-cv | presenter-competences-cv-france | Near-identical text, including duplicated sentences. Duplicate content. |
 | cv-professionnel-belgique-guide-2026 | regles-cv-belge | Same subtopics (structure, languages, photo, length). Or reposition regles-cv-belge as a short checklist. |
 | trouver-emploi-bruxelles-guide-2026 | travailler-bruxelles-reussir-recherche-emploi | Same intent (job search in Brussels); seoTitles now differentiate them as a stopgap. |
-| chomage-belgique-2026-taux-statistiques-mesures | combien-chomeurs-belgique-2026 | Same statistics, two URLs. |
+| ~~chomage-belgique-2026-taux-statistiques-mesures~~ | ~~combien-chomeurs-belgique-2026~~ | **Done (2026-12-01):** merged, 308 redirect in next.config.ts. |
 
 ### Cannibalization watch
 

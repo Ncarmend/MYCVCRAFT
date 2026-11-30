@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs, breadcrumbJsonLd, type Crumb } from "@/components/seo/Breadcrumbs";
 import { graph, articleNode, faqPageNode } from "@/lib/structured-data";
 import { getClusterRelated } from "@/lib/content-clusters";
-import { ArticleSummary, ArticleFaq, ArticleCta, ArticlePillarLink } from "@/components/careers/ArticleExtras";
+import { ArticleSummary, ArticleFaq, ArticleCta, ArticleInlineCta, ArticlePillarLink } from "@/components/careers/ArticleExtras";
 import { SITE_URL } from "@/lib/seo";
 import { translations } from "@/lib/translations";
 import {
@@ -159,6 +159,8 @@ export default async function ArticlePageNl({ params }: Props) {
               </p>
             ))}
           </div>
+
+          <ArticleInlineCta article={article} />
 
           {/* Sections */}
           <div className="space-y-10">
