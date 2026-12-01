@@ -1631,42 +1631,100 @@ export const articles: Article[] = [
     slug: "apec-ou-france-travail",
     title: "APEC ou France Travail : Quel Service Utiliser pour votre Recherche d'Emploi ?",
     seoTitle: "APEC ou France Travail : lequel choisir en 2026 ?",
-    description: "Deux organismes, deux publics : comment choisir entre l'APEC et France Travail selon votre profil, et pourquoi les deux ne sont pas exclusifs.",
+    description: "APEC ou France Travail (ex-Pôle emploi) : à qui s'adresse chaque organisme, faut-il s'inscrire aux deux, et comment les utiliser selon votre profil.",
     category: "RechercheEmploiFrance",
     lang: "fr",
     publishedAt: "2026-08-18",
-    readingTime: 6,
-    tags: ["APEC", "France Travail", "recherche d'emploi cadre", "service public emploi", "comparatif"],
-    intro: "En résumé : France Travail s'adresse à l'ensemble des demandeurs d'emploi, tous secteurs et tous niveaux d'expérience confondus, tandis que l'APEC (Association Pour l'Emploi des Cadres) cible spécifiquement les cadres, jeunes diplômés visant des postes à responsabilité et cadres en transition. Les deux services ne sont pas exclusifs : de nombreux cadres s'inscrivent aux deux simultanément pour maximiser leur visibilité.\n\nCe choix revient fréquemment chez les cadres et jeunes diplômés en recherche d'emploi. Ce guide clarifie les différences pratiques entre les deux organismes et explique comment les utiliser ensemble efficacement.",
+    updatedAt: "2026-12-01",
+    readingTime: 10,
+    tags: ["APEC", "France Travail", "Pôle emploi", "inscription APEC", "recherche d'emploi cadre", "service public emploi", "comparatif"],
+    summary: [
+      "France Travail (ex-Pôle emploi) est le service public de l'emploi pour tous ; l'inscription y est indispensable pour percevoir l'allocation chômage.",
+      "L'APEC accompagne les cadres et les jeunes diplômés qui visent un poste de cadre, qu'ils soient en poste ou en recherche d'emploi.",
+      "Les deux ne sont pas exclusifs : un cadre sans emploi a tout intérêt à s'inscrire aux deux.",
+      "L'APEC ne verse aucune allocation : elle propose des offres ciblées, des conseils de carrière et des ateliers, gratuitement.",
+    ],
+    intro: "En résumé : France Travail s'adresse à l'ensemble des demandeurs d'emploi, tous secteurs et tous niveaux d'expérience confondus, et c'est lui qui gère l'inscription et l'indemnisation chômage. L'APEC (Association pour l'emploi des cadres) cible spécifiquement les cadres et les jeunes diplômés qui visent un poste à responsabilité, avec des offres et un accompagnement dédiés. Les deux services ne sont pas exclusifs : si vous êtes cadre et sans emploi, la bonne stratégie est de vous inscrire aux deux.\n\nLa question « APEC ou Pôle emploi ? » revient souvent chez les cadres et les jeunes diplômés. Depuis le 1ᵉʳ janvier 2024, Pôle emploi s'appelle France Travail, mais la logique reste la même. Ce guide compare les deux organismes point par point, explique quoi faire selon votre situation, et comment les utiliser ensemble efficacement.",
     sections: [
       {
-        heading: "France Travail : le service public généraliste",
-        body: `<p><a href="https://www.francetravail.fr/accueil/" target="_blank" rel="noopener noreferrer">France Travail</a> est le service public de l'emploi en France, ouvert à tous les demandeurs d'emploi indépendamment de leur secteur ou de leur niveau de qualification. L'inscription y donne accès aux offres centralisées, à un accompagnement personnalisé, et conditionne l'éligibilité aux allocations chômage. Voir notre guide détaillé pour <a href="/fr/careers/inscription-france-travail-guide">s'inscrire à France Travail</a>.</p>`,
-      },
-      {
-        heading: "L'APEC : un service dédié aux cadres",
-        body: `<p>L'<a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">APEC</a> est une association paritaire dédiée à l'emploi des cadres, financée par une cotisation spécifique prélevée sur les salaires des cadres et de leurs employeurs. Elle propose un jobboard spécialisé avec des offres exclusivement destinées aux profils cadres et jeunes diplômés visant ce type de poste, ainsi que des services de conseil de carrière, des ateliers et un <a href="https://corporate.apec.fr/observatoire-de-lemploi-cadre" target="_blank" rel="noopener noreferrer">observatoire de l'emploi cadre</a> qui publie régulièrement des analyses sectorielles du marché du travail des cadres.</p>`,
-      },
-      {
-        heading: "Peut-on s'inscrire aux deux en même temps ?",
-        body: `<p>Oui, et c'est la pratique la plus courante chez les cadres en recherche active : l'inscription à France Travail reste nécessaire pour percevoir des allocations chômage, tandis que l'inscription à l'APEC élargit l'accès à des offres plus ciblées et à un accompagnement spécifique aux enjeux de carrière des cadres. Les deux services sont gratuits pour le candidat.</p>`,
-      },
-      {
-        heading: "Comment choisir selon votre profil",
+        heading: "APEC et France Travail en un coup d'œil",
         body: `<ul>
-<li><strong>Vous êtes cadre ou visez un poste à responsabilité :</strong> inscrivez-vous aux deux services pour maximiser votre visibilité.</li>
-<li><strong>Vous êtes jeune diplômé visant un poste de cadre :</strong> l'APEC propose des ressources et un accompagnement spécifiquement pensés pour cette transition.</li>
-<li><strong>Vous n'êtes pas cadre ou changez de secteur non-cadre :</strong> France Travail reste votre interlocuteur principal, en complément des plateformes généralistes évoquées dans notre guide sur <a href="/fr/careers/sites-emploi-france-guide">les sites d'emploi en France</a>.</li>
+<li><strong>Public :</strong> France Travail s'adresse à toute personne en recherche d'emploi ; l'APEC aux cadres (en poste ou non) et aux jeunes diplômés visant un poste de cadre.</li>
+<li><strong>Statut :</strong> France Travail est un opérateur public de l'État ; l'APEC est une association paritaire, gérée par les organisations syndicales et patronales.</li>
+<li><strong>Allocation chômage :</strong> versée par France Travail uniquement ; l'APEC ne verse aucune indemnité.</li>
+<li><strong>Inscription obligatoire ?</strong> Oui à France Travail pour être indemnisé ; non à l'APEC, qui est une démarche volontaire.</li>
+<li><strong>Offres d'emploi :</strong> tous niveaux et tous secteurs chez France Travail ; principalement des postes cadres et assimilés à l'APEC.</li>
+<li><strong>Accompagnement :</strong> conseiller référent et suivi de la recherche chez France Travail ; conseil en évolution professionnelle, coaching de candidature et ateliers spécifiques aux cadres à l'APEC.</li>
+<li><strong>Coût pour le candidat :</strong> gratuit dans les deux cas.</li>
 </ul>`,
       },
       {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>L'inscription à l'APEC est-elle payante pour un candidat ?</strong><br/>Non, elle est gratuite pour les candidats ; le financement provient d'une cotisation spécifique aux cadres et à leurs employeurs.</p>
-<p><strong>L'APEC verse-t-elle des allocations chômage ?</strong><br/>Non, seules France Travail et les organismes associés gèrent le versement des allocations ; l'APEC se concentre sur l'accompagnement et les offres.</p>
-<p><strong>Un non-cadre peut-il consulter les offres de l'APEC ?</strong><br/>Les offres de l'APEC ciblent principalement des postes cadres ; les autres profils y trouveront un intérêt limité comparé à France Travail ou aux plateformes généralistes.</p>`,
+        heading: "France Travail : le service public généraliste",
+        body: `<p><a href="https://www.francetravail.fr/accueil/" target="_blank" rel="noopener noreferrer">France Travail</a> a remplacé Pôle emploi le 1ᵉʳ janvier 2024, dans le cadre de la loi pour le plein emploi. C'est le service public de l'emploi en France, ouvert à tous les demandeurs d'emploi, quel que soit leur secteur ou leur niveau de qualification. L'inscription y donne accès aux offres centralisées, à un conseiller référent, à des formations, et surtout elle conditionne le versement de l'allocation chômage (ARE).</p>
+<p>Concrètement, si vous perdez votre emploi, c'est la première démarche à faire, idéalement dès le lendemain de la fin de votre contrat : vos droits ne s'ouvrent qu'à partir de votre inscription, et la demande doit être faite dans les 12 mois suivant la fin du contrat. Voir notre guide détaillé pour <a href="/fr/careers/inscription-france-travail-guide">s'inscrire à France Travail</a>.</p>`,
+      },
+      {
+        heading: "L'APEC : un service dédié aux cadres",
+        body: `<p>L'<a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">APEC</a>, créée en 1966, est une association paritaire dédiée à l'emploi des cadres, financée par une cotisation prélevée sur les salaires des cadres et de leurs employeurs. Elle propose :</p>
+<ul>
+<li><strong>Un site d'offres d'emploi spécialisé</strong>, centré sur les postes de cadres et d'agents de maîtrise confirmés, avec des alertes par e-mail.</li>
+<li><strong>Un accompagnement individuel</strong> par des consultants : bilan de carrière, préparation aux entretiens, relecture de CV, stratégie de recherche.</li>
+<li><strong>Des ateliers et webinaires</strong> sur le réseau, LinkedIn, la négociation salariale ou la reconversion.</li>
+<li><strong>Le conseil en évolution professionnelle (CEP)</strong> pour les cadres du secteur privé qui veulent changer de poste, de métier ou de secteur.</li>
+<li><strong>Un <a href="https://corporate.apec.fr/observatoire-de-lemploi-cadre" target="_blank" rel="noopener noreferrer">observatoire de l'emploi cadre</a></strong>, qui publie des études sur les salaires, les métiers qui recrutent et les tendances du marché.</li>
+</ul>
+<p>Point important : l'APEC ne s'adresse pas qu'aux personnes au chômage. Un cadre en poste peut l'utiliser pour préparer une mobilité, sans en informer son employeur.</p>`,
+      },
+      {
+        heading: "Faut-il s'inscrire aux deux en même temps ?",
+        body: `<p>Oui, si vous êtes cadre ou jeune diplômé et sans emploi. C'est d'ailleurs la pratique la plus courante :</p>
+<ul>
+<li><strong>France Travail</strong> reste indispensable pour percevoir l'allocation chômage et respecter vos obligations de demandeur d'emploi.</li>
+<li><strong>L'APEC</strong> vient en complément, pour accéder à des offres plus ciblées et à un accompagnement adapté aux enjeux des cadres (positionnement, salaire, réseau).</li>
+</ul>
+<p>Les deux inscriptions sont gratuites et indépendantes : s'inscrire à l'une ne vous inscrit pas automatiquement à l'autre. En revanche, si vous êtes en poste et que vous préparez simplement un changement, l'APEC seule suffit : l'inscription à France Travail n'a de sens que si vous cherchez un emploi.</p>`,
+      },
+      {
+        heading: "Quel organisme selon votre profil ?",
+        body: `<ul>
+<li><strong>Cadre qui vient de perdre son emploi :</strong> inscrivez-vous d'abord à France Travail pour ouvrir vos droits, puis à l'APEC pour l'accompagnement et les offres cadres.</li>
+<li><strong>Cadre en poste qui veut changer :</strong> l'APEC uniquement, notamment via le conseil en évolution professionnelle.</li>
+<li><strong>Jeune diplômé (bac+3 et plus) visant un poste de cadre :</strong> l'APEC propose des ressources spécifiques pour un premier emploi ; inscrivez-vous aussi à France Travail si vous êtes sans emploi, pour l'accès aux aides et aux offres.</li>
+<li><strong>Salarié qui envisage de démissionner pour se reconvertir :</strong> le dispositif de démission-reconversion peut ouvrir droit au chômage, à condition de faire valider votre projet au préalable avec un conseiller en évolution professionnelle (l'APEC pour les cadres). Démissionnez seulement après cette validation.</li>
+<li><strong>Non-cadre ou changement de secteur hors encadrement :</strong> France Travail reste votre interlocuteur principal, en complément des plateformes généralistes présentées dans notre guide sur <a href="/fr/careers/sites-emploi-france-guide">les sites d'emploi en France</a>.</li>
+</ul>`,
+      },
+      {
+        heading: "Comment s'inscrire à l'APEC, étape par étape",
+        body: `<ol>
+<li><strong>Créez votre compte</strong> sur <a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">apec.fr</a> avec votre adresse e-mail.</li>
+<li><strong>Complétez votre profil</strong> : poste visé, secteur, région, niveau d'expérience et prétentions salariales.</li>
+<li><strong>Déposez votre CV</strong> et rendez-le visible des recruteurs si vous le souhaitez. Un CV clair et lisible par les logiciels de tri améliore vos chances d'être repéré : voir notre guide pour <a href="/fr/careers/cv-ats-compatible-france">créer un CV compatible ATS</a>.</li>
+<li><strong>Créez des alertes</strong> sur vos mots-clés pour recevoir les nouvelles offres par e-mail.</li>
+<li><strong>Prenez rendez-vous avec un consultant</strong> si vous voulez un accompagnement : c'est souvent là que se trouve la vraie valeur ajoutée de l'APEC.</li>
+</ol>`,
+      },
+      {
+        heading: "Les erreurs fréquentes à éviter",
+        body: `<ul>
+<li><strong>Croire que l'APEC remplace France Travail :</strong> sans inscription à France Travail, aucune allocation chômage ne vous sera versée.</li>
+<li><strong>Tarder à s'inscrire à France Travail :</strong> chaque jour d'attente retarde l'ouverture de vos droits.</li>
+<li><strong>Démissionner avant d'avoir fait valider un projet de reconversion :</strong> sans validation préalable, une démission n'ouvre en principe pas droit au chômage.</li>
+<li><strong>Utiliser le même CV pour toutes les offres :</strong> les offres cadres sont souvent très spécifiques ; adaptez votre CV et votre <a href="/fr/careers/lettre-motivation-france">lettre de motivation</a> à chaque annonce.</li>
+<li><strong>Se limiter à ces deux organismes :</strong> le réseau, LinkedIn et les cabinets de recrutement représentent une part importante des recrutements de cadres.</li>
+</ul>
+<p>Pour replacer votre recherche dans son contexte, consultez aussi notre article sur <a href="/fr/careers/chomage-france-2026-taux-statistiques-tendances">le chômage en France en 2026</a>.</p>`,
       },
     ],
-    conclusion: "APEC et France Travail répondent à des besoins complémentaires plutôt que concurrents : le premier cible spécifiquement les cadres, le second reste le service public universel de référence. Pour un cadre en recherche active, s'inscrire aux deux reste la stratégie la plus efficace. Créez un CV professionnel avec CVixeo, adapté à vos candidatures sur l'une ou l'autre de ces plateformes.",
+    faq: [
+      { q: "L'APEC remplace-t-elle France Travail (Pôle emploi) ?", a: "Non. France Travail gère l'inscription des demandeurs d'emploi et le versement de l'allocation chômage. L'APEC est un service complémentaire, centré sur l'accompagnement et les offres pour les cadres." },
+      { q: "L'inscription à l'APEC est-elle payante ?", a: "Non, elle est gratuite pour les candidats. L'APEC est financée par une cotisation prélevée sur les salaires des cadres et de leurs employeurs." },
+      { q: "L'APEC verse-t-elle des allocations chômage ?", a: "Non. Seul France Travail verse l'allocation chômage. L'APEC se concentre sur les conseils de carrière, les ateliers et les offres d'emploi." },
+      { q: "Peut-on utiliser l'APEC en étant en poste ?", a: "Oui. Les cadres en poste peuvent utiliser l'APEC pour préparer une mobilité ou une reconversion, notamment via le conseil en évolution professionnelle, sans en informer leur employeur." },
+      { q: "Un non-cadre peut-il utiliser l'APEC ?", a: "Le site est consultable par tous, mais les offres et l'accompagnement ciblent les cadres et les jeunes diplômés qui visent ce type de poste. Les autres profils trouveront plus d'offres sur France Travail et les plateformes généralistes." },
+      { q: "Pôle emploi et France Travail, c'est la même chose ?", a: "Oui. Pôle emploi a été renommé France Travail le 1ᵉʳ janvier 2024. Les démarches d'inscription et d'indemnisation passent désormais par francetravail.fr." },
+    ],
+    conclusion: "APEC et France Travail répondent à des besoins complémentaires plutôt que concurrents : France Travail est le service public universel, indispensable pour être indemnisé, et l'APEC apporte un accompagnement et des offres pensés pour les cadres. Si vous êtes cadre et sans emploi, inscrivez-vous aux deux ; si vous êtes en poste et préparez un changement, l'APEC suffit. Dans tous les cas, un CV adapté à chaque offre reste votre meilleur atout : créez le vôtre avec CVixeo et comparez-le aux annonces qui vous intéressent.",
   },
 
   {
