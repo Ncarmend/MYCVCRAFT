@@ -693,13 +693,12 @@ export const articles: Article[] = [
         body: `<p>Envoyer le même CV à toutes les offres reste l'erreur la plus répandue, et la plus coûteuse en callbacks. Un CV générique dilue les compétences réellement recherchées par l'employeur au milieu d'informations moins pertinentes. La bonne pratique consiste à conserver un CV "maître" complet, puis à en extraire une version resserrée et reformulée pour chaque candidature, en reprenant le vocabulaire exact de l'offre.</p>
 <p>Ce travail d'adaptation prend dix à vingt minutes une fois que la structure de base est solide — et démultiplie le taux de réponse. Nous détaillons la méthode complète dans <a href="/fr/careers/adapter-cv-offre-emploi-belgique">comment adapter votre CV à une offre d'emploi en Belgique</a>.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Un CV belge doit-il obligatoirement tenir sur une page ?</strong><br/>Non. Une page est recommandée pour un profil junior ou avec moins de sept à huit ans d'expérience ; au-delà, deux pages restent acceptables si le contenu le justifie.</p>
-<p><strong>Faut-il indiquer un niveau de néerlandais si on ne le maîtrise pas ?</strong><br/>Oui, même un niveau A1 ou A2 honnêtement indiqué vaut mieux qu'une omission, surtout pour les postes à Bruxelles.</p>
-<p><strong>Le CV doit-il être différent selon la région belge visée ?</strong><br/>Les règles de base restent identiques ; seule l'importance relative du bilinguisme et de l'anglais professionnel varie selon la région et le secteur.</p>
-<p><strong>Un CV rédigé pour la France fonctionne-t-il tel quel en Belgique ?</strong><br/>En grande partie, mais il gagne à intégrer la présentation des langues selon le CECRL et la mention du permis de conduire, deux usages plus systématiques en Belgique.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Un CV belge doit-il obligatoirement tenir sur une page ?", a: "Non. Une page est recommandée pour un profil junior ou avec moins de sept à huit ans d'expérience ; au-delà, deux pages restent acceptables si le contenu le justifie." },
+      { q: "Faut-il indiquer un niveau de néerlandais si on ne le maîtrise pas ?", a: "Oui, même un niveau A1 ou A2 honnêtement indiqué vaut mieux qu'une omission, surtout pour les postes à Bruxelles." },
+      { q: "Le CV doit-il être différent selon la région belge visée ?", a: "Les règles de base restent identiques ; seule l'importance relative du bilinguisme et de l'anglais professionnel varie selon la région et le secteur." },
+      { q: "Un CV rédigé pour la France fonctionne-t-il tel quel en Belgique ?", a: "En grande partie, mais il gagne à intégrer la présentation des langues selon le CECRL et la mention du permis de conduire, deux usages plus systématiques en Belgique." },
     ],
     conclusion: "Un CV professionnel réussi en Belgique combine une structure claire, une déclaration honnête et précise de vos compétences linguistiques, une longueur maîtrisée, et une adaptation systématique à chaque offre. Ces règles varient peu entre Bruxelles, la Wallonie et la Flandre francophone, mais leur poids relatif change selon la région et le secteur visé. Avant d'envoyer votre prochaine candidature, relisez votre CV à la lumière de ces cinq points — puis consultez nos guides sur <a href=\"/fr/careers/15-erreurs-a-eviter-cv-professionnel\">les 15 erreurs à éviter sur un CV professionnel</a>, la <a href=\"/fr/careers/lettre-motivation-emploi-belgique\">lettre de motivation</a> et <a href=\"/fr/careers/mettre-en-valeur-competences-cv\">la mise en valeur de vos compétences</a> pour compléter votre dossier de candidature. Si vous visez la Flandre, lisez aussi notre guide pour rédiger un <a href=\"/fr/careers/cv-neerlandais-travailler-flandre\">CV en néerlandais</a>, et pensez à <a href=\"/fr/careers/cv-actiris-forem-vdab-publier-profil\">publier votre CV sur Actiris, le Forem ou le VDAB</a>. Créez votre CV professionnel avec CVixeo : la structure, le format ATS et la mise en page sont pris en charge automatiquement, vous vous concentrez sur le contenu.",
   },
@@ -740,12 +739,11 @@ export const articles: Article[] = [
         heading: "Usage n°6 — Les nuances régionales existent, mais restent limitées",
         body: `<p>À Bruxelles, le bilinguisme français-néerlandais est un critère de sélection fréquent, même pour des postes qui ne le mentionnent pas explicitement dans l'offre — notre guide pour <a href="/fr/careers/trouver-emploi-bruxelles-guide-2026">trouver un emploi à Bruxelles</a> détaille cet aspect. En Wallonie, l'anglais professionnel prend une importance croissante dans l'industrie, la logistique et les fonctions à vocation internationale. Dans tous les cas, le CV doit rester factuel et vérifiable : n'indiquez jamais un niveau de langue ou une compétence que vous ne pourriez pas démontrer en situation réelle lors d'un entretien.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Le CV avec photo est-il obligatoire en Belgique ?</strong><br/>Non, jamais. Elle reste courante dans certains secteurs relationnels, mais de nombreuses entreprises, notamment internationales, ne l'attendent pas.</p>
-<p><strong>Le CECRL est-il vraiment utilisé par les recruteurs belges ?</strong><br/>Oui, c'est devenu un standard largement reconnu, en particulier à Bruxelles où le bilinguisme est fréquemment évalué.</p>
-<p><strong>Un CV fonctionnel (par compétences) est-il accepté en Belgique ?</strong><br/>Il reste rare et mal perçu, sauf pour des reconversions professionnelles marquées ; le format antichronologique demeure la norme.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Le CV avec photo est-il obligatoire en Belgique ?", a: "Non, jamais. Elle reste courante dans certains secteurs relationnels, mais de nombreuses entreprises, notamment internationales, ne l'attendent pas." },
+      { q: "Le CECRL est-il vraiment utilisé par les recruteurs belges ?", a: "Oui, c'est devenu un standard largement reconnu, en particulier à Bruxelles où le bilinguisme est fréquemment évalué." },
+      { q: "Un CV fonctionnel (par compétences) est-il accepté en Belgique ?", a: "Il reste rare et mal perçu, sauf pour des reconversions professionnelles marquées ; le format antichronologique demeure la norme." },
     ],
     conclusion: "Le CV belge n'est pas un exercice radicalement différent du CV français ou international — mais ignorer ces six règles locales revient à se priver d'un avantage compétitif simple à obtenir. Précision sur les langues, format antichronologique, longueur maîtrisée, mention du permis, photo réfléchie selon le secteur, et honnêteté vérifiable : appliquez ces principes systématiquement, puis adaptez le contenu à chaque offre pour maximiser vos chances. Créez votre CV avec CVixeo et laissez la mise en forme professionnelle et le format ATS se charger automatiquement pendant que vous vous concentrez sur votre parcours.",
   },
@@ -784,12 +782,11 @@ export const articles: Article[] = [
         body: `<p>Avant d'envoyer votre candidature, comparez une dernière fois votre CV adapté avec la liste de critères établie à l'étape 1. Chaque critère important de l'offre a-t-il une réponse visible dans votre CV ? Si un critère central reste sans réponse et que vous possédez réellement la compétence correspondante ailleurs dans votre parcours, c'est le signe qu'il manque encore une mention quelque part.</p>
 <p>CVixeo permet de comparer directement votre CV à une offre d'emploi et de repérer les mots-clés manquants avant l'envoi — un moyen rapide de fiabiliser cette dernière vérification.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Combien de temps prend l'adaptation d'un CV à une offre ?</strong><br/>Quinze à vingt minutes en moyenne, une fois que votre CV de base est bien structuré.</p>
-<p><strong>Faut-il réécrire tout le CV pour chaque candidature ?</strong><br/>Non : réordonner les réalisations et ajuster l'accroche suffit généralement, sans réécrire l'ensemble du document.</p>
-<p><strong>Est-il risqué de trop répéter les mots-clés de l'offre ?</strong><br/>Oui si cela devient artificiel. L'objectif est d'utiliser le même vocabulaire que l'offre uniquement pour des compétences que vous possédez réellement.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Combien de temps prend l'adaptation d'un CV à une offre ?", a: "Quinze à vingt minutes en moyenne, une fois que votre CV de base est bien structuré." },
+      { q: "Faut-il réécrire tout le CV pour chaque candidature ?", a: "Non : réordonner les réalisations et ajuster l'accroche suffit généralement, sans réécrire l'ensemble du document." },
+      { q: "Est-il risqué de trop répéter les mots-clés de l'offre ?", a: "Oui si cela devient artificiel. L'objectif est d'utiliser le même vocabulaire que l'offre uniquement pour des compétences que vous possédez réellement." },
     ],
     conclusion: "Adapter son CV à chaque offre n'est pas une option réservée aux candidatures les plus importantes : c'est une discipline à appliquer systématiquement, dès lors que le poste vous intéresse réellement. La méthode en cinq étapes décrite ici — décortiquer l'offre, faire correspondre le vocabulaire, réordonner les réalisations, réécrire l'accroche, vérifier avant l'envoi — devient rapide une fois que l'habitude est prise. Complétez ce travail avec une lettre de motivation tout aussi ciblée : notre guide sur la <a href=\"/fr/careers/lettre-motivation-emploi-belgique\">lettre de motivation pour un emploi en Belgique</a> détaille la méthode. Adaptez votre CV à votre prochaine offre d'emploi avec CVixeo, en quelques minutes.",
   },
@@ -835,12 +832,11 @@ export const articles: Article[] = [
 <li><strong>15. Exagérer ou inventer une compétence.</strong> Un mensonge sur un CV se découvre presque systématiquement en entretien technique ou après l'embauche, et compromet définitivement la confiance du recruteur.</li>
 </ul>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Quelle est l'erreur la plus disqualifiante sur un CV ?</strong><br/>Les fautes d'orthographe et de grammaire, car elles sont perçues comme un manque de rigueur avant même l'évaluation des compétences.</p>
-<p><strong>Un CV de deux pages est-il toujours une erreur ?</strong><br/>Non, il devient acceptable au-delà de sept à huit ans d'expérience, à condition que chaque ligne reste pertinente.</p>
-<p><strong>Comment vérifier qu'un CV est compatible avec un ATS ?</strong><br/>Copiez son contenu dans un éditeur de texte simple : s'il reste lisible et dans l'ordre logique, le format est correct.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Quelle est l'erreur la plus disqualifiante sur un CV ?", a: "Les fautes d'orthographe et de grammaire, car elles sont perçues comme un manque de rigueur avant même l'évaluation des compétences." },
+      { q: "Un CV de deux pages est-il toujours une erreur ?", a: "Non, il devient acceptable au-delà de sept à huit ans d'expérience, à condition que chaque ligne reste pertinente." },
+      { q: "Comment vérifier qu'un CV est compatible avec un ATS ?", a: "Copiez son contenu dans un éditeur de texte simple : s'il reste lisible et dans l'ordre logique, le format est correct." },
     ],
     conclusion: "Aucune de ces quinze erreurs n'est complexe à corriger individuellement — mais leur accumulation explique la majorité des candidatures qui n'obtiennent jamais de réponse. Reprenez votre CV actuel et confrontez-le méthodiquement à cette liste. Corrigez chaque erreur identifiée, adaptez le contenu à votre prochaine offre, puis faites relire le résultat par une personne de confiance avant l'envoi. Créez un CV professionnel avec CVixeo : la mise en page cohérente et le format compatible ATS sont gérés automatiquement, ce qui élimine d'emblée plusieurs des erreurs les plus fréquentes.",
   },
@@ -875,12 +871,11 @@ export const articles: Article[] = [
         body: `<p>Trois questions permettent de trancher rapidement : Quel est le secteur visé — relationnel ou technique/international ? Quelle est la culture affichée de l'entreprise — traditionnelle ou alignée sur des standards internationaux de recrutement inclusif ? Disposez-vous d'une photo réellement professionnelle, ou seulement d'images de qualité inégale ? Si le secteur est relationnel, la culture traditionnelle et la photo de bonne qualité : incluez-la. Dans tous les autres cas, l'absence de photo reste le choix le plus sûr.</p>
 <p>Avec CVixeo, vous pouvez générer deux versions de votre CV — avec et sans photo — en quelques clics, et choisir la version adaptée à chaque candidature.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Un employeur peut-il refuser ma candidature parce qu'elle n'a pas de photo ?</strong><br/>Non, ce n'est pas une exigence légale, et son absence est neutre dans la grande majorité des secteurs.</p>
-<p><strong>Puis-je utiliser une photo de vacances recadrée ?</strong><br/>Non, ce type de photo est facilement identifiable et donne une impression négative disproportionnée par rapport à son importance réelle.</p>
-<p><strong>Faut-il la même photo pour toutes mes candidatures ?</strong><br/>Vous pouvez très bien préparer deux versions de votre CV, avec et sans photo, et choisir selon le secteur visé.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Un employeur peut-il refuser ma candidature parce qu'elle n'a pas de photo ?", a: "Non, ce n'est pas une exigence légale, et son absence est neutre dans la grande majorité des secteurs." },
+      { q: "Puis-je utiliser une photo de vacances recadrée ?", a: "Non, ce type de photo est facilement identifiable et donne une impression négative disproportionnée par rapport à son importance réelle." },
+      { q: "Faut-il la même photo pour toutes mes candidatures ?", a: "Vous pouvez très bien préparer deux versions de votre CV, avec et sans photo, et choisir selon le secteur visé." },
     ],
     conclusion: "Il n'existe pas de règle universelle sur la photo de CV en Belgique — la bonne décision dépend du secteur, de la culture de l'entreprise et de la qualité de la photo disponible. Ce qui reste constant, en revanche : une photo de mauvaise qualité coûte toujours plus qu'elle n'apporte. En cas de doute persistant, l'absence de photo reste le choix le plus neutre et le moins risqué. Complétez votre réflexion avec notre guide sur les <a href=\"/fr/careers/regles-cv-belge\">règles du CV belge</a> pour aligner l'ensemble de votre candidature sur les attentes locales.",
   },
@@ -917,12 +912,11 @@ export const articles: Article[] = [
         body: `<p>Une page maximum, trois à quatre paragraphes. Adaptez la police et la mise en page à celles de votre CV pour un ensemble cohérent. Soumettez au format PDF, sauf indication contraire de l'employeur. Les erreurs les plus fréquentes : une lettre non adaptée à l'offre, une réécriture pure et simple du CV, des formules de flatterie sans substance ("j'admire votre entreprise" sans préciser pourquoi), et bien sûr les fautes d'orthographe — encore plus disqualifiantes ici que sur un CV, puisque le texte entier est rédigé par vous.</p>
 <p>CVixeo génère une base de lettre de motivation alignée sur votre CV, que vous pouvez ensuite personnaliser avec les détails spécifiques à chaque entreprise.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>La lettre de motivation est-elle toujours obligatoire en Belgique ?</strong><br/>Non, mais elle reste souvent lue attentivement, en particulier dans le secteur public et les grandes entreprises traditionnelles.</p>
-<p><strong>Une lettre de motivation générique vaut-elle mieux que pas de lettre du tout ?</strong><br/>Pas nécessairement : une lettre visiblement non adaptée peut donner une impression de désintérêt plus forte que son absence.</p>
-<p><strong>Faut-il adresser la lettre à une personne nommée ?</strong><br/>C'est préférable dès que possible ; à défaut, "Madame, Monsieur," reste une formule acceptable.</p>`,
-      },
+    ],
+    faq: [
+      { q: "La lettre de motivation est-elle toujours obligatoire en Belgique ?", a: "Non, mais elle reste souvent lue attentivement, en particulier dans le secteur public et les grandes entreprises traditionnelles." },
+      { q: "Une lettre de motivation générique vaut-elle mieux que pas de lettre du tout ?", a: "Pas nécessairement : une lettre visiblement non adaptée peut donner une impression de désintérêt plus forte que son absence." },
+      { q: "Faut-il adresser la lettre à une personne nommée ?", a: "C'est préférable dès que possible ; à défaut, \"Madame, Monsieur,\" reste une formule acceptable." },
     ],
     conclusion: "Une lettre de motivation réussie ne compense pas un CV faible, mais elle fait souvent la différence entre deux candidatures autrement équivalentes. Elle prouve que vous avez pris le temps de comprendre le poste et l'entreprise — un effort de plus en plus rare, et donc de plus en plus remarqué. Associez-la à un CV bien structuré et adapté à l'offre : consultez notre guide pour <a href=\"/fr/careers/adapter-cv-offre-emploi-belgique\">adapter votre CV à une offre d'emploi en Belgique</a>. Vous êtes étudiant ? Voyez notre modèle de <a href=\"/fr/careers/lettre-motivation-job-etudiant-belgique\">lettre de motivation pour un job étudiant</a>. Générez votre lettre de motivation avec CVixeo et gagnez un temps précieux sur chaque candidature.",
   },
@@ -954,12 +948,11 @@ export const articles: Article[] = [
         heading: "Aligner les compétences mises en avant avec l'offre visée",
         body: `<p>La rubrique compétences est l'une des sections les plus faciles à adapter d'une candidature à l'autre : réordonnez-la pour faire apparaître en premier les compétences explicitement recherchées dans l'offre. Cette technique s'inscrit dans une démarche plus large que nous détaillons dans <a href="/fr/careers/adapter-cv-offre-emploi-belgique">comment adapter votre CV à une offre d'emploi en Belgique</a>.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Combien de compétences faut-il lister sur un CV ?</strong><br/>Mieux vaut dix à quinze compétences réellement démontrées qu'une longue liste diluée de mots génériques.</p>
-<p><strong>Faut-il inclure des soft skills comme "travail d'équipe" ?</strong><br/>Uniquement si vous pouvez les illustrer par un exemple concret ailleurs dans le CV ; sinon, elles n'apportent aucune valeur différenciante.</p>
-<p><strong>Faut-il adapter la liste de compétences à chaque offre ?</strong><br/>Oui, réordonner cette section selon les priorités de l'offre est l'un des ajustements les plus rapides et les plus efficaces.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Combien de compétences faut-il lister sur un CV ?", a: "Mieux vaut dix à quinze compétences réellement démontrées qu'une longue liste diluée de mots génériques." },
+      { q: "Faut-il inclure des soft skills comme \"travail d'équipe\" ?", a: "Uniquement si vous pouvez les illustrer par un exemple concret ailleurs dans le CV ; sinon, elles n'apportent aucune valeur différenciante." },
+      { q: "Faut-il adapter la liste de compétences à chaque offre ?", a: "Oui, réordonner cette section selon les priorités de l'offre est l'un des ajustements les plus rapides et les plus efficaces." },
     ],
     conclusion: "Une rubrique compétences efficace n'est jamais une liste de mots à la mode : c'est un résumé précis, organisé et démontrable de ce que vous savez réellement faire. Prenez le temps de vérifier, compétence par compétence, qu'elle est à la fois spécifique et illustrée ailleurs dans votre CV. Avec CVixeo, structurez vos compétences par catégorie et laissez l'outil vous suggérer une formulation professionnelle alignée sur votre poste cible.",
   },
@@ -1003,12 +996,11 @@ export const articles: Article[] = [
         heading: "Réseauter et diversifier ses canaux de recherche",
         body: `<p>Au-delà des offres publiées sur Actiris ou LinkedIn, une part significative des postes à Bruxelles se pourvoit par réseau, en particulier dans le secteur associatif, les institutions internationales et les PME. Participer à des événements professionnels, rejoindre des groupes sectoriels sur LinkedIn, et solliciter des entretiens informels ("informational interviews") auprès de personnes travaillant déjà dans le secteur visé multiplie les points d'entrée. Les agences d'intérim et de recrutement généralistes ou spécialisées jouent également un rôle important sur le marché bruxellois — notre guide sur <a href="/fr/careers/agences-interim-recrutement-belgique">les agences d'intérim et de recrutement en Belgique</a> explique comment les utiliser efficacement.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Faut-il parler néerlandais pour travailler à Bruxelles ?</strong><br/>Ce n'est pas systématiquement exigé, mais un niveau fonctionnel élargit sensiblement le nombre d'offres accessibles.</p>
-<p><strong>Faut-il obligatoirement s'inscrire à Actiris pour chercher un emploi à Bruxelles ?</strong><br/>L'inscription n'est pas une obligation légale pour candidater, mais elle donne accès à l'accompagnement et aux offres centralisées, et conditionne certains droits sociaux.</p>
-<p><strong>Les institutions européennes recrutent-elles facilement des profils belges ?</strong><br/>Elles publient leurs propres portails de carrière avec des procédures de sélection spécifiques, souvent distinctes des canaux classiques de recrutement.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Faut-il parler néerlandais pour travailler à Bruxelles ?", a: "Ce n'est pas systématiquement exigé, mais un niveau fonctionnel élargit sensiblement le nombre d'offres accessibles." },
+      { q: "Faut-il obligatoirement s'inscrire à Actiris pour chercher un emploi à Bruxelles ?", a: "L'inscription n'est pas une obligation légale pour candidater, mais elle donne accès à l'accompagnement et aux offres centralisées, et conditionne certains droits sociaux." },
+      { q: "Les institutions européennes recrutent-elles facilement des profils belges ?", a: "Elles publient leurs propres portails de carrière avec des procédures de sélection spécifiques, souvent distinctes des canaux classiques de recrutement." },
     ],
     conclusion: "Trouver un emploi à Bruxelles en 2026 suppose de combiner plusieurs leviers : une inscription active auprès d'Actiris, une compréhension fine des secteurs qui recrutent réellement, une présentation honnête et stratégique de son niveau de langues, et une recherche qui ne se limite pas aux plateformes d'offres en ligne. La région offre une densité d'opportunités rare en Belgique — à condition d'adapter sa méthode à ses spécificités locales. Créez un CV professionnel adapté au marché bruxellois avec CVixeo, et retrouvez nos guides sur Actiris, le premier emploi et les agences de recrutement pour compléter votre stratégie.",
   },
@@ -1042,12 +1034,11 @@ export const articles: Article[] = [
         heading: "S'inscrire chez Actiris dès la fin des études",
         body: `<p>Dès la fin de vos études, l'inscription auprès d'<a href="https://www.actiris.brussels/fr/citoyens/comment-m-inscrire-ou-me-reinscrire/" target="_blank" rel="noopener noreferrer">Actiris</a> donne accès à un accompagnement spécifique pour les jeunes diplômés, ainsi qu'à des offres de stages et de premiers emplois centralisées. Cette inscription peut également conditionner l'ouverture de certains droits sociaux liés au statut de demandeur d'emploi — voir notre guide sur <a href="/fr/careers/onem-demarches-demandeurs-emploi-belgique">les démarches ONEM pour les demandeurs d'emploi</a> pour comprendre ce mécanisme.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Comment remplir un CV sans expérience professionnelle ?</strong><br/>En valorisant les stages, jobs étudiants, projets académiques et engagements associatifs comme des expériences à part entière, décrits avec contexte, responsabilités et résultat.</p>
-<p><strong>Le bilinguisme compte-t-il davantage pour un premier emploi ?</strong><br/>Oui, de nombreux employeurs bruxellois le valorisent particulièrement chez les jeunes candidats, avant qu'il ne devienne plus rare à mesurer que la carrière avance.</p>
-<p><strong>Faut-il s'inscrire à Actiris dès la fin des études ?</strong><br/>C'est recommandé : cela donne accès à un accompagnement spécifique et peut conditionner certains droits sociaux.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Comment remplir un CV sans expérience professionnelle ?", a: "En valorisant les stages, jobs étudiants, projets académiques et engagements associatifs comme des expériences à part entière, décrits avec contexte, responsabilités et résultat." },
+      { q: "Le bilinguisme compte-t-il davantage pour un premier emploi ?", a: "Oui, de nombreux employeurs bruxellois le valorisent particulièrement chez les jeunes candidats, avant qu'il ne devienne plus rare à mesurer que la carrière avance." },
+      { q: "Faut-il s'inscrire à Actiris dès la fin des études ?", a: "C'est recommandé : cela donne accès à un accompagnement spécifique et peut conditionner certains droits sociaux." },
     ],
     conclusion: "Un premier emploi à Bruxelles se prépare avec la même rigueur qu'une candidature expérimentée, mais avec des leviers différents : compétences transférables issues des stages et jobs étudiants, formation valorisée en détail, et bilinguisme mis en avant chaque fois qu'il existe, même partiellement. La patience et le nombre de candidatures jouent également un rôle : un premier emploi demande souvent plus de candidatures qu'un poste ultérieur, simplement parce que le dossier est encore léger. Créez votre premier CV professionnel avec CVixeo — la structure adaptée aux profils juniors est intégrée par défaut.",
   },
@@ -1081,12 +1072,11 @@ export const articles: Article[] = [
         heading: "Gérer des délais de recrutement parfois longs",
         body: `<p>Certains processus de recrutement à Bruxelles, en particulier dans le secteur public, les institutions européennes ou les grandes organisations internationales, peuvent s'étendre sur plusieurs mois entre la candidature et la décision finale. Cette réalité n'est pas le signe d'un désintérêt de l'employeur : elle reflète souvent des processus de sélection formalisés à plusieurs étapes. Continuez à candidater activement pendant cette période plutôt que de mettre votre recherche en pause dans l'attente d'une réponse.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Combien de candidatures faut-il envoyer par semaine ?</strong><br/>Dix à quinze candidatures réellement ciblées valent mieux que cinquante candidatures génériques.</p>
-<p><strong>Pourquoi certains processus de recrutement à Bruxelles sont-ils si longs ?</strong><br/>Le secteur public et les institutions internationales suivent souvent des procédures de sélection formalisées à plusieurs étapes, ce qui allonge les délais sans refléter un désintérêt.</p>
-<p><strong>Faut-il arrêter de candidater ailleurs en attendant une réponse ?</strong><br/>Non, il est recommandé de continuer activement sa recherche pendant tout processus de recrutement, même avancé.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Combien de candidatures faut-il envoyer par semaine ?", a: "Dix à quinze candidatures réellement ciblées valent mieux que cinquante candidatures génériques." },
+      { q: "Pourquoi certains processus de recrutement à Bruxelles sont-ils si longs ?", a: "Le secteur public et les institutions internationales suivent souvent des procédures de sélection formalisées à plusieurs étapes, ce qui allonge les délais sans refléter un désintérêt." },
+      { q: "Faut-il arrêter de candidater ailleurs en attendant une réponse ?", a: "Non, il est recommandé de continuer activement sa recherche pendant tout processus de recrutement, même avancé." },
     ],
     conclusion: "Réussir sa recherche d'emploi à Bruxelles demande de la méthode autant que des candidatures de qualité : structurez votre démarche, diversifiez vos sources d'offres, préparez sérieusement chaque entretien, et acceptez des délais parfois plus longs que dans d'autres régions. Ces principes, combinés à un CV et une lettre de motivation bien adaptés, maximisent vos chances sur un marché dense mais riche en opportunités. Créez votre CV professionnel avec CVixeo et suivez nos guides sur Actiris et le premier emploi pour compléter votre préparation.",
   },
@@ -1128,12 +1118,11 @@ export const articles: Article[] = [
         heading: "Actiris n'est pas le seul organisme : bien choisir selon sa situation",
         body: `<p>Actiris est l'interlocuteur pour toute personne domiciliée à Bruxelles, mais la Belgique compte deux autres services régionaux équivalents : le <a href="https://www.leforem.be" target="_blank" rel="noopener noreferrer">Forem</a> pour la Wallonie et le <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">VDAB</a> pour la Flandre. Si vous envisagez une recherche d'emploi élargie à d'autres régions, notre comparatif <a href="/fr/careers/forem-actiris-vdab-quel-organisme-choisir">Forem, Actiris ou VDAB : quel organisme choisir</a> explique les règles d'affiliation et les différences pratiques entre ces trois services.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>L'inscription à Actiris est-elle payante ?</strong><br/>Non, l'inscription et l'accompagnement proposés par Actiris sont entièrement gratuits.</p>
-<p><strong>Peut-on s'inscrire à Actiris sans carte d'identité électronique ?</strong><br/>Un lecteur eID ou l'application itsme est généralement nécessaire ; en cas de difficulté, un rendez-vous en agence permet d'être accompagné dans la démarche.</p>
-<p><strong>Que se passe-t-il si mon dossier Actiris devient inactif ?</strong><br/>Cela peut interrompre l'accès à certains services et affecter des droits sociaux liés au statut de demandeur d'emploi ; une réinscription est alors nécessaire.</p>`,
-      },
+    ],
+    faq: [
+      { q: "L'inscription à Actiris est-elle payante ?", a: "Non, l'inscription et l'accompagnement proposés par Actiris sont entièrement gratuits." },
+      { q: "Peut-on s'inscrire à Actiris sans carte d'identité électronique ?", a: "Un lecteur eID ou l'application itsme est généralement nécessaire ; en cas de difficulté, un rendez-vous en agence permet d'être accompagné dans la démarche." },
+      { q: "Que se passe-t-il si mon dossier Actiris devient inactif ?", a: "Cela peut interrompre l'accès à certains services et affecter des droits sociaux liés au statut de demandeur d'emploi ; une réinscription est alors nécessaire." },
     ],
     conclusion: "S'inscrire auprès d'Actiris est la première étape concrète d'une recherche d'emploi structurée à Bruxelles : elle ouvre l'accès aux offres, à l'accompagnement personnalisé et, selon votre situation, à certains droits sociaux. La démarche est gratuite et peut se faire intégralement en ligne pour la majorité des situations. Une fois inscrit, complétez votre dossier avec un CV professionnel et adapté : créez le vôtre avec CVixeo et retrouvez notre guide complet pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a>.",
   },
@@ -1170,12 +1159,11 @@ export const articles: Article[] = [
         heading: "Les obligations du demandeur d'emploi indemnisé",
         body: `<p>Percevoir des allocations de chômage implique des obligations concrètes : rester disponible pour le marché du travail, répondre aux convocations de votre service régional de l'emploi, participer aux entretiens de suivi, et accepter les offres d'emploi jugées "convenables" au sens de la réglementation. Le non-respect de ces obligations peut entraîner une suspension temporaire ou définitive du droit aux allocations. Les démarches de recherche d'emploi actives et documentées (candidatures envoyées, entretiens réalisés) sont généralement demandées lors des entretiens de suivi.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>L'ONEM verse-t-il directement les allocations de chômage ?</strong><br/>Non : l'ONEM fixe les règles et les montants, mais le paiement effectif passe par votre syndicat ou par la CAPAC.</p>
-<p><strong>La réforme de mars 2026 concerne-t-elle tout le monde ?</strong><br/>Non, plusieurs catégories restent exemptées (55 ans et plus avec 30 ans de carrière, certains travailleurs des arts, RCC, entre autres) — vérifiez votre situation auprès de l'ONEM.</p>
-<p><strong>Que se passe-t-il en cas de fin de droit ?</strong><br/>Il est recommandé de vérifier sa situation à l'avance, d'intensifier sa recherche d'emploi via son service régional, et de contacter le CPAS si les ressources deviennent insuffisantes.</p>`,
-      },
+    ],
+    faq: [
+      { q: "L'ONEM verse-t-il directement les allocations de chômage ?", a: "Non : l'ONEM fixe les règles et les montants, mais le paiement effectif passe par votre syndicat ou par la CAPAC." },
+      { q: "La réforme de mars 2026 concerne-t-elle tout le monde ?", a: "Non, plusieurs catégories restent exemptées (55 ans et plus avec 30 ans de carrière, certains travailleurs des arts, RCC, entre autres) — vérifiez votre situation auprès de l'ONEM." },
+      { q: "Que se passe-t-il en cas de fin de droit ?", a: "Il est recommandé de vérifier sa situation à l'avance, d'intensifier sa recherche d'emploi via son service régional, et de contacter le CPAS si les ressources deviennent insuffisantes." },
     ],
     conclusion: "L'ONEM reste l'institution de référence pour comprendre vos droits et obligations en tant que demandeur d'emploi indemnisé en Belgique, mais la réforme entrée en vigueur en mars 2026 a modifié en profondeur la durée maximale d'indemnisation. Si vous êtes concerné, vérifiez votre situation individuelle directement sur le site de l'ONEM ou auprès de votre organisme de paiement, les règles transitoires étant spécifiques à chaque situation. En parallèle de vos démarches administratives, structurez activement votre recherche d'emploi : consultez notre guide pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a> et créez un CV professionnel avec CVixeo pour candidater efficacement dès aujourd'hui.",
   },
@@ -1215,12 +1203,11 @@ export const articles: Article[] = [
 <li><strong>Vous cherchez un emploi hors de votre région :</strong> consultez également les offres et ressources de l'organisme de la région visée, en complément de votre inscription principale.</li>
 </ul>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Puis-je m'inscrire à la fois à Actiris et au VDAB ?</strong><br/>Votre inscription principale dépend de votre domicile, mais rien n'empêche de consulter les offres et ressources d'un autre organisme si vous visez une autre région.</p>
-<p><strong>Le VDAB propose-t-il un accompagnement en français ?</strong><br/>Oui, une section entièrement en français existe pour les francophones souhaitant travailler en Flandre, avec certains conseillers pouvant assister en français.</p>
-<p><strong>Le fonctionnement diffère-t-il beaucoup entre les trois organismes ?</strong><br/>La mission est similaire (accompagnement, offres, formations), mais les priorités sectorielles reflètent le tissu économique propre à chaque région.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Puis-je m'inscrire à la fois à Actiris et au VDAB ?", a: "Votre inscription principale dépend de votre domicile, mais rien n'empêche de consulter les offres et ressources d'un autre organisme si vous visez une autre région." },
+      { q: "Le VDAB propose-t-il un accompagnement en français ?", a: "Oui, une section entièrement en français existe pour les francophones souhaitant travailler en Flandre, avec certains conseillers pouvant assister en français." },
+      { q: "Le fonctionnement diffère-t-il beaucoup entre les trois organismes ?", a: "La mission est similaire (accompagnement, offres, formations), mais les priorités sectorielles reflètent le tissu économique propre à chaque région." },
     ],
     conclusion: "Le choix entre Forem, Actiris et VDAB n'est pas vraiment un choix : il découle directement de votre région de domicile. La bonne stratégie, si vous envisagez une mobilité inter-régionale, consiste à rester inscrit auprès de votre organisme de résidence tout en consultant activement les offres et ressources de la région visée. Une fois votre organisme identifié et votre inscription faite, structurez votre candidature : créez un CV professionnel avec CVixeo, adapté à la région et au secteur que vous ciblez.",
   },
@@ -1255,12 +1242,11 @@ export const articles: Article[] = [
         heading: "Les limites à connaître",
         body: `<p>L'intérim n'offre pas toujours la stabilité d'un contrat à durée indéterminée direct, et certaines missions restent de courte durée. Il reste néanmoins un moyen reconnu d'accéder à une entreprise, de démontrer sa valeur en situation réelle, et d'obtenir parfois une embauche définitive à l'issue d'une ou plusieurs missions. Pour les profils juniors ou en reconversion, l'intérim peut également constituer une façon d'acquérir une première expérience concrète dans un nouveau secteur.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Une agence d'intérim peut-elle me facturer ses services ?</strong><br/>Non, l'inscription et l'accompagnement sont toujours gratuits pour le candidat ; le service est facturé à l'entreprise cliente.</p>
-<p><strong>Faut-il s'inscrire à plusieurs agences en même temps ?</strong><br/>Oui, s'inscrire auprès de deux ou trois agences pertinentes pour votre secteur élargit vos opportunités sans coût supplémentaire.</p>
-<p><strong>L'intérim peut-il mener à un contrat fixe ?</strong><br/>Oui, de nombreuses missions d'intérim débouchent sur une embauche définitive, en particulier via l'intérim dit "d'insertion".</p>`,
-      },
+    ],
+    faq: [
+      { q: "Une agence d'intérim peut-elle me facturer ses services ?", a: "Non, l'inscription et l'accompagnement sont toujours gratuits pour le candidat ; le service est facturé à l'entreprise cliente." },
+      { q: "Faut-il s'inscrire à plusieurs agences en même temps ?", a: "Oui, s'inscrire auprès de deux ou trois agences pertinentes pour votre secteur élargit vos opportunités sans coût supplémentaire." },
+      { q: "L'intérim peut-il mener à un contrat fixe ?", a: "Oui, de nombreuses missions d'intérim débouchent sur une embauche définitive, en particulier via l'intérim dit \"d'insertion\"." },
     ],
     conclusion: "Les agences d'intérim et de recrutement sont un complément utile, jamais un substitut, à une recherche d'emploi active et bien structurée. Utilisées en parallèle des services publics régionaux et de vos candidatures directes, elles élargissent vos points d'entrée sur le marché du travail belge, en particulier dans les secteurs où la rotation de personnel est élevée. Préparez un CV professionnel avec CVixeo avant de vous inscrire auprès d'une agence — un dossier soigné dès le premier entretien avec un consultant facilite un placement plus rapide et plus pertinent.",
   },
@@ -1753,16 +1739,15 @@ export const articles: Article[] = [
         heading: "Organismes vers qui se tourner",
         body: `<p>Plusieurs institutions publiques accompagnent les personnes en recherche d'emploi ou en fin de droit en Belgique : l'<a href="https://www.onem.be" target="_blank" rel="noopener noreferrer">ONEM</a> pour tout ce qui concerne les allocations de chômage ; <a href="https://www.actiris.brussels" target="_blank" rel="noopener noreferrer">Actiris</a>, <a href="https://www.leforem.be" target="_blank" rel="noopener noreferrer">le Forem</a> ou le <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">VDAB</a> selon votre région pour l'accompagnement à la recherche d'emploi et les offres disponibles ; le <a href="https://emploi.belgique.be/fr" target="_blank" rel="noopener noreferrer">SPF Emploi, Travail et Concertation sociale</a> pour les questions de droit du travail ; et les CPAS locaux pour les situations de précarité financière. Les agences d'intérim et de recrutement privées constituent un complément utile — voir notre guide sur <a href="/fr/careers/agences-interim-recrutement-belgique">les agences d'intérim et de recrutement en Belgique</a>.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Quelle est la différence entre le taux de chômage BIT et le nombre de chômeurs indemnisés ?</strong><br/>Le taux BIT de Statbel (6,1% au T2 2026) est une estimation statistique de toute personne sans emploi selon les critères internationaux ; le nombre de l'ONEM (211 973 en mai 2026) est un comptage administratif des personnes qui perçoivent effectivement une allocation.</p>
-<p><strong>Combien y a-t-il de chômeurs en Belgique en 2026 ?</strong><br/>Environ 332 000 personnes au sens du BIT au deuxième trimestre 2026 (Statbel), et 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026 (ONEM). Les deux chiffres mesurent des populations différentes.</p>
-<p><strong>Le nombre de chômeurs a-t-il vraiment baissé en 2026 ?</strong><br/>Le nombre de chômeurs indemnisés (ONEM) a nettement baissé, principalement du fait de la réforme ; le taux de chômage BIT (Statbel), plus stable, mesure une réalité différente. Une fin de droit ne signifie pas forcément un retour à l'emploi.</p>
-<p><strong>Peut-on prévoir le nombre de chômeurs fin 2026 ?</strong><br/>Non : ni Statbel ni l'ONEM ne publient de prévision chiffrée pour une année en cours, seulement des constats mensuels ou trimestriels déjà observés.</p>
-<p><strong>Qui est concerné par la réforme du chômage de mars 2026 ?</strong><br/>Toute personne percevant des allocations de chômage complet ou une allocation d'insertion, avec des mesures transitoires échelonnées selon l'ancienneté et la catégorie, et plusieurs exemptions prévues (55 ans et plus avec 30 ans de carrière, RCC, entre autres).</p>
-<p><strong>Où trouver les chiffres officiels et à jour du chômage en Belgique ?</strong><br/>Sur les pages statistiques de <a href="https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage" target="_blank" rel="noopener noreferrer">Statbel</a> (trimestrielles) et de l'<a href="https://www.onem.be/statistiques" target="_blank" rel="noopener noreferrer">ONEM</a> (mensuelles).</p>
-<p><strong>Que faire si mes allocations de chômage prennent fin ?</strong><br/>Vérifiez votre situation auprès de votre organisme de paiement, intensifiez votre recherche via votre service régional de l'emploi, et contactez le CPAS de votre commune si vos ressources deviennent insuffisantes.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Quelle est la différence entre le taux de chômage BIT et le nombre de chômeurs indemnisés ?", a: "Le taux BIT de Statbel (6,1% au T2 2026) est une estimation statistique de toute personne sans emploi selon les critères internationaux ; le nombre de l'ONEM (211 973 en mai 2026) est un comptage administratif des personnes qui perçoivent effectivement une allocation." },
+      { q: "Combien y a-t-il de chômeurs en Belgique en 2026 ?", a: "Environ 332 000 personnes au sens du BIT au deuxième trimestre 2026 (Statbel), et 211 973 chômeurs complets indemnisés demandeurs d'emploi en mai 2026 (ONEM). Les deux chiffres mesurent des populations différentes." },
+      { q: "Le nombre de chômeurs a-t-il vraiment baissé en 2026 ?", a: "Le nombre de chômeurs indemnisés (ONEM) a nettement baissé, principalement du fait de la réforme ; le taux de chômage BIT (Statbel), plus stable, mesure une réalité différente. Une fin de droit ne signifie pas forcément un retour à l'emploi." },
+      { q: "Peut-on prévoir le nombre de chômeurs fin 2026 ?", a: "Non : ni Statbel ni l'ONEM ne publient de prévision chiffrée pour une année en cours, seulement des constats mensuels ou trimestriels déjà observés." },
+      { q: "Qui est concerné par la réforme du chômage de mars 2026 ?", a: "Toute personne percevant des allocations de chômage complet ou une allocation d'insertion, avec des mesures transitoires échelonnées selon l'ancienneté et la catégorie, et plusieurs exemptions prévues (55 ans et plus avec 30 ans de carrière, RCC, entre autres)." },
+      { q: "Où trouver les chiffres officiels et à jour du chômage en Belgique ?", a: "Sur les pages statistiques de Statbel (trimestrielles) et de l'ONEM (mensuelles)." },
+      { q: "Que faire si mes allocations de chômage prennent fin ?", a: "Vérifiez votre situation auprès de votre organisme de paiement, intensifiez votre recherche via votre service régional de l'emploi, et contactez le CPAS de votre commune si vos ressources deviennent insuffisantes." },
     ],
     conclusion: "Le chômage en Belgique se lit à travers plusieurs indicateurs complémentaires, jamais interchangeables : le taux de chômage BIT de Statbel (6,1% au deuxième trimestre 2026), le nombre de chômeurs indemnisés de l'ONEM (211 973 en mai 2026, en forte baisse), et des indicateurs régionaux spécifiques comme le taux administratif d'Actiris à Bruxelles. La réforme de l'assurance chômage entrée en vigueur le 1ᵉʳ mars 2026 explique une large part de l'évolution récente de ces chiffres, avec des mesures transitoires qui continueront à produire des effets statistiques dans les prochains mois. Cet article sera mis à jour à mesure que Statbel et l'ONEM publient de nouvelles données. Si votre situation professionnelle est concernée par ces évolutions, la meilleure préparation reste une recherche d'emploi active et un dossier de candidature solide : créez votre CV professionnel avec CVixeo et consultez notre guide pour <a href=\"/fr/careers/trouver-emploi-bruxelles-guide-2026\">trouver un emploi à Bruxelles</a>.",
   },
@@ -1813,12 +1798,11 @@ export const articles: Article[] = [
         body: `<p>Envoyer le même CV générique à toutes les offres reste l'une des erreurs les plus fréquentes. Un CV adapté, qui reprend le vocabulaire précis de chaque annonce, obtient un score ATS plus élevé et retient davantage l'attention du recruteur. Ce travail prend une quinzaine de minutes une fois que votre CV de base est bien structuré.</p>
 <p>CVixeo génère des CV structurés pour passer les filtres ATS tout en restant agréables à lire pour un recruteur humain, et permet de comparer directement votre CV à une offre d'emploi pour repérer les mots-clés manquants.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Toutes les entreprises françaises utilisent-elles un ATS ?</strong><br/>Non, les PME et certaines administrations pratiquent encore une lecture humaine directe, mais les grandes entreprises et de nombreux cabinets de recrutement y ont largement recours.</p>
-<p><strong>Un CV avec un design graphique original passe-t-il un ATS ?</strong><br/>Cela dépend fortement du logiciel utilisé pour le créer. Un modèle avec colonnes multiples ou éléments graphiques complexes présente un risque réel de mauvaise extraction.</p>
-<p><strong>Comment savoir si mon CV est réellement compatible ATS ?</strong><br/>Copiez son contenu dans un éditeur de texte simple : s'il reste lisible et ordonné, la structure est probablement correcte.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Toutes les entreprises françaises utilisent-elles un ATS ?", a: "Non, les PME et certaines administrations pratiquent encore une lecture humaine directe, mais les grandes entreprises et de nombreux cabinets de recrutement y ont largement recours." },
+      { q: "Un CV avec un design graphique original passe-t-il un ATS ?", a: "Cela dépend fortement du logiciel utilisé pour le créer. Un modèle avec colonnes multiples ou éléments graphiques complexes présente un risque réel de mauvaise extraction." },
+      { q: "Comment savoir si mon CV est réellement compatible ATS ?", a: "Copiez son contenu dans un éditeur de texte simple : s'il reste lisible et ordonné, la structure est probablement correcte." },
     ],
     conclusion: "Un CV compatible ATS en France repose sur une mise en page simple, des intitulés standards, un format PDF texte, et un vocabulaire aligné sur celui de chaque offre. Ces règles ne s'opposent pas à un CV agréable à lire — au contraire, elles produisent généralement un document plus clair, y compris pour un recruteur humain. Consultez également nos guides sur <a href=\"/fr/careers/cv-avec-ou-sans-photo-france\">le CV avec ou sans photo</a> et <a href=\"/fr/careers/lettre-motivation-france\">la lettre de motivation</a> pour compléter votre candidature. Créez votre CV professionnel avec CVixeo : la structure compatible ATS est prise en charge automatiquement.",
   },
@@ -1852,12 +1836,11 @@ export const articles: Article[] = [
         body: `<p>Dans le doute, l'absence de photo reste le choix le plus sûr en France : elle est neutre dans la quasi-totalité des secteurs et évite tout risque de biais de sélection. Si le secteur visé est fortement relationnel et que vous disposez d'une photo réellement professionnelle, l'inclure reste acceptable, sans être un avantage décisif.</p>
 <p>Avec CVixeo, vous pouvez générer votre CV avec ou sans photo en quelques clics selon la candidature visée.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Un recruteur peut-il légalement demander une photo ?</strong><br/>Rien n'oblige un candidat à en fournir une, et son absence ne peut légalement justifier un rejet de candidature.</p>
-<p><strong>La photo est-elle plus courante pour les postes juniors ?</strong><br/>Non, son usage dépend davantage du secteur que du niveau d'expérience du candidat.</p>
-<p><strong>Faut-il retirer la photo d'un CV existant ?</strong><br/>Si la photo est ancienne, de mauvaise qualité ou peu professionnelle, la retirer est généralement la meilleure option.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Un recruteur peut-il légalement demander une photo ?", a: "Rien n'oblige un candidat à en fournir une, et son absence ne peut légalement justifier un rejet de candidature." },
+      { q: "La photo est-elle plus courante pour les postes juniors ?", a: "Non, son usage dépend davantage du secteur que du niveau d'expérience du candidat." },
+      { q: "Faut-il retirer la photo d'un CV existant ?", a: "Si la photo est ancienne, de mauvaise qualité ou peu professionnelle, la retirer est généralement la meilleure option." },
     ],
     conclusion: "La photo de CV en France n'est ni interdite ni obligatoire : c'est un choix qui dépend du secteur visé et de la qualité de la photo disponible. En cas de doute, l'absence de photo reste l'option la plus sûre et la plus largement acceptée aujourd'hui. Complétez votre réflexion avec notre guide pour <a href=\"/fr/careers/cv-ats-compatible-france\">créer un CV compatible ATS</a> et créez le vôtre avec CVixeo.",
   },
@@ -1889,12 +1872,11 @@ export const articles: Article[] = [
         heading: "Adapter les compétences mises en avant à chaque offre",
         body: `<p>Réordonnez votre rubrique compétences pour faire apparaître en premier celles explicitement recherchées dans l'offre visée. Cet ajustement, rapide à réaliser, s'inscrit dans une démarche plus large que nous détaillons dans notre guide pour <a href="/fr/careers/ia-adapter-cv-offre-emploi">utiliser l'IA pour adapter son CV à une offre d'emploi</a>.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Combien de compétences faut-il lister sur un CV ?</strong><br/>Dix à quinze compétences réellement démontrées valent mieux qu'une longue liste diluée de termes génériques.</p>
-<p><strong>Faut-il inclure des soft skills comme "travail d'équipe" ?</strong><br/>Uniquement si vous pouvez les illustrer par un exemple concret ailleurs dans le CV.</p>
-<p><strong>Les niveaux de langue doivent-ils être précisés ?</strong><br/>Oui, une échelle reconnue (par exemple le CECRL, de A1 à C2) est toujours plus crédible qu'une mention vague comme "bon niveau".</p>`,
-      },
+    ],
+    faq: [
+      { q: "Combien de compétences faut-il lister sur un CV ?", a: "Dix à quinze compétences réellement démontrées valent mieux qu'une longue liste diluée de termes génériques." },
+      { q: "Faut-il inclure des soft skills comme \"travail d'équipe\" ?", a: "Uniquement si vous pouvez les illustrer par un exemple concret ailleurs dans le CV." },
+      { q: "Les niveaux de langue doivent-ils être précisés ?", a: "Oui, une échelle reconnue (par exemple le CECRL, de A1 à C2) est toujours plus crédible qu'une mention vague comme \"bon niveau\"." },
     ],
     conclusion: "Une rubrique compétences efficace n'est jamais une liste de mots à la mode : c'est un résumé précis, organisé et démontrable de ce que vous savez réellement faire. Prenez le temps de vérifier, compétence par compétence, qu'elle est à la fois spécifique et illustrée ailleurs dans votre CV. Avec CVixeo, structurez vos compétences par catégorie et laissez l'outil vous suggérer une formulation professionnelle adaptée à votre poste cible.",
   },
@@ -1930,12 +1912,11 @@ export const articles: Article[] = [
         body: `<p>Une page maximum, trois à quatre paragraphes. Adaptez la police et la mise en page à celles de votre CV. Soumettez au format PDF, sauf indication contraire. Les erreurs les plus fréquentes : une lettre non adaptée à l'offre, une réécriture pure et simple du CV, des formules de flatterie sans substance, et bien sûr les fautes d'orthographe.</p>
 <p>CVixeo génère une base de lettre de motivation alignée sur votre CV, que vous pouvez ensuite personnaliser avec les détails spécifiques à chaque entreprise.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>La lettre de motivation est-elle toujours exigée en France ?</strong><br/>Non, certaines entreprises ne la demandent plus explicitement, mais elle reste souvent lue attentivement quand elle est fournie.</p>
-<p><strong>Une lettre générique vaut-elle mieux que pas de lettre ?</strong><br/>Pas nécessairement : une lettre visiblement non adaptée peut donner une impression de désintérêt plus forte que son absence.</p>
-<p><strong>Faut-il citer des chiffres dans une lettre de motivation ?</strong><br/>Oui, un exemple chiffré rend votre argumentation nettement plus crédible qu'une affirmation générale.</p>`,
-      },
+    ],
+    faq: [
+      { q: "La lettre de motivation est-elle toujours exigée en France ?", a: "Non, certaines entreprises ne la demandent plus explicitement, mais elle reste souvent lue attentivement quand elle est fournie." },
+      { q: "Une lettre générique vaut-elle mieux que pas de lettre ?", a: "Pas nécessairement : une lettre visiblement non adaptée peut donner une impression de désintérêt plus forte que son absence." },
+      { q: "Faut-il citer des chiffres dans une lettre de motivation ?", a: "Oui, un exemple chiffré rend votre argumentation nettement plus crédible qu'une affirmation générale." },
     ],
     conclusion: "Une lettre de motivation réussie ne compense pas un CV faible, mais elle fait souvent la différence entre deux candidatures autrement équivalentes. Associez-la à un CV bien structuré : consultez notre guide pour <a href=\"/fr/careers/cv-ats-compatible-france\">créer un CV compatible ATS</a>. Générez votre lettre de motivation avec CVixeo et gagnez un temps précieux sur chaque candidature.",
   },
@@ -1977,12 +1958,11 @@ export const articles: Article[] = [
         body: `<p>Utiliser cinq plateformes sans méthode conduit souvent à une dispersion inefficace. Un tableau de suivi simple (entreprise, poste, plateforme, date de candidature, statut) permet de garder une vision claire de sa recherche et d'éviter les candidatures en double. Privilégiez la qualité : dix candidatures réellement adaptées à l'offre valent mieux que cinquante candidatures génériques.</p>
 <p>Créez un CV professionnel avec CVixeo et adaptez-le rapidement à chaque offre repérée sur ces différentes plateformes.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Faut-il utiliser toutes les plateformes en même temps ?</strong><br/>Non, mieux vaut combiner deux ou trois canaux pertinents pour votre profil plutôt que de se disperser sur un trop grand nombre de sites.</p>
-<p><strong>Les candidatures spontanées fonctionnent-elles vraiment ?</strong><br/>Oui, en particulier auprès des PME qui ne publient pas systématiquement leurs postes à pourvoir.</p>
-<p><strong>Faut-il s'inscrire à France Travail même en poste ?</strong><br/>Non, l'inscription concerne les personnes en recherche active d'emploi ; en poste, les plateformes généralistes et le réseau restent les canaux les plus adaptés.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Faut-il utiliser toutes les plateformes en même temps ?", a: "Non, mieux vaut combiner deux ou trois canaux pertinents pour votre profil plutôt que de se disperser sur un trop grand nombre de sites." },
+      { q: "Les candidatures spontanées fonctionnent-elles vraiment ?", a: "Oui, en particulier auprès des PME qui ne publient pas systématiquement leurs postes à pourvoir." },
+      { q: "Faut-il s'inscrire à France Travail même en poste ?", a: "Non, l'inscription concerne les personnes en recherche active d'emploi ; en poste, les plateformes généralistes et le réseau restent les canaux les plus adaptés." },
     ],
     conclusion: "Trouver un emploi en France en 2026 suppose de combiner plusieurs canaux complémentaires plutôt que de miser sur un seul : France Travail pour l'accompagnement et les offres centralisées, les plateformes généralistes pour le volume, les sites spécialisés pour la pertinence, et la candidature spontanée pour accéder au marché caché de l'emploi. Consultez nos guides sur <a href=\"/fr/careers/inscription-france-travail-guide\">l'inscription à France Travail</a> et créez votre CV professionnel avec CVixeo pour candidater efficacement.",
   },
@@ -2016,12 +1996,11 @@ export const articles: Article[] = [
         heading: "L'actualisation mensuelle, une obligation à ne pas manquer",
         body: `<p>Une fois inscrit, chaque demandeur d'emploi doit "s'actualiser" mensuellement auprès de France Travail — c'est-à-dire confirmer sa situation (toujours en recherche, changement d'activité, arrêt maladie, etc.) entre le 28 du mois en cours et le 15 du mois suivant, par internet, téléphone ou courrier. Cette actualisation conditionne le versement des allocations et le maintien du statut de demandeur d'emploi ; l'oublier peut entraîner une radiation.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>L'inscription à France Travail est-elle payante ?</strong><br/>Non, l'inscription et l'accompagnement sont entièrement gratuits.</p>
-<p><strong>Que se passe-t-il si j'oublie mon actualisation mensuelle ?</strong><br/>Cela peut entraîner une radiation et une interruption du versement des allocations ; il est possible de régulariser rapidement en cas d'oubli ponctuel.</p>
-<p><strong>Dois-je être inscrit pour percevoir des allocations chômage ?</strong><br/>Oui, l'inscription et l'actualisation régulière sont des conditions nécessaires, mais non suffisantes, pour percevoir des allocations — l'éligibilité dépend aussi de votre parcours professionnel antérieur.</p>`,
-      },
+    ],
+    faq: [
+      { q: "L'inscription à France Travail est-elle payante ?", a: "Non, l'inscription et l'accompagnement sont entièrement gratuits." },
+      { q: "Que se passe-t-il si j'oublie mon actualisation mensuelle ?", a: "Cela peut entraîner une radiation et une interruption du versement des allocations ; il est possible de régulariser rapidement en cas d'oubli ponctuel." },
+      { q: "Dois-je être inscrit pour percevoir des allocations chômage ?", a: "Oui, l'inscription et l'actualisation régulière sont des conditions nécessaires, mais non suffisantes, pour percevoir des allocations — l'éligibilité dépend aussi de votre parcours professionnel antérieur." },
     ],
     conclusion: "L'inscription à France Travail reste la première démarche concrète pour toute personne en recherche d'emploi en France, et elle s'est élargie depuis 2025 à un nombre croissant de situations. Une fois inscrit, structurez activement votre recherche : consultez notre guide pour <a href=\"/fr/careers/sites-emploi-france-guide\">utiliser les sites d'emploi</a> et créez un CV professionnel avec CVixeo pour candidater efficacement dès aujourd'hui.",
   },
@@ -2155,12 +2134,11 @@ export const articles: Article[] = [
         body: `<p>L'intérim n'offre pas la stabilité d'un contrat à durée indéterminée, et certaines missions restent de courte durée. Il reste néanmoins un moyen reconnu de générer rapidement des revenus, de démontrer sa valeur en situation réelle, et d'accéder parfois à une embauche définitive. Pour les profils juniors ou en reconversion, l'intérim peut également constituer une façon d'acquérir une première expérience concrète dans un nouveau secteur.</p>
 <p>Préparez un CV professionnel avec CVixeo avant de vous inscrire auprès d'une agence — un dossier soigné facilite un placement plus rapide.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>L'intérim est-il payant pour le candidat ?</strong><br/>Non, l'inscription et le placement sont toujours gratuits ; l'agence facture l'entreprise utilisatrice.</p>
-<p><strong>Un intérimaire a-t-il les mêmes droits qu'un salarié classique ?</strong><br/>L'intérimaire bénéficie de droits spécifiques (indemnité de fin de mission, congés payés), encadrés par le code du travail.</p>
-<p><strong>Peut-on refuser une mission proposée par son agence ?</strong><br/>Oui, mais un refus répété sans justification peut réduire le nombre de propositions ultérieures de l'agence.</p>`,
-      },
+    ],
+    faq: [
+      { q: "L'intérim est-il payant pour le candidat ?", a: "Non, l'inscription et le placement sont toujours gratuits ; l'agence facture l'entreprise utilisatrice." },
+      { q: "Un intérimaire a-t-il les mêmes droits qu'un salarié classique ?", a: "L'intérimaire bénéficie de droits spécifiques (indemnité de fin de mission, congés payés), encadrés par le code du travail." },
+      { q: "Peut-on refuser une mission proposée par son agence ?", a: "Oui, mais un refus répété sans justification peut réduire le nombre de propositions ultérieures de l'agence." },
     ],
     conclusion: "Le travail temporaire reste un levier rapide et accessible pour retrouver une activité en France, en complément des candidatures classiques. Utilisé stratégiquement — plusieurs agences, disponibilité claire, réactivité — il peut aussi ouvrir la voie à une embauche durable. Consultez notre guide sur <a href=\"/fr/careers/sites-emploi-france-guide\">les sites d'emploi en France</a> pour compléter votre stratégie de recherche, et créez votre CV professionnel avec CVixeo avant de vous inscrire auprès d'une agence.",
   },
@@ -2217,13 +2195,12 @@ export const articles: Article[] = [
         heading: "Soutiens et démarches pour les personnes en recherche d'emploi",
         body: `<p>Plusieurs institutions publiques accompagnent les personnes en recherche d'emploi en France : <a href="https://www.francetravail.fr/candidat/vos-droits-et-demarches.html" target="_blank" rel="noopener noreferrer">France Travail</a> pour l'inscription, l'accompagnement et les allocations chômage ; l'<a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">APEC</a> pour les cadres ; le <a href="https://www.travail-emploi.gouv.fr" target="_blank" rel="noopener noreferrer">ministère du Travail</a> pour les questions de droit du travail et les politiques publiques de l'emploi ; et <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F17556" target="_blank" rel="noopener noreferrer">Service-Public.fr</a> pour les démarches administratives liées à la recherche d'emploi. Si votre situation professionnelle est concernée par ces évolutions du marché du travail, structurez activement votre recherche : consultez notre guide pour <a href="/fr/careers/sites-emploi-france-guide">utiliser les sites d'emploi</a> et créez un CV professionnel adapté avec CVixeo.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Quelle est la différence entre le taux de chômage BIT et le nombre de demandeurs d'emploi inscrits ?</strong><br/>Le taux BIT de l'INSEE (8,3% au T2 2026) est une estimation statistique de toute personne sans emploi selon les critères internationaux ; le nombre de la DARES/France Travail (plus de 3,3 millions en catégorie A) est un comptage administratif des personnes inscrites sur les listes, incluant des situations différentes de celles mesurées par l'enquête Emploi.</p>
-<p><strong>Pourquoi le nombre d'inscrits à France Travail a-t-il augmenté depuis 2025 ?</strong><br/>En grande partie du fait de la loi pour le plein emploi, qui a rendu l'inscription automatique pour les bénéficiaires du RSA, les jeunes suivis en Mission locale et les personnes accompagnées par Cap emploi depuis janvier 2025.</p>
-<p><strong>Le chômage des jeunes est-il plus élevé que la moyenne ?</strong><br/>Oui, le taux de chômage des 15-24 ans (21,6% au T2 2026) est structurellement plus élevé que le taux global, en partie parce qu'il se calcule sur une population active plus restreinte.</p>
-<p><strong>Où trouver les chiffres officiels et à jour du chômage en France ?</strong><br/>Sur les pages statistiques de <a href="https://www.insee.fr/fr/statistiques/4805248" target="_blank" rel="noopener noreferrer">l'INSEE</a> (trimestrielles) et de la <a href="https://dares.travail-emploi.gouv.fr/donnees/inscrits-france-travail-donnees-trimestrielles" target="_blank" rel="noopener noreferrer">DARES</a> (trimestrielles également, pour les inscrits à France Travail).</p>`,
-      },
+    ],
+    faq: [
+      { q: "Quelle est la différence entre le taux de chômage BIT et le nombre de demandeurs d'emploi inscrits ?", a: "Le taux BIT de l'INSEE (8,3% au T2 2026) est une estimation statistique de toute personne sans emploi selon les critères internationaux ; le nombre de la DARES/France Travail (plus de 3,3 millions en catégorie A) est un comptage administratif des personnes inscrites sur les listes, incluant des situations différentes de celles mesurées par l'enquête Emploi." },
+      { q: "Pourquoi le nombre d'inscrits à France Travail a-t-il augmenté depuis 2025 ?", a: "En grande partie du fait de la loi pour le plein emploi, qui a rendu l'inscription automatique pour les bénéficiaires du RSA, les jeunes suivis en Mission locale et les personnes accompagnées par Cap emploi depuis janvier 2025." },
+      { q: "Le chômage des jeunes est-il plus élevé que la moyenne ?", a: "Oui, le taux de chômage des 15-24 ans (21,6% au T2 2026) est structurellement plus élevé que le taux global, en partie parce qu'il se calcule sur une population active plus restreinte." },
+      { q: "Où trouver les chiffres officiels et à jour du chômage en France ?", a: "Sur les pages statistiques de l'INSEE (trimestrielles) et de la DARES (trimestrielles également, pour les inscrits à France Travail)." },
     ],
     conclusion: "Le chômage en France se lit à travers deux indicateurs complémentaires, jamais interchangeables : le taux de chômage BIT de l'INSEE (8,3% au deuxième trimestre 2026, en hausse pour le cinquième trimestre consécutif) et le nombre de demandeurs d'emploi inscrits à France Travail suivi par la DARES, dont la lecture est actuellement compliquée par la réforme de l'inscription entrée en vigueur en 2025. Le marché du travail reste toutefois actif, avec 2,28 millions de projets de recrutement anticipés pour 2026 selon l'enquête BMO. Cet article sera mis à jour à mesure que l'INSEE et la DARES publient de nouvelles données. Si votre recherche d'emploi est active dans ce contexte, un CV à jour et bien ciblé reste votre meilleur atout : créez le vôtre avec CVixeo et consultez notre guide pour <a href=\"/fr/careers/sites-emploi-france-guide\">utiliser les sites d'emploi en France</a>.",
   },
@@ -2264,12 +2241,11 @@ export const articles: Article[] = [
         heading: "Les outils généralistes ont-ils leurs limites propres ?",
         body: `<p>Des outils comme ChatGPT peuvent aider à reformuler du texte, mais ils ne sont pas conçus spécifiquement pour produire un CV structuré, compatible ATS et correctement mis en page — voir notre analyse détaillée dans <a href="/fr/careers/chatgpt-peut-il-creer-bon-cv">ChatGPT peut-il créer un bon CV</a>. CVixeo, à l'inverse, combine génération de contenu assistée par IA et structure de CV pensée dès le départ pour la compatibilité ATS et la mise en page professionnelle — un CV créé avec CVixeo n'a donc pas besoin d'une étape de reformatage a posteriori.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Un recruteur peut-il détecter qu'un CV a été généré par IA ?</strong><br/>Un texte non retravaillé et générique est souvent reconnaissable ; un contenu spécifique, vérifié et personnalisé, qu'il ait été assisté par IA ou non, ne pose pas de problème.</p>
-<p><strong>Est-il malhonnête d'utiliser l'IA pour rédiger son CV ?</strong><br/>Non, tant que le contenu reste factuellement exact et reflète réellement votre parcours ; l'IA est alors un outil de rédaction, pas un moyen de fabrication d'informations.</p>
-<p><strong>Faut-il toujours relire un CV généré par IA ?</strong><br/>Oui, systématiquement : vérifiez chaque date, chiffre et intitulé avant tout envoi.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Un recruteur peut-il détecter qu'un CV a été généré par IA ?", a: "Un texte non retravaillé et générique est souvent reconnaissable ; un contenu spécifique, vérifié et personnalisé, qu'il ait été assisté par IA ou non, ne pose pas de problème." },
+      { q: "Est-il malhonnête d'utiliser l'IA pour rédiger son CV ?", a: "Non, tant que le contenu reste factuellement exact et reflète réellement votre parcours ; l'IA est alors un outil de rédaction, pas un moyen de fabrication d'informations." },
+      { q: "Faut-il toujours relire un CV généré par IA ?", a: "Oui, systématiquement : vérifiez chaque date, chiffre et intitulé avant tout envoi." },
     ],
     conclusion: "L'IA est un outil puissant pour accélérer la rédaction et l'adaptation d'un CV, à condition de garder le contrôle sur l'exactitude et la pertinence du contenu final. Utilisée pour reformuler, comparer à une offre et structurer une première version, elle fait gagner un temps précieux ; utilisée sans relecture, elle produit des candidatures génériques ou risquées. Créez votre CV avec CVixeo, où la génération assistée par IA et la structure professionnelle sont pensées ensemble dès le départ.",
   },
@@ -2306,12 +2282,11 @@ export const articles: Article[] = [
         heading: "Étape 5 — Relire l'ensemble avant l'envoi",
         body: `<p>Une dernière relecture complète reste indispensable : vérifiez la cohérence du ton, l'exactitude de chaque information, et l'absence de formulations trop génériques qui trahiraient un contenu non retravaillé. CVixeo intègre directement cette comparaison entre votre CV et une offre d'emploi, avec un score de correspondance et des suggestions de mots-clés, sans quitter l'outil de création de CV.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Combien de temps prend l'adaptation d'un CV avec l'IA ?</strong><br/>Environ cinq à dix minutes une fois la méthode maîtrisée, contre quinze à vingt minutes pour un travail manuel complet.</p>
-<p><strong>L'IA peut-elle se tromper sur les mots-clés à ajouter ?</strong><br/>Oui, c'est pourquoi chaque suggestion doit être vérifiée individuellement avant d'être intégrée au CV.</p>
-<p><strong>Faut-il utiliser un outil d'IA générale ou un outil spécialisé CV ?</strong><br/>Un outil pensé spécifiquement pour les CV, comme CVixeo, évite une étape de reformatage supplémentaire après la génération du texte.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Combien de temps prend l'adaptation d'un CV avec l'IA ?", a: "Environ cinq à dix minutes une fois la méthode maîtrisée, contre quinze à vingt minutes pour un travail manuel complet." },
+      { q: "L'IA peut-elle se tromper sur les mots-clés à ajouter ?", a: "Oui, c'est pourquoi chaque suggestion doit être vérifiée individuellement avant d'être intégrée au CV." },
+      { q: "Faut-il utiliser un outil d'IA générale ou un outil spécialisé CV ?", a: "Un outil pensé spécifiquement pour les CV, comme CVixeo, évite une étape de reformatage supplémentaire après la génération du texte." },
     ],
     conclusion: "L'IA transforme l'adaptation d'un CV d'une tâche fastidieuse en un processus rapide, à condition de garder un contrôle humain sur chaque suggestion. Cette méthode en cinq étapes — contexte complet, analyse des mots-clés, vérification honnête, reformulation ciblée, relecture finale — permet d'adapter efficacement chaque candidature sans sacrifier l'exactitude. Comparez directement votre CV à une offre d'emploi avec CVixeo et identifiez en quelques secondes les ajustements à apporter. Retrouvez notre panorama complet dans <a href=\"/fr/careers/cv-intelligence-artificielle-optimiser-candidature\">CV et intelligence artificielle : comment optimiser sa candidature</a>.",
   },
@@ -2344,12 +2319,11 @@ export const articles: Article[] = [
         heading: "Un outil de contenu, pas un outil de CV complet",
         body: `<p>La distinction essentielle : ChatGPT est un outil de génération de texte, pas un outil de création de CV. Il peut utilement contribuer à la phase de rédaction, mais la structure, la mise en page, la compatibilité ATS et l'export final restent des besoins distincts, mieux couverts par un outil spécifiquement conçu pour cet usage. CVixeo combine la génération de contenu assistée par IA avec une structure de CV pensée dès le départ pour la compatibilité ATS et un rendu professionnel — sans étape de reformatage manuelle après la génération du texte.</p>`,
       },
-      {
-        heading: "Foire aux questions (FAQ)",
-        body: `<p><strong>Peut-on envoyer directement un CV généré par ChatGPT ?</strong><br/>Ce n'est pas recommandé sans reformatage : le texte généré nécessite une mise en page adaptée et une vérification complète de son exactitude avant tout envoi.</p>
-<p><strong>ChatGPT connaît-il les attentes spécifiques des recruteurs français ?</strong><br/>Il peut produire du texte en français correct, mais il ne connaît pas les codes spécifiques d'un secteur ou d'une entreprise sans qu'on les lui précise explicitement.</p>
-<p><strong>Quelle est la différence avec un outil comme CVixeo ?</strong><br/>CVixeo associe génération de contenu par IA et structure de CV compatible ATS dans un seul outil, évitant l'étape de mise en forme manuelle nécessaire après une génération via ChatGPT.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Peut-on envoyer directement un CV généré par ChatGPT ?", a: "Ce n'est pas recommandé sans reformatage : le texte généré nécessite une mise en page adaptée et une vérification complète de son exactitude avant tout envoi." },
+      { q: "ChatGPT connaît-il les attentes spécifiques des recruteurs français ?", a: "Il peut produire du texte en français correct, mais il ne connaît pas les codes spécifiques d'un secteur ou d'une entreprise sans qu'on les lui précise explicitement." },
+      { q: "Quelle est la différence avec un outil comme CVixeo ?", a: "CVixeo associe génération de contenu par IA et structure de CV compatible ATS dans un seul outil, évitant l'étape de mise en forme manuelle nécessaire après une génération via ChatGPT." },
     ],
     conclusion: "ChatGPT peut être un allié utile pour la phase de rédaction d'un CV, mais il n'a pas été conçu pour produire un document final structuré, compatible ATS et prêt à l'envoi. La meilleure approche consiste à l'utiliser pour générer des idées de formulation, puis à transférer ce contenu vérifié vers un outil spécialisé. Créez directement votre CV avec CVixeo, où génération de contenu par IA et mise en page professionnelle compatible ATS sont intégrées dans un seul et même outil.",
   },
@@ -2396,12 +2370,11 @@ export const articles: Article[] = [
         body: `<p>Hetzelfde cv naar elke vacature sturen blijft de meest verspreide en meest kostelijke fout. Een generiek cv verdunt de vaardigheden die de werkgever écht zoekt tussen minder relevante informatie. De juiste aanpak: behoud een volledig "moeder-cv", en haal daar voor elke sollicitatie een compactere, herwerkte versie uit, met het exacte vocabulaire van de vacature.</p>
 <p>Dit aanpassingswerk kost tien tot twintig minuten zodra de basisstructuur staat — en verhoogt je responspercentage aanzienlijk. We bespreken de volledige methode in <a href="/nl/careers/cv-aanpassen-aan-vacature">hoe je je cv aanpast aan een vacature</a>.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Moet een Belgisch cv verplicht op één pagina passen?</strong><br/>Nee. Eén pagina wordt aangeraden voor een junior profiel of met minder dan zeven à acht jaar ervaring; daarboven blijven twee pagina's aanvaardbaar als de inhoud dit rechtvaardigt.</p>
-<p><strong>Moet ik mijn niveau Frans vermelden als ik het niet goed spreek?</strong><br/>Ja, zelfs een eerlijk aangegeven niveau A1 of A2 is beter dan het weglaten, zeker voor functies in Brussel.</p>
-<p><strong>Moet mijn cv anders zijn per Belgische regio?</strong><br/>De basisregels blijven identiek; enkel het relatieve belang van tweetaligheid en professioneel Engels verschilt per regio en sector.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Moet een Belgisch cv verplicht op één pagina passen?", a: "Nee. Eén pagina wordt aangeraden voor een junior profiel of met minder dan zeven à acht jaar ervaring; daarboven blijven twee pagina's aanvaardbaar als de inhoud dit rechtvaardigt." },
+      { q: "Moet ik mijn niveau Frans vermelden als ik het niet goed spreek?", a: "Ja, zelfs een eerlijk aangegeven niveau A1 of A2 is beter dan het weglaten, zeker voor functies in Brussel." },
+      { q: "Moet mijn cv anders zijn per Belgische regio?", a: "De basisregels blijven identiek; enkel het relatieve belang van tweetaligheid en professioneel Engels verschilt per regio en sector." },
     ],
     conclusion: "Een geslaagd professioneel cv in België combineert een duidelijke structuur, een eerlijke en precieze vermelding van je talenkennis, een beheerste lengte, en een systematische aanpassing aan elke vacature. Herbekijk je cv in het licht van deze punten voor je je volgende sollicitatie verstuurt — en raadpleeg onze gidsen over de sollicitatiebrief, <a href=\"/nl/careers/job-vinden-zonder-ervaring\">een job vinden zonder ervaring</a> en het aanpassen van je cv om je sollicitatiedossier te vervolledigen. Maak je professioneel cv met CVixeo: de structuur, het ATS-formaat en de opmaak worden automatisch verzorgd, jij focust op de inhoud.",
   },
@@ -2436,12 +2409,11 @@ export const articles: Article[] = [
         body: `<p>Maximaal één pagina, drie tot vier alinea's. Pas het lettertype en de opmaak aan die van je cv aan voor een coherent geheel. Verstuur als pdf, tenzij anders aangegeven. De meest voorkomende fouten: een brief die niet is aangepast aan de vacature, een pure herschrijving van het cv, loze complimenten zonder inhoud, en natuurlijk spel- en grammaticafouten.</p>
 <p>CVixeo genereert een basis sollicitatiebrief afgestemd op je cv, die je vervolgens kan personaliseren met de specifieke details van elk bedrijf.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Is een sollicitatiebrief altijd verplicht in België?</strong><br/>Nee, maar ze wordt vaak wel aandachtig gelezen wanneer ze bijgevoegd wordt, zeker bij de overheid en traditionele grote bedrijven.</p>
-<p><strong>Is een generieke brief beter dan helemaal geen brief?</strong><br/>Niet noodzakelijk: een zichtbaar niet-aangepaste brief kan een sterkere indruk van desinteresse geven dan haar afwezigheid.</p>
-<p><strong>Moet ik cijfers vermelden in mijn sollicitatiebrief?</strong><br/>Ja, een becijferd voorbeeld maakt je argumentatie veel geloofwaardiger dan een algemene bewering.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Is een sollicitatiebrief altijd verplicht in België?", a: "Nee, maar ze wordt vaak wel aandachtig gelezen wanneer ze bijgevoegd wordt, zeker bij de overheid en traditionele grote bedrijven." },
+      { q: "Is een generieke brief beter dan helemaal geen brief?", a: "Niet noodzakelijk: een zichtbaar niet-aangepaste brief kan een sterkere indruk van desinteresse geven dan haar afwezigheid." },
+      { q: "Moet ik cijfers vermelden in mijn sollicitatiebrief?", a: "Ja, een becijferd voorbeeld maakt je argumentatie veel geloofwaardiger dan een algemene bewering." },
     ],
     conclusion: "Een geslaagde sollicitatiebrief compenseert geen zwak cv, maar maakt vaak het verschil tussen twee verder gelijkwaardige kandidaturen. Ze bewijst dat je de tijd genomen hebt om de functie en het bedrijf te begrijpen — een steeds zeldzamere en dus steeds meer opgemerkte inspanning. Combineer ze met een goed gestructureerd cv: bekijk onze gids om <a href=\"/nl/careers/professioneel-cv-maken-belgie\">een professioneel cv te maken in België</a>, en onze <a href=\"/nl/careers/solliciteren-belgie-tips-kandidatuur\">tips voor een succesvolle kandidatuur</a>. Genereer je sollicitatiebrief met CVixeo en bespaar kostbare tijd bij elke sollicitatie.",
   },
@@ -2482,12 +2454,11 @@ export const articles: Article[] = [
         heading: "Inhoud structureren voor zowel de ATS als de menselijke rekruteerder",
         body: `<p>Een goed cv moet werken voor zowel de machine als de mens die het daarna leest. Plaats je ervaringen in omgekeerde chronologische volgorde, met precieze data (maand en jaar). Kwantificeer je verwezenlijkingen waar mogelijk: "conversieratio met 22% verhoogd" is zowel leesbaar voor een ATS als overtuigend voor een rekruteerder, in tegenstelling tot een eenvoudige takenlijst.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Gebruiken alle Belgische bedrijven een ATS?</strong><br/>Nee, kmo's en sommige overheidsdiensten werken nog met rechtstreekse menselijke lezing, maar grote bedrijven en veel rekruteringsbureaus gebruiken er wel een.</p>
-<p><strong>Kan een cv met een origineel grafisch design een ATS doorstaan?</strong><br/>Dit hangt sterk af van de gebruikte software. Een sjabloon met meerdere kolommen of complexe grafische elementen brengt een reëel risico op foutieve extractie met zich mee.</p>
-<p><strong>Hoe weet ik zeker of mijn cv ATS-compatibel is?</strong><br/>Kopieer de inhoud naar een eenvoudige teksteditor: blijft het leesbaar en in logische volgorde, dan is de structuur waarschijnlijk correct.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Gebruiken alle Belgische bedrijven een ATS?", a: "Nee, kmo's en sommige overheidsdiensten werken nog met rechtstreekse menselijke lezing, maar grote bedrijven en veel rekruteringsbureaus gebruiken er wel een." },
+      { q: "Kan een cv met een origineel grafisch design een ATS doorstaan?", a: "Dit hangt sterk af van de gebruikte software. Een sjabloon met meerdere kolommen of complexe grafische elementen brengt een reëel risico op foutieve extractie met zich mee." },
+      { q: "Hoe weet ik zeker of mijn cv ATS-compatibel is?", a: "Kopieer de inhoud naar een eenvoudige teksteditor: blijft het leesbaar en in logische volgorde, dan is de structuur waarschijnlijk correct." },
     ],
     conclusion: "Een ATS-vriendelijk cv in België steunt op een eenvoudige opmaak, standaard rubriektitels, een pdf-tekstformaat en woordenschat afgestemd op elke vacature. Deze regels staan een aangenaam leesbaar cv niet in de weg — integendeel, ze leveren doorgaans een duidelijker document op, ook voor een menselijke rekruteerder. Maak je cv met CVixeo: de ATS-compatibele structuur wordt automatisch verzorgd.",
   },
@@ -2520,12 +2491,11 @@ export const articles: Article[] = [
         heading: "Structureer je sollicitatie strategisch",
         body: `<p>Combineer een sterk cv met een sollicitatiebrief die je motivatie en potentieel benadrukt eerder dan je gebrek aan ervaring — zie onze gids <a href="/nl/careers/goede-sollicitatiebrief-schrijven">hoe schrijf je een goede sollicitatiebrief</a>. Aarzel niet om je in te schrijven bij VDAB, Actiris of Forem naargelang je regio, die specifieke begeleiding voor starters aanbieden — zie onze gids <a href="/nl/careers/vdab-job-vinden-vlaanderen">VDAB: hoe vind je een job in Vlaanderen</a>.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Telt een studentenjob als echte werkervaring op een cv?</strong><br/>Ja, mits ze beschreven wordt met context, verantwoordelijkheden en resultaat, net als een professionele ervaring.</p>
-<p><strong>Moet ik mijn gebrek aan ervaring vermelden in mijn sollicitatiebrief?</strong><br/>Nee, focus liever op wat je wél kan bijdragen en op je leergierigheid, eerder dan te benadrukken wat ontbreekt.</p>
-<p><strong>Hoeveel sollicitaties zijn er gemiddeld nodig voor een eerste job?</strong><br/>Doorgaans meer dan voor een latere functie, precies omdat het dossier nog lichter is — geduld en volume blijven belangrijk.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Telt een studentenjob als echte werkervaring op een cv?", a: "Ja, mits ze beschreven wordt met context, verantwoordelijkheden en resultaat, net als een professionele ervaring." },
+      { q: "Moet ik mijn gebrek aan ervaring vermelden in mijn sollicitatiebrief?", a: "Nee, focus liever op wat je wél kan bijdragen en op je leergierigheid, eerder dan te benadrukken wat ontbreekt." },
+      { q: "Hoeveel sollicitaties zijn er gemiddeld nodig voor een eerste job?", a: "Doorgaans meer dan voor een latere functie, precies omdat het dossier nog lichter is — geduld en volume blijven belangrijk." },
     ],
     conclusion: "Een job vinden zonder ervaring vraagt om andere hefbomen dan een klassieke jobzoektocht: overdraagbare vaardigheden uit stages en studentenjobs, een sterk uitgewerkte opleidingsrubriek, en talenkennis die systematisch in de verf gezet wordt, ook als ze nog beperkt is. Maak je eerste professioneel cv met CVixeo — de structuur aangepast aan starterprofielen is standaard voorzien.",
   },
@@ -2563,12 +2533,11 @@ export const articles: Article[] = [
         body: `<p>Zelfs na een positief eerste gesprek is het aan te raden je jobzoektocht niet stop te zetten tot je een schriftelijk aanbod hebt ontvangen. Sollicitatieprocessen kunnen langer duren dan verwacht, vooral bij grote structuren of de overheid, zonder dat dit een gebrek aan interesse van de werkgever betekent.</p>
 <p>Maak je professioneel cv met CVixeo en pas het snel aan voor elke nieuwe vacature die je tegenkomt tijdens je zoektocht.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Hoe lang moet ik wachten voor ik opvolg na een sollicitatie?</strong><br/>Twee tot drie weken is een redelijke termijn, tenzij de vacature een andere timing aangeeft.</p>
-<p><strong>Moet ik blijven solliciteren na een goed eerste gesprek?</strong><br/>Ja, tot je een schriftelijk aanbod hebt, blijft het aangeraden je zoektocht actief voort te zetten.</p>
-<p><strong>Wat als een werkgever een specifiek sollicitatieplatform vraagt?</strong><br/>Volg dit altijd nauwkeurig op — het niet respecteren van deze instructie wordt vaak negatief geïnterpreteerd.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Hoe lang moet ik wachten voor ik opvolg na een sollicitatie?", a: "Twee tot drie weken is een redelijke termijn, tenzij de vacature een andere timing aangeeft." },
+      { q: "Moet ik blijven solliciteren na een goed eerste gesprek?", a: "Ja, tot je een schriftelijk aanbod hebt, blijft het aangeraden je zoektocht actief voort te zetten." },
+      { q: "Wat als een werkgever een specifiek sollicitatieplatform vraagt?", a: "Volg dit altijd nauwkeurig op — het niet respecteren van deze instructie wordt vaak negatief geïnterpreteerd." },
     ],
     conclusion: "Een succesvolle sollicitatie in België is het resultaat van zorgvuldigheid in elke fase: een aangepaste kandidatuur, correcte opvolging van instructies, professionele opvolging, en grondige voorbereiding op het gesprek. Combineer deze tips met een sterk cv: bekijk onze gids om <a href=\"/nl/careers/professioneel-cv-maken-belgie\">een professioneel cv te maken in België</a>. Maak je cv met CVixeo en verstuur je volgende sollicitatie met vertrouwen.",
   },
@@ -2605,12 +2574,11 @@ export const articles: Article[] = [
         heading: "Stap 5 — Controleer voor je verstuurt",
         body: `<p>Vergelijk je aangepaste cv een laatste keer met de criterialijst uit stap 1. Heeft elk belangrijk criterium uit de vacature een zichtbaar antwoord in je cv? CVixeo laat toe je cv rechtstreeks te vergelijken met een vacature en ontbrekende sleutelwoorden op te sporen voor je verstuurt — een snelle manier om deze laatste controle te betrouwbaarder te maken.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Hoeveel tijd kost het aanpassen van een cv?</strong><br/>Vijftien tot twintig minuten gemiddeld, zodra je basis-cv goed gestructureerd is.</p>
-<p><strong>Moet ik mijn hele cv herschrijven voor elke sollicitatie?</strong><br/>Nee, herordenen van verwezenlijkingen en het profiel aanpassen volstaat doorgaans, zonder het hele document te herschrijven.</p>
-<p><strong>Is het riskant om te veel sleutelwoorden uit de vacature over te nemen?</strong><br/>Ja, als dit kunstmatig wordt. Het doel is dezelfde woordenschat als de vacature te gebruiken, enkel voor vaardigheden die je écht bezit.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Hoeveel tijd kost het aanpassen van een cv?", a: "Vijftien tot twintig minuten gemiddeld, zodra je basis-cv goed gestructureerd is." },
+      { q: "Moet ik mijn hele cv herschrijven voor elke sollicitatie?", a: "Nee, herordenen van verwezenlijkingen en het profiel aanpassen volstaat doorgaans, zonder het hele document te herschrijven." },
+      { q: "Is het riskant om te veel sleutelwoorden uit de vacature over te nemen?", a: "Ja, als dit kunstmatig wordt. Het doel is dezelfde woordenschat als de vacature te gebruiken, enkel voor vaardigheden die je écht bezit." },
     ],
     conclusion: "Je cv aanpassen aan elke vacature is geen optie voorbehouden voor de belangrijkste sollicitaties: het is een discipline om systematisch toe te passen, zodra de functie je echt interesseert. De methode in vijf stappen — vacature ontleden, vocabulaire matchen, verwezenlijkingen herordenen, profiel herschrijven, controleren voor verzending — wordt snel een gewoonte. Pas je cv aan je volgende vacature aan met CVixeo, in enkele minuten.",
   },
@@ -2652,12 +2620,11 @@ export const articles: Article[] = [
         heading: "Netwerken en je zoekkanalen diversifiëren",
         body: `<p>Naast de vacatures op Actiris of LinkedIn wordt een aanzienlijk deel van de Brusselse jobs ingevuld via netwerk, vooral in de non-profitsector, internationale instellingen en kmo's. Deelnemen aan professionele evenementen, je aansluiten bij sectorale LinkedIn-groepen, en informele gesprekken aanvragen bij mensen die al in de gewenste sector werken, vermenigvuldigt je toegangspunten. Uitzendbureaus en rekruteringsbureaus spelen ook een belangrijke rol op de Brusselse markt.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Moet ik Frans spreken om in Brussel te werken?</strong><br/>Dit is niet altijd een strikte vereiste, maar een functioneel niveau vergroot merkbaar het aantal toegankelijke vacatures.</p>
-<p><strong>Moet ik me verplicht inschrijven bij Actiris om in Brussel te solliciteren?</strong><br/>Inschrijving is geen wettelijke verplichting om te solliciteren, maar geeft wel toegang tot begeleiding en gecentraliseerde vacatures, en kan bepaalde sociale rechten bepalen.</p>
-<p><strong>Rekruteren de Europese instellingen gemakkelijk Belgische profielen?</strong><br/>Ze publiceren hun eigen carrièreportalen met specifieke selectieprocedures, vaak verschillend van klassieke wervingskanalen.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Moet ik Frans spreken om in Brussel te werken?", a: "Dit is niet altijd een strikte vereiste, maar een functioneel niveau vergroot merkbaar het aantal toegankelijke vacatures." },
+      { q: "Moet ik me verplicht inschrijven bij Actiris om in Brussel te solliciteren?", a: "Inschrijving is geen wettelijke verplichting om te solliciteren, maar geeft wel toegang tot begeleiding en gecentraliseerde vacatures, en kan bepaalde sociale rechten bepalen." },
+      { q: "Rekruteren de Europese instellingen gemakkelijk Belgische profielen?", a: "Ze publiceren hun eigen carrièreportalen met specifieke selectieprocedures, vaak verschillend van klassieke wervingskanalen." },
     ],
     conclusion: "Een job vinden in Brussel vraagt om meerdere hefbomen te combineren: een actieve inschrijving bij Actiris, een goed begrip van de sectoren die écht aanwerven, een eerlijke en strategische presentatie van je talenkennis, en een zoektocht die zich niet beperkt tot online vacatureplatforms. De regio biedt een dichtheid aan kansen die zeldzaam is in België — op voorwaarde dat je je methode aanpast aan de lokale eigenheden. Maak een professioneel cv aangepast aan de Brusselse markt met CVixeo, en lees ook onze gids over <a href=\"/nl/careers/vdab-job-vinden-vlaanderen\">VDAB en werk zoeken in Vlaanderen</a>.",
   },
@@ -2689,12 +2656,11 @@ export const articles: Article[] = [
         heading: "VDAB is niet het enige aanspreekpunt: kies goed volgens je situatie",
         body: `<p>VDAB is de dienst voor wie in Vlaanderen woont, maar België telt twee andere gewestelijke diensten: <a href="https://www.actiris.brussels/nl/burgers/" target="_blank" rel="noopener noreferrer">Actiris</a> voor Brussel en Le Forem voor Wallonië. Woon je in Brussel maar wil je in Vlaanderen werken, dan blijft je inschrijving bij Actiris je hoofddossier, terwijl je ook de vacatures van VDAB kan raadplegen — zie onze gids om <a href="/nl/careers/job-vinden-brussel">een job te vinden in Brussel</a>.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Is inschrijven bij VDAB gratis?</strong><br/>Ja, inschrijving en begeleiding door VDAB zijn volledig gratis.</p>
-<p><strong>Moet ik me herinschrijven na een tijdelijke job of ontslag?</strong><br/>Ja, in bepaalde situaties is een herinschrijving nodig om je dossier actief te houden — VDAB voorziet hiervoor specifieke informatie op zijn website.</p>
-<p><strong>Kan ik bij VDAB terecht als ik in Brussel woon maar in Vlaanderen wil werken?</strong><br/>Ja, VDAB heeft een specifieke werking voor Brusselaars die in Vlaanderen willen werken, terwijl je hoofdinschrijving bij Actiris blijft.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Is inschrijven bij VDAB gratis?", a: "Ja, inschrijving en begeleiding door VDAB zijn volledig gratis." },
+      { q: "Moet ik me herinschrijven na een tijdelijke job of ontslag?", a: "Ja, in bepaalde situaties is een herinschrijving nodig om je dossier actief te houden — VDAB voorziet hiervoor specifieke informatie op zijn website." },
+      { q: "Kan ik bij VDAB terecht als ik in Brussel woon maar in Vlaanderen wil werken?", a: "Ja, VDAB heeft een specifieke werking voor Brusselaars die in Vlaanderen willen werken, terwijl je hoofdinschrijving bij Actiris blijft." },
     ],
     conclusion: "VDAB blijft het centrale aanspreekpunt voor elke jobzoektocht in Vlaanderen: gratis inschrijving, gecentraliseerde vacatures, persoonlijke begeleiding en gratis opleidingen. Zodra je ingeschreven bent, structureer je zoektocht actief met onze gids om <a href=\"/nl/careers/werk-zoeken-belgie-complete-gids\">werk te zoeken in België</a>. Maak een professioneel cv met CVixeo om elke kans die je bij VDAB vindt optimaal te benutten.",
   },
@@ -2732,12 +2698,11 @@ export const articles: Article[] = [
         body: `<p>Kandidaten die hun zoektocht structureren — een lijst van doelbedrijven, opvolging van verstuurde sollicitaties, geplande opvolgmomenten — behalen doorgaans betere resultaten dan wie ongeorganiseerd solliciteert. Focus op kwaliteit boven kwantiteit: tien écht aangepaste sollicitaties zijn meer waard dan vijftig generieke verzendingen — zie onze gids om <a href="/nl/careers/cv-aanpassen-aan-vacature">je cv aan te passen aan een vacature</a>.</p>
 <p>Maak een professioneel cv met CVixeo en pas het snel aan voor elke vacature die je op deze verschillende kanalen tegenkomt.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Moet ik me inschrijven bij VDAB, Actiris of Forem als ik in een andere regio wil werken?</strong><br/>Je hoofdinschrijving blijft bij de dienst van je woonplaats, maar niets belet je de vacatures van een andere gewestelijke dienst te raadplegen.</p>
-<p><strong>Is uitzendarbeid een goede manier om snel werk te vinden?</strong><br/>Ja, uitzendbureaus kunnen relatief snel een opdracht aanbieden, en een deel van de opdrachten leidt tot een vast contract.</p>
-<p><strong>Hoeveel sollicitaties per week zijn aan te raden?</strong><br/>Tien tot vijftien écht gerichte sollicitaties zijn doeltreffender dan een veel groter aantal generieke verzendingen.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Moet ik me inschrijven bij VDAB, Actiris of Forem als ik in een andere regio wil werken?", a: "Je hoofdinschrijving blijft bij de dienst van je woonplaats, maar niets belet je de vacatures van een andere gewestelijke dienst te raadplegen." },
+      { q: "Is uitzendarbeid een goede manier om snel werk te vinden?", a: "Ja, uitzendbureaus kunnen relatief snel een opdracht aanbieden, en een deel van de opdrachten leidt tot een vast contract." },
+      { q: "Hoeveel sollicitaties per week zijn aan te raden?", a: "Tien tot vijftien écht gerichte sollicitaties zijn doeltreffender dan een veel groter aantal generieke verzendingen." },
     ],
     conclusion: "Werk zoeken in België vraagt om verschillende kanalen te combineren: inschrijving bij de juiste gewestelijke dienst, gebruik van algemene en gespecialiseerde vacatureplatforms, uitzendarbeid als versneller, en spontane sollicitaties om de verborgen arbeidsmarkt te bereiken. Een gestructureerde aanpak maakt uiteindelijk het verschil. Maak je professioneel cv met CVixeo en lees ook onze gidsen over <a href=\"/nl/careers/job-vinden-brussel\">werk zoeken in Brussel</a>, <a href=\"/nl/careers/professioneel-cv-maken-belgie\">een professioneel cv maken</a> en <a href=\"/nl/careers/werkloosheid-belgie-cijfers-regels\">werkloosheid in België</a>.",
   },
@@ -2812,13 +2777,12 @@ export const articles: Article[] = [
         heading: "Instanties waar je terechtkan",
         body: `<p>Verschillende overheidsinstanties begeleiden werkzoekenden of personen met een aflopend uitkeringsrecht in België: de <a href="https://www.rva.be/" target="_blank" rel="noopener noreferrer">RVA</a> voor alles wat werkloosheidsuitkeringen betreft; <a href="https://www.vdab.be/" target="_blank" rel="noopener noreferrer">VDAB</a>, <a href="https://www.actiris.brussels/nl/burgers/" target="_blank" rel="noopener noreferrer">Actiris</a> of Le Forem naargelang je regio voor begeleiding bij je jobzoektocht en beschikbare vacatures; de <a href="https://werk.belgie.be" target="_blank" rel="noopener noreferrer">FOD Werkgelegenheid, Arbeid en Sociaal Overleg</a> voor vragen over arbeidsrecht; en het lokale OCMW voor situaties van financiële kwetsbaarheid.</p>`,
       },
-      {
-        heading: "Veelgestelde vragen (FAQ)",
-        body: `<p><strong>Wat is het verschil tussen de IAB-werkloosheidsgraad en het aantal uitkeringsgerechtigden?</strong><br/>De IAB-graad van Statbel (6,1% in het 2e kwartaal 2026) is een statistische schatting van elke persoon zonder werk volgens internationale criteria; het aantal van de RVA (211.973 in mei 2026) is een administratieve telling van personen die effectief een uitkering ontvangen.</p>
-<p><strong>Wie wordt getroffen door de hervorming van maart 2026?</strong><br/>Elke persoon die een volledige werkloosheidsuitkering of een inschakelingsuitkering ontvangt, met overgangsmaatregelen gespreid volgens anciënniteit en categorie, en met verschillende voorziene vrijstellingen (55 jaar en ouder met 30 jaar loopbaan, SWT, onder meer).</p>
-<p><strong>Waar vind ik de officiële en actuele cijfers over werkloosheid in België?</strong><br/>Op de statistiekpagina's van <a href="https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/werkgelegenheid-en-werkloosheid" target="_blank" rel="noopener noreferrer">Statbel</a> (per kwartaal) en van de <a href="https://www.rva.be/" target="_blank" rel="noopener noreferrer">RVA</a> (maandelijks).</p>
-<p><strong>Wat als mijn werkloosheidsuitkering afloopt?</strong><br/>Controleer je situatie bij je uitbetalingsinstelling, intensifieer je jobzoektocht via je gewestelijke dienst, en contacteer het OCMW van je gemeente als je middelen ontoereikend worden.</p>`,
-      },
+    ],
+    faq: [
+      { q: "Wat is het verschil tussen de IAB-werkloosheidsgraad en het aantal uitkeringsgerechtigden?", a: "De IAB-graad van Statbel (6,1% in het 2e kwartaal 2026) is een statistische schatting van elke persoon zonder werk volgens internationale criteria; het aantal van de RVA (211.973 in mei 2026) is een administratieve telling van personen die effectief een uitkering ontvangen." },
+      { q: "Wie wordt getroffen door de hervorming van maart 2026?", a: "Elke persoon die een volledige werkloosheidsuitkering of een inschakelingsuitkering ontvangt, met overgangsmaatregelen gespreid volgens anciënniteit en categorie, en met verschillende voorziene vrijstellingen (55 jaar en ouder met 30 jaar loopbaan, SWT, onder meer)." },
+      { q: "Waar vind ik de officiële en actuele cijfers over werkloosheid in België?", a: "Op de statistiekpagina's van Statbel (per kwartaal) en van de RVA (maandelijks)." },
+      { q: "Wat als mijn werkloosheidsuitkering afloopt?", a: "Controleer je situatie bij je uitbetalingsinstelling, intensifieer je jobzoektocht via je gewestelijke dienst, en contacteer het OCMW van je gemeente als je middelen ontoereikend worden." },
     ],
     conclusion: "Werkloosheid in België wordt gemeten via meerdere aanvullende indicatoren, die nooit onderling verwisselbaar zijn: de IAB-werkloosheidsgraad van Statbel (6,1% in het tweede kwartaal van 2026), het aantal uitkeringsgerechtigde werklozen van de RVA (211.973 in mei 2026, sterk dalend), en gewestelijke indicatoren zoals de administratieve graad van Actiris in Brussel. De hervorming van de werkloosheidsverzekering die op 1 maart 2026 in werking trad, verklaart een groot deel van de recente evolutie van deze cijfers, met overgangsmaatregelen die de komende maanden nog effect zullen hebben. Dit artikel wordt bijgewerkt naarmate Statbel en de RVA nieuwe gegevens publiceren. Is je professionele situatie betrokken bij deze evoluties, dan blijft een actieve jobzoektocht met een sterk sollicitatiedossier je beste voorbereiding: maak je professioneel cv met CVixeo en bekijk onze gids om <a href=\"/nl/careers/werk-zoeken-belgie-complete-gids\">werk te zoeken in België</a>.",
   },
