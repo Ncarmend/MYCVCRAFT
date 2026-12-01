@@ -701,7 +701,7 @@ export const articles: Article[] = [
 <p><strong>Un CV rédigé pour la France fonctionne-t-il tel quel en Belgique ?</strong><br/>En grande partie, mais il gagne à intégrer la présentation des langues selon le CECRL et la mention du permis de conduire, deux usages plus systématiques en Belgique.</p>`,
       },
     ],
-    conclusion: "Un CV professionnel réussi en Belgique combine une structure claire, une déclaration honnête et précise de vos compétences linguistiques, une longueur maîtrisée, et une adaptation systématique à chaque offre. Ces règles varient peu entre Bruxelles, la Wallonie et la Flandre francophone, mais leur poids relatif change selon la région et le secteur visé. Avant d'envoyer votre prochaine candidature, relisez votre CV à la lumière de ces cinq points — puis consultez nos guides sur <a href=\"/fr/careers/15-erreurs-a-eviter-cv-professionnel\">les 15 erreurs à éviter sur un CV professionnel</a>, la <a href=\"/fr/careers/lettre-motivation-emploi-belgique\">lettre de motivation</a> et <a href=\"/fr/careers/mettre-en-valeur-competences-cv\">la mise en valeur de vos compétences</a> pour compléter votre dossier de candidature. Créez votre CV professionnel avec CVixeo : la structure, le format ATS et la mise en page sont pris en charge automatiquement, vous vous concentrez sur le contenu.",
+    conclusion: "Un CV professionnel réussi en Belgique combine une structure claire, une déclaration honnête et précise de vos compétences linguistiques, une longueur maîtrisée, et une adaptation systématique à chaque offre. Ces règles varient peu entre Bruxelles, la Wallonie et la Flandre francophone, mais leur poids relatif change selon la région et le secteur visé. Avant d'envoyer votre prochaine candidature, relisez votre CV à la lumière de ces cinq points — puis consultez nos guides sur <a href=\"/fr/careers/15-erreurs-a-eviter-cv-professionnel\">les 15 erreurs à éviter sur un CV professionnel</a>, la <a href=\"/fr/careers/lettre-motivation-emploi-belgique\">lettre de motivation</a> et <a href=\"/fr/careers/mettre-en-valeur-competences-cv\">la mise en valeur de vos compétences</a> pour compléter votre dossier de candidature. Si vous visez la Flandre, lisez aussi notre guide pour rédiger un <a href=\"/fr/careers/cv-neerlandais-travailler-flandre\">CV en néerlandais</a>, et pensez à <a href=\"/fr/careers/cv-actiris-forem-vdab-publier-profil\">publier votre CV sur Actiris, le Forem ou le VDAB</a>. Créez votre CV professionnel avec CVixeo : la structure, le format ATS et la mise en page sont pris en charge automatiquement, vous vous concentrez sur le contenu.",
   },
 
   {
@@ -924,7 +924,7 @@ export const articles: Article[] = [
 <p><strong>Faut-il adresser la lettre à une personne nommée ?</strong><br/>C'est préférable dès que possible ; à défaut, "Madame, Monsieur," reste une formule acceptable.</p>`,
       },
     ],
-    conclusion: "Une lettre de motivation réussie ne compense pas un CV faible, mais elle fait souvent la différence entre deux candidatures autrement équivalentes. Elle prouve que vous avez pris le temps de comprendre le poste et l'entreprise — un effort de plus en plus rare, et donc de plus en plus remarqué. Associez-la à un CV bien structuré et adapté à l'offre : consultez notre guide pour <a href=\"/fr/careers/adapter-cv-offre-emploi-belgique\">adapter votre CV à une offre d'emploi en Belgique</a>. Générez votre lettre de motivation avec CVixeo et gagnez un temps précieux sur chaque candidature.",
+    conclusion: "Une lettre de motivation réussie ne compense pas un CV faible, mais elle fait souvent la différence entre deux candidatures autrement équivalentes. Elle prouve que vous avez pris le temps de comprendre le poste et l'entreprise — un effort de plus en plus rare, et donc de plus en plus remarqué. Associez-la à un CV bien structuré et adapté à l'offre : consultez notre guide pour <a href=\"/fr/careers/adapter-cv-offre-emploi-belgique\">adapter votre CV à une offre d'emploi en Belgique</a>. Vous êtes étudiant ? Voyez notre modèle de <a href=\"/fr/careers/lettre-motivation-job-etudiant-belgique\">lettre de motivation pour un job étudiant</a>. Générez votre lettre de motivation avec CVixeo et gagnez un temps précieux sur chaque candidature.",
   },
 
   {
@@ -1194,12 +1194,12 @@ export const articles: Article[] = [
     sections: [
       {
         heading: "Le principe de base : votre domicile détermine votre organisme",
-        body: `<p>Le principe général est simple : votre inscription comme demandeur d'emploi se fait auprès du service public de la Région où vous êtes domicilié. Si vous résidez en Région de Bruxelles-Capitale, votre organisme est <a href="https://www.actiris.brussels/fr/citoyens/qui-peut-s-inscrire-et-quand/" target="_blank" rel="noopener noreferrer">Actiris</a> — voir notre guide dédié <a href="/fr/careers/actiris-inscription-trouver-emploi-bruxelles">Actiris : comment s'inscrire et trouver un emploi à Bruxelles</a>. Si vous résidez en Région wallonne, votre organisme est <a href="https://www.leforem.be/citoyens/inscription-demandeur-emploi.html" target="_blank" rel="noopener noreferrer">le Forem</a>. Si vous résidez en Région flamande, y compris dans les communes à facilités, votre organisme est le <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">VDAB</a>.</p>
+        body: `<p>Le principe général est simple : votre inscription comme demandeur d'emploi se fait auprès du service public de la Région où vous êtes domicilié. Si vous résidez en Région de Bruxelles-Capitale, votre organisme est <a href="https://www.actiris.brussels/fr/citoyens/qui-peut-s-inscrire-et-quand/" target="_blank" rel="noopener noreferrer">Actiris</a> — voir notre guide dédié <a href="/fr/careers/actiris-inscription-trouver-emploi-bruxelles">Actiris : comment s'inscrire et trouver un emploi à Bruxelles</a>. Si vous résidez en Région wallonne, votre organisme est <a href="https://www.leforem.be/citoyens/inscription-demandeur-emploi.html" target="_blank" rel="noopener noreferrer">le Forem</a> — voir notre guide <a href="/fr/careers/forem-inscription-trouver-emploi-wallonie">Forem : s'inscrire et trouver un emploi en Wallonie</a>. Si vous résidez en Région flamande, y compris dans les communes à facilités, votre organisme est le <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">VDAB</a>.</p>
 <p>Ce principe reste valable même si vous travaillez ou cherchez à travailler dans une région différente de celle où vous êtes domicilié : c'est votre lieu de résidence, pas votre lieu de travail visé, qui détermine votre organisme d'inscription et d'accompagnement.</p>`,
       },
       {
         heading: "Chercher un emploi en dehors de sa région : ce qui est possible",
-        body: `<p>Rien n'empêche un demandeur d'emploi wallon ou bruxellois de postuler à des offres en Flandre, et inversement. Le VDAB propose d'ailleurs une <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">section entièrement en français</a> destinée aux francophones souhaitant travailler en Flandre, avec des offres filtrables selon le niveau de néerlandais requis — certains postes n'en exigent que des notions limitées, voire aucune. Le VDAB dispose également d'une antenne à Bruxelles pour accompagner les francophones intéressés par le marché flamand tout en restant domiciliés dans la région bruxelloise.</p>
+        body: `<p>Rien n'empêche un demandeur d'emploi wallon ou bruxellois de postuler à des offres en Flandre, et inversement. Le VDAB propose d'ailleurs une <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">section entièrement en français</a> destinée aux francophones souhaitant travailler en Flandre, avec des offres filtrables selon le niveau de néerlandais requis — certains postes n'en exigent que des notions limitées, voire aucune. Pour maximiser vos chances, envoyez un <a href="/fr/careers/cv-neerlandais-travailler-flandre">CV en néerlandais</a>. Le VDAB dispose également d'une antenne à Bruxelles pour accompagner les francophones intéressés par le marché flamand tout en restant domiciliés dans la région bruxelloise.</p>
 <p>Actiris propose de son côté des informations spécifiques pour les Bruxellois souhaitant travailler en Flandre ou en Wallonie, notamment sur les démarches à effectuer et les différences de fonctionnement entre les trois systèmes régionaux.</p>`,
       },
       {
@@ -1263,6 +1263,405 @@ export const articles: Article[] = [
       },
     ],
     conclusion: "Les agences d'intérim et de recrutement sont un complément utile, jamais un substitut, à une recherche d'emploi active et bien structurée. Utilisées en parallèle des services publics régionaux et de vos candidatures directes, elles élargissent vos points d'entrée sur le marché du travail belge, en particulier dans les secteurs où la rotation de personnel est élevée. Préparez un CV professionnel avec CVixeo avant de vous inscrire auprès d'une agence — un dossier soigné dès le premier entretien avec un consultant facilite un placement plus rapide et plus pertinent.",
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // BELGIQUE FRANCOPHONE — Articles ajoutés le 2026-12-01
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: "forem-inscription-trouver-emploi-wallonie",
+    title: "Forem : Comment s'Inscrire et Trouver un Emploi en Wallonie ?",
+    seoTitle: "Forem : s'inscrire et trouver un emploi en Wallonie",
+    description: "Inscription au Forem pas à pas, délai de 8 jours pour vos allocations, CV en ligne et offres d'emploi : le guide pour chercher un job en Wallonie.",
+    category: "OrganismesEmploi",
+    lang: "fr",
+    publishedAt: "2026-12-01",
+    readingTime: 8,
+    tags: ["Forem", "inscription Forem", "emploi Wallonie", "demandeur d'emploi Wallonie", "chercheur d'emploi", "allocations de chômage"],
+    summary: [
+      "Si vous habitez en Région wallonne de langue française, c'est au Forem que vous vous inscrivez comme chercheur d'emploi.",
+      "L'inscription se fait gratuitement en ligne, depuis votre espace personnel sur leforem.be, ou avec l'aide d'un conseiller.",
+      "Pour toucher des allocations de chômage, inscrivez-vous dans les 8 jours ; sinon elles ne sont versées qu'à partir du jour de l'inscription.",
+      "Publiez ensuite votre CV dans votre profil pour que les employeurs qui recrutent dans votre domaine puissent vous contacter.",
+    ],
+    intro: "En résumé : le Forem est le service public de l'emploi et de la formation en Wallonie. Si vous habitez en Région wallonne de langue française et que vous cherchez un emploi, c'est auprès de lui que vous vous inscrivez, gratuitement et en ligne. Si vous demandez des allocations de chômage, l'inscription doit être faite rapidement, dans les 8 jours.\n\nCe guide explique qui doit s'inscrire au Forem, comment le faire pas à pas, quels délais respecter, et surtout comment utiliser ensuite ses outils (CV en ligne, offres, formations) pour retrouver un emploi plus vite. Si vous habitez à Bruxelles ou en Flandre, consultez plutôt notre comparatif Forem, Actiris ou VDAB.",
+    sections: [
+      {
+        heading: "Qui doit s'inscrire au Forem ?",
+        body: `<p>L'inscription au <a href="https://www.leforem.be/citoyens/inscription-demandeur-emploi.html" target="_blank" rel="noopener noreferrer">Forem</a> concerne les personnes qui résident en Région wallonne de langue française. C'est votre domicile qui compte, pas l'endroit où vous cherchez du travail : un habitant de Namur qui vise un emploi à Bruxelles s'inscrit au Forem, pas chez Actiris.</p>
+<p>Vous êtes concerné si :</p>
+<ul>
+<li>vous avez perdu votre emploi et vous demandez des allocations de chômage ;</li>
+<li>vous terminez vos études et vous cherchez un premier emploi ;</li>
+<li>vous travaillez déjà mais vous cherchez un autre emploi ou une formation ;</li>
+<li>vous reprenez une activité après une interruption.</li>
+</ul>
+<p>Si vous habitez à Bruxelles, votre organisme est Actiris (voir <a href="/fr/careers/actiris-inscription-trouver-emploi-bruxelles">notre guide Actiris</a>) ; en Flandre, c'est le VDAB. Pour les cas frontaliers, consultez notre comparatif <a href="/fr/careers/forem-actiris-vdab-quel-organisme-choisir">Forem, Actiris ou VDAB : lequel choisir ?</a></p>`,
+      },
+      {
+        heading: "Comment s'inscrire au Forem, étape par étape",
+        body: `<ol>
+<li><strong>Créez votre espace personnel</strong> sur <a href="https://www.leforem.be/citoyens/creer-mon-espace-personnel.html" target="_blank" rel="noopener noreferrer">leforem.be</a>. C'est depuis cet espace que se font l'inscription, le suivi et la publication de votre CV.</li>
+<li><strong>Remplissez le formulaire d'inscription</strong> comme chercheur d'emploi : vos coordonnées, vos études, votre expérience et les emplois que vous recherchez.</li>
+<li><strong>Téléchargez votre attestation d'inscription</strong> dans votre espace personnel : votre organisme de paiement peut vous la demander.</li>
+<li><strong>Si vous demandez des allocations</strong>, introduisez votre demande auprès d'un organisme de paiement (la CAPAC ou un syndicat), qui transmet votre dossier à l'ONEM.</li>
+<li><strong>Complétez votre profil</strong> et publiez votre CV en ligne (voir plus bas).</li>
+</ol>
+<p>En cas de difficulté, le Forem propose une aide gratuite par téléphone au <strong>0800 93 947</strong>, et vous pouvez aussi vous faire aider par un conseiller.</p>`,
+      },
+      {
+        heading: "Le délai à ne pas rater : 8 jours pour vos allocations",
+        body: `<p>Si vous demandez des allocations de chômage, l'inscription comme demandeur d'emploi doit intervenir <strong>dans les 8 jours</strong>. Selon le Forem, ce délai court à partir du lendemain du premier jour pour lequel vous demandez une allocation. Si vous dépassez ce délai, vos allocations ne seront versées qu'à partir du jour de votre inscription : chaque jour de retard est donc perdu.</p>
+<p>Cas particulier : si vous êtes dispensé de prester votre préavis, l'inscription doit intervenir dans les 2 mois à compter du premier jour de dispense.</p>
+<p>Depuis la réforme entrée en vigueur en mars 2026, la durée des allocations de chômage est limitée dans le temps. Nous détaillons ces nouvelles règles dans notre guide sur <a href="/fr/careers/onem-demarches-demandeurs-emploi-belgique">les démarches ONEM</a>.</p>`,
+      },
+      {
+        heading: "Publier votre CV en ligne sur le Forem",
+        body: `<p>Une fois inscrit, ne vous contentez pas d'attendre les propositions. Depuis votre profil, vous pouvez <a href="https://leforem.be/citoyens/placer-mon-profil-en-ligne.html" target="_blank" rel="noopener noreferrer">publier votre CV en ligne</a>. Les employeurs qui ont une offre correspondant à votre profil peuvent alors vous contacter directement, et les conseillers du Forem peuvent l'utiliser pour présélectionner des candidats.</p>
+<p>Pour que ce CV soit vraiment visible :</p>
+<ul>
+<li><strong>Remplissez la rubrique « Emplois recherchés »</strong> avec précision : c'est sur cette base que votre profil est rapproché des offres.</li>
+<li><strong>Utilisez les mots que les employeurs emploient</strong> dans leurs annonces : intitulés de poste, logiciels, permis, langues.</li>
+<li><strong>Tenez-le à jour</strong> à chaque nouvelle formation ou expérience.</li>
+</ul>
+<p>Notre article <a href="/fr/careers/cv-actiris-forem-vdab-publier-profil">CV pour Actiris, le Forem ou le VDAB</a> détaille comment rédiger un profil qui ressort dans ces bases de données.</p>`,
+      },
+      {
+        heading: "Trouver un emploi en Wallonie : les bons réflexes",
+        body: `<ul>
+<li><strong>Consultez les offres du Forem chaque jour</strong> et créez des alertes sur vos métiers : les offres les plus intéressantes partent vite.</li>
+<li><strong>Regardez aussi les métiers en pénurie</strong> publiés par le Forem : ils offrent souvent des formations gratuites et de meilleures chances d'embauche.</li>
+<li><strong>Élargissez votre zone</strong> : selon l'endroit où vous habitez, Bruxelles, le Luxembourg ou la Flandre peuvent être à portée de trajet.</li>
+<li><strong>Inscrivez-vous dans des agences d'intérim</strong> en complément : voir notre guide sur <a href="/fr/careers/agences-interim-recrutement-belgique">les agences d'intérim et de recrutement en Belgique</a>.</li>
+<li><strong>Adaptez votre CV à chaque offre</strong> plutôt que d'envoyer le même partout : voir notre guide pour <a href="/fr/careers/adapter-cv-offre-emploi-belgique">adapter son CV à une offre en Belgique</a>.</li>
+</ul>`,
+      },
+      {
+        heading: "Vos obligations une fois inscrit",
+        body: `<p>Être inscrit comme demandeur d'emploi indemnisé implique des obligations : rester disponible, chercher activement un emploi, répondre aux convocations et conserver des preuves de vos démarches (candidatures envoyées, réponses reçues, entretiens). Le Forem peut vous demander de justifier ces démarches lors d'une évaluation. Gardez donc une trace de chaque candidature, par exemple dans un simple tableau ou dans votre messagerie.</p>`,
+      },
+    ],
+    faq: [
+      { q: "L'inscription au Forem est-elle payante ?", a: "Non, l'inscription comme chercheur d'emploi au Forem est gratuite. Elle se fait en ligne depuis votre espace personnel, ou avec l'aide d'un conseiller." },
+      { q: "Dans quel délai faut-il s'inscrire au Forem ?", a: "Si vous demandez des allocations de chômage, dans les 8 jours. Au-delà, les allocations ne sont versées qu'à partir du jour de votre inscription. Si vous êtes dispensé de préavis, le délai est de 2 mois à partir du premier jour de dispense." },
+      { q: "Le Forem verse-t-il les allocations de chômage ?", a: "Non. Les allocations sont versées par un organisme de paiement (CAPAC ou syndicat) pour le compte de l'ONEM. Le Forem gère l'inscription, l'accompagnement, les offres et les formations." },
+      { q: "J'habite en Wallonie mais je cherche un emploi à Bruxelles : je m'inscris où ?", a: "Au Forem : c'est votre domicile qui détermine votre organisme. Vous pouvez en revanche consulter et postuler aux offres d'Actiris et du VDAB." },
+      { q: "Faut-il publier son CV sur le site du Forem ?", a: "C'est fortement conseillé. Un CV publié dans votre profil permet aux employeurs qui recrutent dans votre domaine de vous contacter directement." },
+    ],
+    conclusion: "S'inscrire au Forem est la première étape d'une recherche d'emploi en Wallonie : faites-le vite, surtout si vous demandez des allocations, puis utilisez pleinement les outils mis à votre disposition. Un profil complet, un CV publié et des candidatures adaptées à chaque offre font la différence. Créez un CV professionnel avec CVixeo, puis comparez-le aux offres qui vous intéressent pour repérer les mots-clés qui manquent.",
+  },
+
+  {
+    slug: "cv-actiris-forem-vdab-publier-profil",
+    title: "CV pour Actiris, le Forem ou le VDAB : Comment Publier un Profil qui se Fait Repérer ?",
+    seoTitle: "CV pour Actiris, Forem ou VDAB : publier son profil",
+    description: "Comment publier votre CV sur Actiris, le Forem ou le VDAB, et le rédiger pour que les employeurs et les conseillers vous trouvent dans leur base de données.",
+    category: "CVBelgique",
+    lang: "fr",
+    publishedAt: "2026-12-01",
+    readingTime: 7,
+    tags: ["CV Actiris", "CV Forem", "CV VDAB", "publier CV en ligne", "profil demandeur d'emploi", "CV Belgique"],
+    summary: [
+      "Actiris, le Forem et le VDAB permettent de publier votre CV dans leur base de données, consultée par les employeurs et par les conseillers.",
+      "Votre profil est rapproché des offres à partir des métiers recherchés et des mots-clés : remplissez ces champs avec précision.",
+      "Utilisez les intitulés de poste et le vocabulaire des annonces, pas des formulations vagues.",
+      "Gardez en parallèle un CV PDF soigné, adapté à chaque offre, pour vos candidatures directes.",
+    ],
+    intro: "En résumé : les trois services régionaux de l'emploi (Actiris à Bruxelles, le Forem en Wallonie, le VDAB en Flandre) vous permettent de publier votre CV en ligne. Les employeurs qui recrutent et les conseillers qui présélectionnent des candidats y cherchent des profils. Un CV publié mais mal rempli reste invisible : l'enjeu est de le rédiger pour qu'il ressorte dans ces recherches.\n\nCet article ne refait pas un guide complet du CV belge : pour cela, voyez notre guide pour créer un CV professionnel en Belgique. Il se concentre sur ce qui compte pour ces plateformes : où publier votre CV, comment remplir votre profil, et quels mots utiliser pour être trouvé.",
+    sections: [
+      {
+        heading: "Où publier votre CV selon votre région",
+        body: `<ul>
+<li><strong>Bruxelles : Actiris.</strong> Votre espace My Actiris vous permet de gérer votre CV en ligne, de postuler et de recevoir des offres qui correspondent à votre profil. Voir notre guide <a href="/fr/careers/actiris-inscription-trouver-emploi-bruxelles">Actiris : s'inscrire et trouver un emploi à Bruxelles</a>.</li>
+<li><strong>Wallonie : le Forem.</strong> Depuis votre profil dans votre espace personnel, vous pouvez <a href="https://leforem.be/citoyens/placer-mon-profil-en-ligne.html" target="_blank" rel="noopener noreferrer">publier votre CV en ligne</a>. Les employeurs qui ont une offre correspondant à votre profil peuvent vous contacter, et les conseillers peuvent l'utiliser pour présélectionner des candidats. Voir notre guide <a href="/fr/careers/forem-inscription-trouver-emploi-wallonie">Forem : s'inscrire et trouver un emploi en Wallonie</a>.</li>
+<li><strong>Flandre : le VDAB.</strong> Vous pouvez publier votre CV dans la base de données du VDAB pour que les employeurs intéressés vous contactent. Le VDAB propose aussi des <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">informations en français</a>. Si vous visez la Flandre, un CV en néerlandais augmente nettement vos chances : voir notre guide <a href="/fr/careers/cv-neerlandais-travailler-flandre">CV en néerlandais pour travailler en Flandre</a>.</li>
+</ul>
+<p>Votre inscription principale dépend de votre domicile, mais rien ne vous empêche de consulter les offres des deux autres régions.</p>`,
+      },
+      {
+        heading: "Les champs qui décident si vous êtes trouvé",
+        body: `<p>Sur ces plateformes, un employeur ou un conseiller ne lit pas tous les CV : il filtre. Les champs structurés comptent donc autant que le texte.</p>
+<ul>
+<li><strong>Les métiers recherchés.</strong> C'est le champ le plus important. Au Forem, il s'agit de la rubrique « Emplois recherchés », qui sert à rapprocher votre profil des offres. Choisissez les intitulés précis (par exemple « comptable », « magasinier cariste », « développeur web ») plutôt que des catégories vagues, et ajoutez plusieurs métiers si vous êtes ouvert à différents postes.</li>
+<li><strong>La zone géographique</strong> où vous acceptez de travailler. Une zone trop étroite vous exclut de nombreuses offres.</li>
+<li><strong>Les langues</strong>, avec votre niveau réel. À Bruxelles en particulier, le bilinguisme français-néerlandais est un critère de tri fréquent.</li>
+<li><strong>Les permis et certificats</strong> : permis de conduire, VCA, permis cariste, certificats informatiques. Ce sont des critères de recherche très utilisés.</li>
+<li><strong>Votre disponibilité</strong> et le type de contrat recherché.</li>
+</ul>`,
+      },
+      {
+        heading: "Rédiger un CV qui ressort dans les recherches",
+        body: `<ul>
+<li><strong>Reprenez le vocabulaire des offres.</strong> Ouvrez trois ou quatre annonces qui vous intéressent et notez les mots qui reviennent : intitulés, logiciels, compétences. Utilisez ces mots exacts dans votre profil.</li>
+<li><strong>Un titre clair en haut du CV</strong>, du type « Assistante administrative – 5 ans d'expérience – FR/NL », plutôt que « Curriculum vitae ».</li>
+<li><strong>Des expériences concrètes</strong> : poste, entreprise, dates, puis deux ou trois réalisations avec des chiffres quand c'est possible.</li>
+<li><strong>Pas de trou inexpliqué</strong> : une formation, du bénévolat ou une recherche d'emploi active se mentionnent simplement.</li>
+<li><strong>Un format simple</strong> si vous importez un fichier : pas de texte dans des images, pas de tableaux complexes. Voir notre guide sur <a href="/fr/careers/regles-cv-belge">les usages du CV en Belgique</a>.</li>
+</ul>`,
+      },
+      {
+        heading: "Profil en ligne et CV PDF : les deux sont utiles",
+        body: `<p>Le profil publié sur Actiris, le Forem ou le VDAB sert à être trouvé. Il ne remplace pas un CV soigné, adapté à chaque offre, que vous envoyez lors de vos candidatures directes. La bonne pratique est d'avoir :</p>
+<ul>
+<li>un <strong>profil en ligne</strong> complet et à jour sur la plateforme de votre région ;</li>
+<li>un <strong>CV de base</strong> au format PDF, structuré et lisible ;</li>
+<li>une <strong>version adaptée</strong> de ce CV pour chaque offre importante, avec les mots-clés de l'annonce. Voir notre guide pour <a href="/fr/careers/adapter-cv-offre-emploi-belgique">adapter son CV à une offre en Belgique</a>.</li>
+</ul>`,
+      },
+      {
+        heading: "Les erreurs qui rendent un profil invisible",
+        body: `<ul>
+<li>Laisser la rubrique des métiers recherchés vide ou trop vague.</li>
+<li>Publier un CV puis ne plus le mettre à jour pendant des mois.</li>
+<li>Indiquer un niveau de langue surévalué : il sera vérifié en entretien.</li>
+<li>Oublier ses permis et certificats, alors que ce sont des filtres courants.</li>
+<li>Limiter la zone géographique à sa seule commune.</li>
+</ul>`,
+      },
+    ],
+    faq: [
+      { q: "Faut-il publier son CV sur Actiris, le Forem ou le VDAB ?", a: "Oui, c'est conseillé. Un CV publié permet aux employeurs qui recrutent et aux conseillers de vous trouver, en plus des candidatures que vous envoyez vous-même." },
+      { q: "Puis-je publier mon CV sur la plateforme d'une autre région ?", a: "Votre inscription principale dépend de votre domicile. Vous pouvez en revanche consulter les offres des autres régions et y postuler, notamment au VDAB qui propose des informations en français." },
+      { q: "Mon CV en ligne remplace-t-il un CV PDF ?", a: "Non. Le profil en ligne sert à être trouvé ; pour vos candidatures directes, gardez un CV PDF soigné et adaptez-le à chaque offre." },
+      { q: "Quels mots-clés mettre dans mon profil ?", a: "Les intitulés de poste, logiciels, compétences, langues et permis qui reviennent dans les offres que vous visez. Reprenez les mots exacts des annonces." },
+    ],
+    conclusion: "Publier son CV sur Actiris, le Forem ou le VDAB ne prend que quelques minutes, mais c'est la qualité du profil qui fait que les employeurs vous trouvent. Remplissez précisément les métiers recherchés, utilisez le vocabulaire des offres et gardez votre profil à jour. Pour vos candidatures directes, créez un CV professionnel avec CVixeo et comparez-le à chaque offre pour repérer les mots-clés manquants.",
+  },
+
+  {
+    slug: "cv-neerlandais-travailler-flandre",
+    title: "CV en Néerlandais : Comment Postuler et Travailler en Flandre ?",
+    seoTitle: "CV en néerlandais pour travailler en Flandre",
+    description: "Rubriques, vocabulaire et exemples pour rédiger votre CV en néerlandais et postuler en Flandre, même si votre néerlandais n'est pas parfait.",
+    category: "CVBelgique",
+    lang: "fr",
+    publishedAt: "2026-12-01",
+    readingTime: 9,
+    tags: ["CV en néerlandais", "cv Nederlands", "travailler en Flandre", "postuler en Flandre", "VDAB", "CV bilingue"],
+    summary: [
+      "Pour un poste en Flandre, un CV en néerlandais montre votre motivation, même si votre niveau de langue est moyen.",
+      "Les rubriques sont les mêmes qu'en français ; seuls les intitulés changent : Persoonlijke gegevens, Werkervaring, Opleiding, Talenkennis…",
+      "Indiquez honnêtement votre niveau de néerlandais, idéalement selon l'échelle européenne (A1 à C2).",
+      "Faites relire votre CV par un néerlandophone : une traduction automatique non relue se repère vite.",
+    ],
+    intro: "En résumé : si vous visez un emploi en Flandre, envoyez un CV en néerlandais. Même avec un niveau de langue moyen, c'est un signal fort de motivation pour un employeur flamand. La structure reste la même qu'un CV belge en français ; il suffit d'utiliser les bons intitulés de rubriques, un vocabulaire juste et d'indiquer honnêtement votre niveau de langue.\n\nLa Flandre, avec un taux de chômage nettement plus bas que Bruxelles et la Wallonie, recrute dans de nombreux secteurs, et beaucoup de francophones y travaillent. Ce guide vous donne les rubriques, le vocabulaire et des exemples de formulations pour rédiger un CV en néerlandais crédible.",
+    sections: [
+      {
+        heading: "Pourquoi un CV en néerlandais pour la Flandre ?",
+        body: `<p>En Flandre, la langue de travail est le néerlandais. Un recruteur flamand qui reçoit un CV en français se demandera spontanément si vous pourrez travailler avec l'équipe et les clients. Un CV en néerlandais, même simple, répond à cette question avant l'entretien.</p>
+<p>Ce n'est pas réservé aux bilingues : de nombreux postes n'exigent qu'une base de néerlandais, et le VDAB propose des offres filtrables selon le niveau de langue demandé, ainsi que des <a href="https://www.vdab.be/fr" target="_blank" rel="noopener noreferrer">informations en français</a>. Voir aussi notre guide <a href="/fr/careers/forem-actiris-vdab-quel-organisme-choisir">Forem, Actiris ou VDAB</a> pour comprendre comment chercher un emploi dans une autre région.</p>
+<p>Exception : pour une entreprise internationale dont l'annonce est en anglais, un CV en anglais est souvent attendu. Suivez toujours la langue de l'offre.</p>`,
+      },
+      {
+        heading: "Les rubriques d'un CV en néerlandais",
+        body: `<ul>
+<li><strong>Persoonlijke gegevens</strong> (informations personnelles) : naam, adres, telefoonnummer, e-mailadres, éventuellement rijbewijs (permis de conduire).</li>
+<li><strong>Profiel</strong> (profil) : trois ou quatre lignes qui résument qui vous êtes et ce que vous cherchez.</li>
+<li><strong>Werkervaring</strong> (expérience professionnelle) : functie (fonction), bedrijf (entreprise), periode, puis vos taken (tâches) et realisaties (réalisations).</li>
+<li><strong>Opleiding</strong> (formation) : diploma, school of universiteit, jaar.</li>
+<li><strong>Talenkennis</strong> (langues) : Nederlands, Frans, Engels, avec votre niveau.</li>
+<li><strong>Vaardigheden</strong> ou <strong>Competenties</strong> (compétences) : logiciels, compétences techniques.</li>
+<li><strong>Interesses</strong> (centres d'intérêt), facultatif.</li>
+<li><strong>Referenties</strong> : « Referenties op aanvraag » (références sur demande).</li>
+</ul>
+<p>En Belgique, on écrit simplement <strong>cv</strong> (en minuscules en néerlandais) ; la lettre de motivation se dit <strong>sollicitatiebrief</strong> ou <strong>motivatiebrief</strong>.</p>`,
+      },
+      {
+        heading: "Indiquer votre niveau de néerlandais",
+        body: `<p>C'est la rubrique la plus regardée. Soyez précis et honnête : un niveau surévalué se découvre dès les premières minutes de l'entretien.</p>
+<ul>
+<li>Utilisez de préférence l'échelle européenne (CECR / ERK en néerlandais) : <strong>A1-A2</strong> (basis), <strong>B1-B2</strong> (gevorderd), <strong>C1-C2</strong> (vloeiend).</li>
+<li>Ou des termes simples : <em>moedertaal</em> (langue maternelle), <em>vloeiend</em> (courant), <em>goed</em> (bon), <em>basiskennis</em> (notions de base).</li>
+<li>Si vous suivez des cours, dites-le : « Nederlands: B1, momenteel les op niveau B2 » montre une progression.</li>
+</ul>
+<p>Exemple :</p>
+<ul>
+<li>Frans: moedertaal</li>
+<li>Nederlands: B1 (goed in gesprekken, schriftelijk basis)</li>
+<li>Engels: B2</li>
+</ul>`,
+      },
+      {
+        heading: "Formulations utiles pour votre expérience",
+        body: `<ul>
+<li><strong>Verantwoordelijk voor…</strong> : responsable de…</li>
+<li><strong>Opvolgen van klantendossiers</strong> : suivi des dossiers clients</li>
+<li><strong>Beheer van de voorraad</strong> : gestion du stock</li>
+<li><strong>Onthaal van klanten en bezoekers</strong> : accueil des clients et visiteurs</li>
+<li><strong>Opstellen van offertes en facturen</strong> : rédaction de devis et factures</li>
+<li><strong>Samenwerken in een team van 8 personen</strong> : travailler en équipe de 8 personnes</li>
+<li><strong>Omzet verhoogd met 15%</strong> : chiffre d'affaires augmenté de 15 %</li>
+</ul>
+<p>Exemple de profil : « Gemotiveerde administratief medewerker met 5 jaar ervaring in klantendienst. Franstalig, goede kennis van het Nederlands (B2). Op zoek naar een functie in de regio Antwerpen. »</p>`,
+      },
+      {
+        heading: "Les usages à respecter",
+        body: `<ul>
+<li><strong>Restez sobre et factuel</strong> : le style flamand privilégie un CV clair, direct, sans formulations trop longues.</li>
+<li><strong>La photo est facultative</strong> : si vous en mettez une, qu'elle soit professionnelle. Voir notre article <a href="/fr/careers/cv-belge-avec-ou-sans-photo">CV belge : avec ou sans photo ?</a></li>
+<li><strong>Deux pages maximum</strong>, une seule si vous avez peu d'expérience.</li>
+<li><strong>Adaptez la lettre de motivation aussi</strong> : un CV en néerlandais accompagné d'une lettre en français crée une incohérence.</li>
+</ul>`,
+      },
+      {
+        heading: "Traduction automatique : oui pour démarrer, non sans relecture",
+        body: `<p>Les outils de traduction et l'IA sont utiles pour un premier jet, mais ils produisent souvent des formulations néerlandaises de Hollande, des faux-amis ou des termes inadaptés au vocabulaire belge. Un recruteur flamand le remarque immédiatement. Faites toujours relire votre CV par un néerlandophone : un collègue, un ami, ou un conseiller du VDAB. Voir aussi notre article <a href="/fr/careers/chatgpt-peut-il-creer-bon-cv">ChatGPT peut-il créer un bon CV ?</a></p>`,
+      },
+    ],
+    faq: [
+      { q: "Faut-il un CV en néerlandais pour travailler en Flandre ?", a: "C'est fortement recommandé, sauf si l'offre est rédigée en anglais. Un CV en néerlandais montre votre motivation et rassure sur votre capacité à travailler en néerlandais." },
+      { q: "Peut-on postuler en Flandre avec un néerlandais moyen ?", a: "Oui. De nombreux postes n'exigent qu'une base de néerlandais. Indiquez honnêtement votre niveau, idéalement sur l'échelle européenne A1 à C2, et précisez si vous suivez des cours." },
+      { q: "Comment dit-on « expérience professionnelle » sur un CV en néerlandais ?", a: "Werkervaring. Les autres rubriques principales sont Persoonlijke gegevens, Profiel, Opleiding, Talenkennis et Vaardigheden." },
+      { q: "Peut-on traduire son CV avec un traducteur automatique ?", a: "Pour un premier jet, oui, mais faites toujours relire le résultat par un néerlandophone : les erreurs de traduction se repèrent vite et donnent une mauvaise impression." },
+    ],
+    conclusion: "Un CV en néerlandais, même simple, ouvre les portes du marché flamand à de nombreux candidats francophones. Gardez la structure d'un CV belge classique, utilisez les bons intitulés, soyez honnête sur votre niveau de langue et faites relire le tout. Créez votre CV avec CVixeo en choisissant le néerlandais comme langue du CV (les intitulés des rubriques s'affichent alors en néerlandais), puis comparez-le à l'offre visée pour vérifier que les mots-clés attendus y figurent.",
+  },
+
+  {
+    slug: "lettre-motivation-job-etudiant-belgique",
+    title: "Lettre de Motivation pour un Job Étudiant en Belgique : Modèle et Conseils",
+    seoTitle: "Lettre de motivation job étudiant en Belgique : modèle",
+    description: "Un modèle de lettre de motivation pour un job étudiant en Belgique, les règles à connaître (650 heures, contrat, student@work) et les erreurs à éviter.",
+    category: "CVBelgique",
+    lang: "fr",
+    publishedAt: "2026-12-01",
+    readingTime: 7,
+    tags: ["lettre de motivation job étudiant", "job étudiant Belgique", "jobiste", "student@work", "650 heures", "premier emploi"],
+    summary: [
+      "Une lettre pour un job étudiant tient en 10 à 15 lignes : qui vous êtes, pourquoi ce job, vos disponibilités.",
+      "Mettez en avant vos qualités et vos disponibilités plutôt qu'une expérience que vous n'avez pas encore.",
+      "En 2026, un étudiant peut travailler 650 heures par an avec des cotisations réduites (2,71 % à sa charge).",
+      "Consultez votre solde d'heures sur student@work avant de postuler et indiquez-le si l'employeur le demande.",
+    ],
+    intro: "En résumé : pour un job étudiant en Belgique, l'employeur cherche surtout quelqu'un de fiable, motivé et disponible aux bons moments. Votre lettre de motivation doit donc être courte (10 à 15 lignes), précise sur vos disponibilités et adaptée à l'entreprise. Pas besoin d'expérience : vos qualités, vos études et vos activités suffisent à convaincre.\n\nCe guide vous donne un modèle de lettre à adapter, les règles du travail étudiant à connaître en 2026, et les erreurs qui font écarter une candidature. Pour un emploi après vos études, consultez plutôt notre guide sur la lettre de motivation pour un emploi en Belgique.",
+    sections: [
+      {
+        heading: "Ce que l'employeur attend d'un étudiant",
+        body: `<p>Pour un job étudiant (horeca, vente, logistique, animation, call center…), l'employeur ne s'attend pas à un long parcours. Il veut savoir trois choses :</p>
+<ul>
+<li><strong>Êtes-vous fiable ?</strong> Ponctualité, sérieux, capacité à tenir un horaire.</li>
+<li><strong>Êtes-vous disponible</strong> quand il en a besoin : week-ends, soirées, vacances scolaires ?</li>
+<li><strong>Êtes-vous motivé</strong> pour ce job-là, chez lui, et pas seulement pour « un job » ?</li>
+</ul>
+<p>Votre lettre doit répondre à ces trois questions en quelques lignes.</p>`,
+      },
+      {
+        heading: "La structure d'une lettre pour un job étudiant",
+        body: `<ol>
+<li><strong>Accroche</strong> (2 lignes) : qui vous êtes (études, année) et le job visé.</li>
+<li><strong>Pourquoi vous</strong> (3 à 4 lignes) : deux ou trois qualités illustrées par un exemple concret, tiré des études, d'un mouvement de jeunesse, d'un club sportif, du bénévolat ou d'un job précédent.</li>
+<li><strong>Pourquoi eux</strong> (2 lignes) : ce qui vous attire dans l'entreprise ou le poste.</li>
+<li><strong>Disponibilités</strong> (2 lignes) : jours, horaires, périodes. C'est souvent ce qui décide.</li>
+<li><strong>Conclusion</strong> (1 à 2 lignes) : proposition de rencontre et formule de politesse.</li>
+</ol>`,
+      },
+      {
+        heading: "Modèle de lettre de motivation pour un job étudiant",
+        body: `<blockquote>
+<p>Madame, Monsieur,</p>
+<p>Étudiante en deuxième année de bachelier en marketing à Bruxelles, je souhaite rejoindre votre équipe en tant que vendeuse pour les week-ends et les vacances d'été.</p>
+<p>Animatrice dans un mouvement de jeunesse depuis trois ans, j'ai l'habitude de gérer des groupes, de garder mon calme dans les moments chargés et de respecter des horaires précis. Ces qualités me seront utiles pour accueillir et conseiller vos clients, notamment lors des périodes d'affluence.</p>
+<p>Cliente de votre magasin depuis plusieurs années, j'apprécie la qualité de votre accueil et j'aimerais contribuer à cette expérience.</p>
+<p>Je suis disponible tous les samedis et dimanches, ainsi que du 1er juillet au 31 août à temps plein. Je parle français et anglais, et j'ai de bonnes notions de néerlandais.</p>
+<p>Je serais heureuse de vous rencontrer pour en discuter. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.</p>
+<p>[Prénom Nom]</p>
+</blockquote>
+<p>Adaptez chaque paragraphe à l'entreprise : une lettre générique envoyée à vingt employeurs se reconnaît immédiatement.</p>`,
+      },
+      {
+        heading: "Les règles du job étudiant à connaître en 2026",
+        body: `<ul>
+<li><strong>650 heures par an</strong> : depuis 2025, un étudiant peut travailler 650 heures par année civile avec des cotisations sociales réduites. Le compteur repart à zéro le 1er janvier.</li>
+<li><strong>Cotisation de solidarité</strong> : pendant ces heures, seule une cotisation de solidarité est prélevée, soit 2,71 % pour l'étudiant (et 5,42 % pour l'employeur). Au-delà du quota, les cotisations ordinaires s'appliquent.</li>
+<li><strong>Vérifiez votre solde</strong> sur <a href="https://www.studentatwork.be/fr/quota-heures-et-impact.html" target="_blank" rel="noopener noreferrer">student@work</a> (site ou application), qui permet aussi de télécharger une attestation pour l'employeur.</li>
+<li><strong>Contrat écrit</strong> : le travail étudiant se fait sous un contrat d'occupation d'étudiant, à signer avant de commencer.</li>
+<li><strong>Attention aux autres conséquences</strong> : vos revenus peuvent avoir un impact sur les allocations familiales ou sur votre statut de personne à charge fiscalement. Renseignez-vous avant d'accumuler beaucoup d'heures.</li>
+</ul>`,
+      },
+      {
+        heading: "Les erreurs à éviter",
+        body: `<ul>
+<li><strong>Une lettre trop longue</strong> : au-delà d'une demi-page, elle ne sera pas lue.</li>
+<li><strong>Des disponibilités floues</strong> : « je suis disponible quand vous voulez » est moins convaincant qu'un planning précis.</li>
+<li><strong>Le copier-coller</strong> sans changer le nom de l'entreprise ou du poste.</li>
+<li><strong>Les fautes d'orthographe</strong> : relisez à voix haute ou faites relire.</li>
+<li><strong>Oublier le CV</strong> : même court, joignez-en un. Voir notre guide <a href="/fr/careers/cv-sans-experience">CV sans expérience</a>.</li>
+</ul>
+<p>Pour aller plus loin sur la lettre de motivation en général, consultez notre guide <a href="/fr/careers/lettre-motivation-emploi-belgique">lettre de motivation pour un emploi en Belgique</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: "Faut-il une lettre de motivation pour un job étudiant ?", a: "Ce n'est pas toujours exigé, mais une courte lettre adaptée à l'entreprise vous distingue des candidats qui envoient seulement un CV. Pour une candidature en ligne, un court message de motivation joue le même rôle." },
+      { q: "Combien d'heures un étudiant peut-il travailler en Belgique en 2026 ?", a: "650 heures par année civile avec des cotisations réduites (cotisation de solidarité de 2,71 % pour l'étudiant). Au-delà, les cotisations sociales ordinaires s'appliquent." },
+      { q: "Où vérifier le nombre d'heures de job étudiant qu'il me reste ?", a: "Sur student@work, via le site ou l'application. Vous pouvez y télécharger une attestation à remettre à votre employeur." },
+      { q: "Que mettre dans une lettre quand on n'a aucune expérience ?", a: "Vos qualités illustrées par des exemples concrets tirés des études, d'un mouvement de jeunesse, d'un club sportif ou du bénévolat, et surtout vos disponibilités précises." },
+    ],
+    conclusion: "Une bonne lettre pour un job étudiant est courte, précise et personnalisée : elle montre que vous êtes fiable, disponible et motivé pour ce poste-là. Vérifiez votre solde d'heures sur student@work, joignez un CV simple et soigné, et adaptez chaque lettre à l'employeur. Créez votre CV gratuitement avec CVixeo ; avec Premium, vous pouvez aussi générer un premier jet de lettre adapté à l'offre, à personnaliser ensuite.",
+  },
+
+  {
+    slug: "salaire-minimum-belgique-2026",
+    title: "Salaire Minimum en Belgique en 2026 : Montant Brut, Évolution et Règles",
+    seoTitle: "Salaire minimum en Belgique 2026 : montant brut",
+    description: "Le salaire minimum belge (RMMMG) est de 2 233,61 € brut par mois depuis le 1er juillet 2026. Évolution, règles, minima sectoriels : l'essentiel.",
+    category: "OrganismesEmploi",
+    lang: "fr",
+    publishedAt: "2026-12-01",
+    readingTime: 7,
+    tags: ["salaire minimum Belgique", "salaire minimum 2026", "RMMMG", "revenu minimum mensuel moyen garanti", "CCT 43", "barème sectoriel"],
+    summary: [
+      "Depuis le 1er juillet 2026, le salaire minimum interprofessionnel (RMMMG) est de 2 233,61 € brut par mois pour un temps plein, à partir de 18 ans.",
+      "Il a augmenté trois fois en 2026 : 2 154,11 € en janvier, 2 189,81 € en avril (+35 €), puis 2 233,61 € en juillet après indexation.",
+      "C'est un plancher : la plupart des secteurs ont des barèmes plus élevés, fixés par leur commission paritaire.",
+      "Le montant est lié à l'indice des prix et augmente donc avec l'inflation.",
+    ],
+    intro: "En résumé : en Belgique, le salaire minimum interprofessionnel s'appelle le revenu minimum mensuel moyen garanti (RMMMG). Depuis le 1er juillet 2026, il s'élève à 2 233,61 € brut par mois pour un travailleur à temps plein de 18 ans et plus. C'est un plancher national : la plupart des secteurs appliquent des minima plus élevés, fixés par leur commission paritaire.\n\nCet article explique comment ce montant est fixé, comment il a évolué en 2026, à qui il s'applique et comment vérifier le minimum de votre secteur. Les montants cités proviennent du Conseil national du travail (CNT) et de l'ONSS. Chiffres à jour au 1er décembre 2026.",
+    sections: [
+      {
+        heading: "Le montant du salaire minimum en 2026",
+        body: `<p>Le revenu minimum mensuel moyen garanti, fixé par la convention collective de travail n° 43 du <a href="https://cnt-nar.be" target="_blank" rel="noopener noreferrer">Conseil national du travail</a>, a évolué trois fois en 2026 :</p>
+<ul>
+<li><strong>Du 1er janvier au 31 mars 2026 :</strong> 2 154,11 € brut par mois.</li>
+<li><strong>À partir du 1er avril 2026 :</strong> 2 189,81 € brut par mois, après une augmentation de 35 € brut décidée par les partenaires sociaux.</li>
+<li><strong>À partir du 1er juillet 2026 :</strong> <strong>2 233,61 € brut par mois</strong>, après une indexation de 2 %.</li>
+</ul>
+<p>Ces montants s'appliquent à un travailleur à temps plein de 18 ans et plus. Pour un temps partiel, le minimum est calculé au prorata des heures prestées.</p>`,
+      },
+      {
+        heading: "Brut et net : ce que vous touchez vraiment",
+        body: `<p>Le montant de 2 233,61 € est un salaire <strong>brut</strong>. Le net dépend de votre situation : cotisations sociales, précompte professionnel, situation familiale, enfants à charge. Pour les bas salaires, un mécanisme appelé <strong>bonus à l'emploi</strong> réduit les cotisations sociales personnelles, ce qui augmente le net par rapport à un calcul classique.</p>
+<p>Pour connaître votre net exact, utilisez un simulateur de salaire ou demandez une estimation au service du personnel ou à votre secrétariat social. Méfiez-vous des montants nets « universels » : ils ne valent que pour une situation type.</p>`,
+      },
+      {
+        heading: "Un plancher : les barèmes sectoriels sont souvent plus élevés",
+        body: `<p>Le RMMMG ne s'applique que si votre secteur n'a pas fixé de minimum plus élevé. Or, en Belgique, chaque secteur est rattaché à une <strong>commission paritaire</strong> (CP), qui négocie ses propres barèmes. La plupart prévoient des minima supérieurs au RMMMG, qui augmentent souvent avec l'ancienneté ou la catégorie de fonction.</p>
+<p>Pour connaître le minimum qui s'applique à vous :</p>
+<ol>
+<li>Trouvez le numéro de votre commission paritaire : il figure sur votre contrat de travail ou votre fiche de paie.</li>
+<li>Consultez les barèmes de cette commission sur le site du <a href="https://emploi.belgique.be" target="_blank" rel="noopener noreferrer">SPF Emploi, Travail et Concertation sociale</a>, ou demandez-les à votre syndicat.</li>
+</ol>`,
+      },
+      {
+        heading: "Pourquoi le salaire minimum augmente",
+        body: `<p>Deux mécanismes font évoluer le salaire minimum :</p>
+<ul>
+<li><strong>L'indexation automatique</strong> : le montant est lié à l'indice des prix à la consommation. Quand l'inflation dépasse un certain seuil, il est augmenté, comme en juillet 2026 (+2 %).</li>
+<li><strong>Les augmentations négociées</strong> : les partenaires sociaux, au sein du Conseil national du travail, peuvent décider de hausses supplémentaires, comme les 35 € brut ajoutés en avril 2026.</li>
+</ul>
+<p>Le montant peut donc encore changer en 2027 ; cet article sera mis à jour lors des prochaines adaptations.</p>`,
+      },
+      {
+        heading: "Salaire minimum et recherche d'emploi",
+        body: `<p>Connaître le salaire minimum et le barème de votre secteur vous aide à évaluer une offre et à négocier. Avant un entretien, vérifiez le barème de la commission paritaire du poste visé : une proposition inférieure n'est pas légale. Pour préparer votre recherche, consultez aussi nos guides sur <a href="/fr/careers/forem-actiris-vdab-quel-organisme-choisir">les services régionaux de l'emploi</a> et sur <a href="/fr/careers/chomage-belgique-2026-taux-statistiques-mesures">le chômage en Belgique en 2026</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: "Quel est le salaire minimum en Belgique en 2026 ?", a: "Depuis le 1er juillet 2026, le revenu minimum mensuel moyen garanti (RMMMG) est de 2 233,61 € brut par mois pour un travailleur à temps plein de 18 ans et plus. Il était de 2 189,81 € d'avril à juin et de 2 154,11 € de janvier à mars 2026." },
+      { q: "Le salaire minimum est-il le même dans tous les secteurs ?", a: "Non. Le RMMMG est un plancher interprofessionnel. La plupart des secteurs ont des barèmes plus élevés, fixés par leur commission paritaire." },
+      { q: "Combien fait le salaire minimum en net ?", a: "Cela dépend de votre situation personnelle et familiale. Le bonus à l'emploi réduit les cotisations sur les bas salaires. Utilisez un simulateur ou demandez une estimation à votre employeur ou à votre secrétariat social." },
+      { q: "Qui fixe le salaire minimum en Belgique ?", a: "Les partenaires sociaux, au sein du Conseil national du travail, par la convention collective de travail n° 43. Le montant est en plus indexé automatiquement selon l'évolution des prix." },
+    ],
+    conclusion: "Le salaire minimum belge s'élève à 2 233,61 € brut par mois depuis le 1er juillet 2026, mais c'est le barème de votre commission paritaire qui fixe le minimum réel de votre secteur, souvent plus élevé. Vérifiez-le avant de signer un contrat ou de négocier une offre. Et pour décrocher un poste mieux rémunéré, un CV adapté à chaque offre reste votre meilleur atout : créez le vôtre avec CVixeo.",
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
