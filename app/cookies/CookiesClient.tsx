@@ -133,7 +133,7 @@ function CookiesEN() {
         <Section id="contact" title="8. Contact">
           <p>For questions about this Cookie Policy, please contact us:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>Email: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Email: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contact form: <Link href="/contact" className="text-green-700 underline">cvixeo.com/contact</Link></p>
           </div>
         </Section>
@@ -221,7 +221,7 @@ function CookiesFR() {
         <Section id="contact" title="8. Contact">
           <p>Pour toute question concernant cette Politique de cookies, veuillez nous contacter :</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail : <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail : <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Formulaire de contact : <Link href="/fr/contact" className="text-green-700 underline">cvixeo.com/fr/contact</Link></p>
           </div>
         </Section>
@@ -309,7 +309,7 @@ function CookiesNL() {
         <Section id="contact" title="8. Contact">
           <p>Voor vragen over dit Cookiebeleid, contacteer ons:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contactformulier: <Link href="/nl/contact" className="text-green-700 underline">cvixeo.com/nl/contact</Link></p>
           </div>
         </Section>

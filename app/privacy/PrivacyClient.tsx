@@ -60,7 +60,7 @@ function PrivacyEN() {
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
             <p><strong>CVixeo</strong></p>
             <p>Website: cvixeo.com</p>
-            <p>Contact: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Contact: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
           </div>
           <p>For any data protection matters, you may contact us at the email address above.</p>
         </Section>
@@ -80,7 +80,7 @@ function PrivacyEN() {
           <p><strong>Performance of a contract (Art. 6(1)(b)):</strong> Processing necessary to provide you with the Service — creating your account, storing your CVs, processing your subscription.</p>
           <p><strong>Legitimate interests (Art. 6(1)(f)):</strong> Improving and securing the Service, preventing fraud, and understanding how our users interact with features. We only rely on legitimate interests where they are not overridden by your fundamental rights.</p>
           <p><strong>Consent (Art. 6(1)(a)):</strong> Where we send promotional or marketing communications. You may withdraw consent at any time by unsubscribing or contacting us.</p>
-          <p><strong>Legal obligation (Art. 6(1)(c)):</strong> Retaining financial records and transaction data as required by applicable tax and accounting law (typically 7 years in France and the EU).</p>
+          <p><strong>Legal obligation (Art. 6(1)(c)):</strong> Retaining financial records and transaction data as required by applicable tax and accounting law (typically 7 years in Belgium and the EU).</p>
         </Section>
 
         <Section id="purposes" title="4. Purposes of Processing">
@@ -140,11 +140,11 @@ function PrivacyEN() {
             <li><strong>Right to object (Art. 21):</strong> You may object to processing based on legitimate interests, including profiling.</li>
             <li><strong>Right not to be subject to automated decision-making (Art. 22):</strong> We do not use your personal data for solely automated decisions that produce legal or similarly significant effects.</li>
           </ul>
-          <p>To exercise any of these rights, please contact us at <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. We will respond within 30 days as required by the GDPR. We may need to verify your identity before processing your request.</p>
+          <p>To exercise any of these rights, please contact us at <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a>. We will respond within 30 days as required by the GDPR. We may need to verify your identity before processing your request.</p>
         </Section>
 
         <Section id="complaints" title="9. Right to Lodge a Complaint">
-          <p>If you believe we have not handled your personal data in accordance with the GDPR, you have the right to lodge a complaint with your national data protection supervisory authority. If you are located in France, this is the <strong>Commission Nationale de l'Informatique et des Libertés (CNIL)</strong> at <a href="https://www.cnil.fr" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>. If you are located elsewhere in the EU, your relevant national DPA can be found at the European Data Protection Board's website.</p>
+          <p>If you believe we have not handled your personal data in accordance with the GDPR, you have the right to lodge a complaint with your national data protection supervisory authority. Our lead authority is the Belgian <strong>Data Protection Authority (Autorité de protection des données / Gegevensbeschermingsautoriteit)</strong> at <a href="https://www.dataprotectionauthority.be" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">www.dataprotectionauthority.be</a>. If you are located elsewhere in the EU, your relevant national DPA can be found at the European Data Protection Board's website.</p>
           <p>We would appreciate the opportunity to address any concern before you contact a supervisory authority, so please reach out to us first.</p>
         </Section>
 
@@ -164,7 +164,7 @@ function PrivacyEN() {
         <Section id="contact" title="13. Contact">
           <p>For any questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>Email: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Email: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contact form: <Link href="/contact" className="text-green-700 underline">cvixeo.com/contact</Link></p>
           </div>
         </Section>
@@ -186,7 +186,7 @@ function PrivacyFR() {
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
             <p><strong>CVixeo</strong></p>
             <p>Site web : cvixeo.com</p>
-            <p>Contact : <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Contact : <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
           </div>
           <p>Pour toute question relative à la protection des données, vous pouvez nous contacter à l'adresse e-mail ci-dessus.</p>
         </Section>
@@ -206,7 +206,7 @@ function PrivacyFR() {
           <p><strong>Exécution d'un contrat (Art. 6(1)(b)) :</strong> Traitement nécessaire pour vous fournir le Service — création de votre compte, stockage de vos CV, traitement de votre abonnement.</p>
           <p><strong>Intérêts légitimes (Art. 6(1)(f)) :</strong> Amélioration et sécurisation du Service, prévention de la fraude et compréhension de l'usage des fonctionnalités par nos utilisateurs. Nous ne nous appuyons sur cette base que lorsqu'elle n'est pas supplantée par vos droits fondamentaux.</p>
           <p><strong>Consentement (Art. 6(1)(a)) :</strong> Lorsque nous envoyons des communications promotionnelles ou marketing. Vous pouvez retirer votre consentement à tout moment en vous désabonnant ou en nous contactant.</p>
-          <p><strong>Obligation légale (Art. 6(1)(c)) :</strong> Conservation des documents financiers et des données de transaction comme l'exigent les législations fiscale et comptable applicables (généralement 7 ans en France et dans l'UE).</p>
+          <p><strong>Obligation légale (Art. 6(1)(c)) :</strong> Conservation des documents financiers et des données de transaction comme l'exigent les législations fiscale et comptable applicables (généralement 7 ans en Belgique et dans l'UE).</p>
         </Section>
 
         <Section id="purposes" title="4. Finalités du traitement">
@@ -266,11 +266,11 @@ function PrivacyFR() {
             <li><strong>Droit d'opposition (Art. 21) :</strong> Vous pouvez vous opposer au traitement fondé sur l'intérêt légitime, y compris le profilage.</li>
             <li><strong>Droit de ne pas faire l'objet d'une décision individuelle automatisée (Art. 22) :</strong> Nous n'utilisons pas vos données personnelles pour des décisions uniquement automatisées produisant des effets juridiques ou vous affectant de manière significative.</li>
           </ul>
-          <p>Pour exercer l'un de ces droits, veuillez nous contacter à <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. Nous répondrons dans un délai de 30 jours, conformément au RGPD. Nous pourrons avoir besoin de vérifier votre identité avant de traiter votre demande.</p>
+          <p>Pour exercer l'un de ces droits, veuillez nous contacter à <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a>. Nous répondrons dans un délai de 30 jours, conformément au RGPD. Nous pourrons avoir besoin de vérifier votre identité avant de traiter votre demande.</p>
         </Section>
 
         <Section id="complaints" title="9. Droit d'introduire une réclamation">
-          <p>Si vous estimez que nous n'avons pas traité vos données personnelles conformément au RGPD, vous avez le droit d'introduire une réclamation auprès de votre autorité de contrôle nationale. Si vous résidez en France, il s'agit de la <strong>Commission Nationale de l'Informatique et des Libertés (CNIL)</strong>, à l'adresse <a href="https://www.cnil.fr" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>. Si vous résidez ailleurs dans l'UE, votre autorité de contrôle nationale figure sur le site du Comité européen de la protection des données.</p>
+          <p>Si vous estimez que nous n'avons pas traité vos données personnelles conformément au RGPD, vous avez le droit d'introduire une réclamation auprès de votre autorité de contrôle nationale. En Belgique, il s'agit de l'<strong>Autorité de protection des données (APD)</strong>, à l'adresse <a href="https://www.autoriteprotectiondonnees.be" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">www.autoriteprotectiondonnees.be</a>. Si vous résidez ailleurs dans l'UE, votre autorité de contrôle nationale figure sur le site du Comité européen de la protection des données.</p>
           <p>Nous serions ravis de pouvoir résoudre toute préoccupation avant que vous ne contactiez une autorité de contrôle — n'hésitez pas à nous contacter en premier lieu.</p>
         </Section>
 
@@ -290,7 +290,7 @@ function PrivacyFR() {
         <Section id="contact" title="13. Contact">
           <p>Pour toute question ou préoccupation concernant cette Politique de confidentialité ou nos pratiques en matière de données, veuillez nous contacter :</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail : <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail : <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Formulaire de contact : <Link href="/fr/contact" className="text-green-700 underline">cvixeo.com/fr/contact</Link></p>
           </div>
         </Section>
@@ -312,7 +312,7 @@ function PrivacyNL() {
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
             <p><strong>CVixeo</strong></p>
             <p>Website: cvixeo.com</p>
-            <p>Contact: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Contact: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
           </div>
           <p>Voor alle vragen over gegevensbescherming kun je ons contacteren op bovenstaand e-mailadres.</p>
         </Section>
@@ -392,7 +392,7 @@ function PrivacyNL() {
             <li><strong>Recht van bezwaar (Art. 21):</strong> Je kunt bezwaar maken tegen verwerking op basis van gerechtvaardigd belang, met inbegrip van profilering.</li>
             <li><strong>Recht om niet onderworpen te worden aan geautomatiseerde besluitvorming (Art. 22):</strong> We gebruiken je persoonsgegevens niet voor uitsluitend geautomatiseerde beslissingen die rechtsgevolgen hebben of je op vergelijkbare wijze aanzienlijk treffen.</li>
           </ul>
-          <p>Om een van deze rechten uit te oefenen, contacteer je ons op <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. We antwoorden binnen 30 dagen, zoals vereist door de AVG. We kunnen je identiteit moeten verifiëren voordat we je verzoek behandelen.</p>
+          <p>Om een van deze rechten uit te oefenen, contacteer je ons op <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a>. We antwoorden binnen 30 dagen, zoals vereist door de AVG. We kunnen je identiteit moeten verifiëren voordat we je verzoek behandelen.</p>
         </Section>
 
         <Section id="complaints" title="9. Recht om een klacht in te dienen">
@@ -416,7 +416,7 @@ function PrivacyNL() {
         <Section id="contact" title="13. Contact">
           <p>Voor vragen of opmerkingen over dit Privacybeleid of onze omgang met gegevens, kun je ons contacteren:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contactformulier: <Link href="/nl/contact" className="text-green-700 underline">cvixeo.com/nl/contact</Link></p>
           </div>
         </Section>

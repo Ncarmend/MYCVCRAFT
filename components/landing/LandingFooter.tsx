@@ -66,6 +66,7 @@ export function LandingFooter() {
               <Link href={href("/about")} className="transition-colors duration-150 hover:text-white">{T.about}</Link>
               <Link href={href("/privacy")} className="transition-colors duration-150 hover:text-white">{T.privacy}</Link>
               <Link href={href("/terms")} className="transition-colors duration-150 hover:text-white">{T.terms}</Link>
+              <Link href={href("/refund")} className="transition-colors duration-150 hover:text-white">{T.refund}</Link>
               <Link href={href("/cookies")} className="transition-colors duration-150 hover:text-white">{T.cookies}</Link>
               <Link href={href("/legal")} className="transition-colors duration-150 hover:text-white">{T.legalNotice}</Link>
             </div>

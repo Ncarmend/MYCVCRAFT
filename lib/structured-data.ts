@@ -28,11 +28,11 @@ export function organizationNode(): Node {
     name: SITE_NAME,
     url: `${SITE_URL}/`,
     logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
-    email: "support@cvixeo.com",
+    email: "info@cvixeo.com",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
-      email: "support@cvixeo.com",
+      email: "info@cvixeo.com",
       url: `${SITE_URL}/contact`,
       availableLanguage: ["English", "French", "Dutch"],
     },

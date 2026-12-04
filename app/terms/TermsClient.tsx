@@ -32,7 +32,7 @@ export function TermsClient() {
             {lang === "fr" ? "Conditions d'utilisation" : lang === "nl" ? "Gebruiksvoorwaarden" : "Terms of Use"}
           </h1>
           <p className="mt-2 text-xs text-slate-400">
-            {lang === "fr" ? "Dernière mise à jour : juillet 2026 · S'applique à cvixeo.com" : lang === "nl" ? "Laatst bijgewerkt: juli 2026 · Van toepassing op cvixeo.com" : "Last updated: July 2026 · Applies to cvixeo.com"}
+            {lang === "fr" ? "Dernière mise à jour : décembre 2026 · S'applique à cvixeo.com" : lang === "nl" ? "Laatst bijgewerkt: december 2026 · Van toepassing op cvixeo.com" : "Last updated: December 2026 · Applies to cvixeo.com"}
           </p>
         </div>
       </div>
@@ -89,7 +89,7 @@ function TermsEN() {
           <ul className="ml-4 list-disc space-y-1">
             <li>Provide accurate, current, and complete information during registration.</li>
             <li>Maintain the confidentiality of your password and account credentials.</li>
-            <li>Notify us immediately at <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a> of any unauthorised access to your account.</li>
+            <li>Notify us immediately at <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> of any unauthorised access to your account.</li>
             <li>Take responsibility for all activities that occur under your account.</li>
           </ul>
           <p>We are not liable for any loss or damage arising from your failure to maintain account security.</p>
@@ -102,12 +102,12 @@ function TermsEN() {
           <p><strong>Annual Premium Subscription:</strong> Billed at €108 per year (equivalent to €9/month, a 25% saving). Continues until cancelled.</p>
           <p>Subscriptions renew automatically unless cancelled before the renewal date. You may cancel at any time via your Account Settings. Access continues until the end of the current paid period.</p>
           <p>All prices include applicable VAT where required by law.</p>
+          <p><strong>Payments and Merchant of Record:</strong> Our order process is conducted by our online reseller <strong>Paddle.com</strong>. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries related to payments and handles returns and refunds. Your purchase is also subject to <a href="https://www.paddle.com/legal/checkout-buyer-terms" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">Paddle&apos;s Buyer Terms</a>.</p>
         </Section>
 
         <Section id="refunds" title="6. Refund Policy">
-          <p><strong>Monthly and Annual Subscriptions</strong> include a <strong>14-day money-back guarantee</strong> from the date of the first payment. If you are not satisfied for any reason, contact us within 14 days of payment and we will issue a full refund, no questions asked.</p>
-          <p><strong>7-Day Premium Pass:</strong> Due to the short nature of the pass, refunds are available within 48 hours of purchase if no Premium features have been used.</p>
-          <p>To request a refund, contact <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. Refunds are processed within 5 to 10 business days.</p>
+          <p>All paid plans (7-Day Premium Pass, Monthly and Annual Subscriptions) include a <strong>14-day money-back guarantee</strong> from the date of purchase. If you are not satisfied for any reason, you can request a full refund within 14 days, no questions asked.</p>
+          <p>Refunds are processed by Paddle, our Merchant of Record, to the original payment method. To request one, contact <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> or reach Paddle directly via <a href="https://paddle.net" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">paddle.net</a>. Full details are in our <Link href="/refund" className="text-green-700 underline">Refund Policy</Link>.</p>
         </Section>
 
         <Section id="acceptable-use" title="7. Acceptable Use">
@@ -149,7 +149,7 @@ function TermsEN() {
             <li>CVixeo's total cumulative liability to you for any claim arising out of or relating to the Service shall not exceed the amount you paid to us in the 12 months preceding the claim.</li>
             <li>We are not liable for any indirect, incidental, special, consequential, or punitive damages.</li>
           </ul>
-          <p>Nothing in these Terms excludes liability for fraud, death or personal injury caused by negligence, or any other liability that cannot be lawfully excluded under French or EU law.</p>
+          <p>Nothing in these Terms excludes liability for fraud, death or personal injury caused by negligence, or any other liability that cannot be lawfully excluded under Belgian or EU law.</p>
         </Section>
 
         <Section id="indemnification" title="12. Indemnification">
@@ -162,8 +162,8 @@ function TermsEN() {
         </Section>
 
         <Section id="governing-law" title="14. Governing Law and Dispute Resolution">
-          <p>These Terms are governed by and construed in accordance with the laws of <strong>France</strong>, without regard to its conflict of law provisions. The EU's mandatory consumer protection provisions apply where you are an EU consumer.</p>
-          <p>In the event of a dispute, we encourage you to contact us first to seek an amicable resolution. If a dispute cannot be resolved, it will be subject to the exclusive jurisdiction of the courts of France, unless applicable EU law requires otherwise.</p>
+          <p>These Terms are governed by and construed in accordance with the laws of <strong>Belgium</strong>, without regard to its conflict of law provisions. The EU's mandatory consumer protection provisions apply where you are an EU consumer.</p>
+          <p>In the event of a dispute, we encourage you to contact us first to seek an amicable resolution. If a dispute cannot be resolved, it will be subject to the jurisdiction of the courts of Belgium, unless applicable EU law requires otherwise.</p>
           <p>EU consumers also have the right to use the EU Online Dispute Resolution platform at <a href="https://ec.europa.eu/consumers/odr" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">ec.europa.eu/consumers/odr</a>.</p>
         </Section>
 
@@ -174,7 +174,7 @@ function TermsEN() {
         <Section id="contact" title="16. Contact">
           <p>For questions about these Terms of Use, please contact:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>Email: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>Email: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contact form: <Link href="/contact" className="text-green-700 underline">cvixeo.com/contact</Link></p>
           </div>
         </Section>
@@ -225,7 +225,7 @@ function TermsFR() {
           <ul className="ml-4 list-disc space-y-1">
             <li>Fournir des informations exactes, à jour et complètes lors de l'inscription.</li>
             <li>Préserver la confidentialité de votre mot de passe et de vos identifiants de compte.</li>
-            <li>Nous informer immédiatement à <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a> de tout accès non autorisé à votre compte.</li>
+            <li>Nous informer immédiatement à <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> de tout accès non autorisé à votre compte.</li>
             <li>Assumer la responsabilité de toutes les activités effectuées via votre compte.</li>
           </ul>
           <p>Nous ne sommes pas responsables des pertes ou dommages résultant de votre manquement à préserver la sécurité de votre compte.</p>
@@ -238,12 +238,12 @@ function TermsFR() {
           <p><strong>Abonnement Premium annuel :</strong> Facturé 108 € par an (équivalent à 9 €/mois, soit 25 % d'économie). Se poursuit jusqu'à résiliation.</p>
           <p>Les abonnements se renouvellent automatiquement sauf annulation avant la date de renouvellement. Vous pouvez annuler à tout moment depuis les paramètres de votre compte. L'accès se poursuit jusqu'à la fin de la période payée en cours.</p>
           <p>Tous les prix incluent la TVA applicable lorsque la loi l'exige.</p>
+          <p><strong>Paiements et vendeur officiel :</strong> Le processus de commande est assuré par notre revendeur en ligne <strong>Paddle.com</strong>. Paddle.com est le « Merchant of Record » (vendeur officiel) pour toutes nos commandes. Paddle traite toutes les demandes du service client liées aux paiements ainsi que les retours et remboursements. Votre achat est également soumis aux <a href="https://www.paddle.com/legal/checkout-buyer-terms" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">conditions acheteur de Paddle</a>.</p>
         </Section>
 
         <Section id="refunds" title="6. Politique de remboursement">
-          <p>Les <strong>abonnements mensuels et annuels</strong> bénéficient d'une <strong>garantie de remboursement de 14 jours</strong> à compter de la date du premier paiement. Si vous n'êtes pas satisfait pour quelque raison que ce soit, contactez-nous dans les 14 jours suivant le paiement et nous procéderons à un remboursement intégral, sans justification à fournir.</p>
-          <p><strong>Pass Premium 7 jours :</strong> En raison de sa courte durée, ce pass est remboursable dans les 48 heures suivant l'achat si aucune fonctionnalité Premium n'a été utilisée.</p>
-          <p>Pour demander un remboursement, contactez <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. Les remboursements sont traités sous 5 à 10 jours ouvrés.</p>
+          <p>Toutes les offres payantes (Pass Premium 7 jours, abonnements mensuel et annuel) bénéficient d'une <strong>garantie de remboursement de 14 jours</strong> à compter de la date d'achat. Si vous n'êtes pas satisfait pour quelque raison que ce soit, vous pouvez demander un remboursement intégral dans les 14 jours, sans justification à fournir.</p>
+          <p>Les remboursements sont effectués par Paddle, notre vendeur officiel, sur le moyen de paiement d'origine. Pour en demander un, contactez <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> ou adressez-vous directement à Paddle via <a href="https://paddle.net" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">paddle.net</a>. Tous les détails figurent dans notre <Link href="/fr/refund" className="text-green-700 underline">Politique de remboursement</Link>.</p>
         </Section>
 
         <Section id="acceptable-use" title="7. Utilisation acceptable">
@@ -285,7 +285,7 @@ function TermsFR() {
             <li>La responsabilité cumulée totale de CVixeo envers vous pour toute réclamation liée au Service ne pourra excéder le montant que vous nous avez versé au cours des 12 mois précédant la réclamation.</li>
             <li>Nous ne sommes pas responsables des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs.</li>
           </ul>
-          <p>Rien dans ces Conditions n'exclut la responsabilité en cas de fraude, de décès ou de blessure corporelle causés par négligence, ni toute autre responsabilité qui ne peut être légalement exclue en vertu du droit français ou européen.</p>
+          <p>Rien dans ces Conditions n'exclut la responsabilité en cas de fraude, de décès ou de blessure corporelle causés par négligence, ni toute autre responsabilité qui ne peut être légalement exclue en vertu du droit belge ou européen.</p>
         </Section>
 
         <Section id="indemnification" title="12. Indemnisation">
@@ -298,8 +298,8 @@ function TermsFR() {
         </Section>
 
         <Section id="governing-law" title="14. Droit applicable et résolution des litiges">
-          <p>Ces Conditions sont régies et interprétées conformément au droit <strong>français</strong>, sans égard aux principes de conflits de lois. Les dispositions impératives de protection des consommateurs de l'UE s'appliquent lorsque vous êtes un consommateur européen.</p>
-          <p>En cas de litige, nous vous encourageons à nous contacter en premier lieu afin de rechercher une résolution amiable. Si un litige ne peut être résolu, il relèvera de la compétence exclusive des tribunaux français, sauf disposition contraire du droit de l'UE applicable.</p>
+          <p>Ces Conditions sont régies et interprétées conformément au droit <strong>belge</strong>, sans égard aux principes de conflits de lois. Les dispositions impératives de protection des consommateurs de l'UE s'appliquent lorsque vous êtes un consommateur européen.</p>
+          <p>En cas de litige, nous vous encourageons à nous contacter en premier lieu afin de rechercher une résolution amiable. Si un litige ne peut être résolu, il relèvera de la compétence des tribunaux belges, sauf disposition contraire du droit de l'UE applicable.</p>
           <p>Les consommateurs européens ont également le droit d'utiliser la plateforme européenne de règlement en ligne des litiges à l'adresse <a href="https://ec.europa.eu/consumers/odr" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">ec.europa.eu/consumers/odr</a>.</p>
         </Section>
 
@@ -310,7 +310,7 @@ function TermsFR() {
         <Section id="contact" title="16. Contact">
           <p>Pour toute question concernant ces Conditions d'utilisation, veuillez contacter :</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail : <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail : <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Formulaire de contact : <Link href="/fr/contact" className="text-green-700 underline">cvixeo.com/fr/contact</Link></p>
           </div>
         </Section>
@@ -361,7 +361,7 @@ function TermsNL() {
           <ul className="ml-4 list-disc space-y-1">
             <li>Nauwkeurige, actuele en volledige informatie te verstrekken bij de registratie.</li>
             <li>De vertrouwelijkheid van je wachtwoord en accountgegevens te bewaren.</li>
-            <li>Ons onmiddellijk te informeren via <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a> bij ongeoorloofde toegang tot je account.</li>
+            <li>Ons onmiddellijk te informeren via <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> bij ongeoorloofde toegang tot je account.</li>
             <li>De verantwoordelijkheid te dragen voor alle activiteiten die via je account plaatsvinden.</li>
           </ul>
           <p>We zijn niet aansprakelijk voor verlies of schade als gevolg van het niet beveiligen van je account.</p>
@@ -374,12 +374,12 @@ function TermsNL() {
           <p><strong>Jaarlijks Premium-abonnement:</strong> Gefactureerd aan €108 per jaar (gelijk aan €9/maand, een besparing van 25%). Loopt door tot opzegging.</p>
           <p>Abonnementen worden automatisch verlengd tenzij ze voor de verlengingsdatum worden opgezegd. Je kunt op elk moment opzeggen via je accountinstellingen. Toegang blijft behouden tot het einde van de lopende betaalde periode.</p>
           <p>Alle prijzen zijn inclusief de toepasselijke btw waar wettelijk vereist.</p>
+          <p><strong>Betalingen en Merchant of Record:</strong> Ons bestelproces wordt uitgevoerd door onze online wederverkoper <strong>Paddle.com</strong>. Paddle.com is de Merchant of Record (officiële verkoper) voor al onze bestellingen. Paddle behandelt alle klantvragen over betalingen en verzorgt retouren en terugbetalingen. Je aankoop valt ook onder de <a href="https://www.paddle.com/legal/checkout-buyer-terms" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">kopersvoorwaarden van Paddle</a>.</p>
         </Section>
 
         <Section id="refunds" title="6. Terugbetalingsbeleid">
-          <p><strong>Maandelijkse en jaarlijkse abonnementen</strong> genieten een <strong>niet-goed-geld-terug-garantie van 14 dagen</strong> vanaf de datum van de eerste betaling. Als je om welke reden dan ook niet tevreden bent, contacteer ons binnen 14 dagen na betaling en we betalen je volledig terug, zonder vragen.</p>
-          <p><strong>7-dagen Premium Pas:</strong> Vanwege de korte duur van deze pas is terugbetaling mogelijk binnen 48 uur na aankoop, op voorwaarde dat er geen Premium-functies gebruikt zijn.</p>
-          <p>Om een terugbetaling aan te vragen, contacteer <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a>. Terugbetalingen worden binnen 5 tot 10 werkdagen verwerkt.</p>
+          <p>Alle betaalde formules (7-dagen Premium Pas, maandelijkse en jaarlijkse abonnementen) genieten een <strong>niet-goed-geld-terug-garantie van 14 dagen</strong> vanaf de aankoopdatum. Als je om welke reden dan ook niet tevreden bent, kun je binnen 14 dagen een volledige terugbetaling aanvragen, zonder vragen.</p>
+          <p>Terugbetalingen worden uitgevoerd door Paddle, onze Merchant of Record, naar het oorspronkelijke betaalmiddel. Contacteer hiervoor <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a> of neem rechtstreeks contact op met Paddle via <a href="https://paddle.net" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">paddle.net</a>. Alle details vind je in ons <Link href="/nl/refund" className="text-green-700 underline">Terugbetalingsbeleid</Link>.</p>
         </Section>
 
         <Section id="acceptable-use" title="7. Aanvaardbaar gebruik">
@@ -434,8 +434,8 @@ function TermsNL() {
         </Section>
 
         <Section id="governing-law" title="14. Toepasselijk recht en geschillenbeslechting">
-          <p>Deze Voorwaarden worden beheerst door en geïnterpreteerd in overeenstemming met het recht van <strong>Frankrijk</strong>, ongeacht de bepalingen van internationaal privaatrecht. De dwingende consumentenbeschermingsbepalingen van de EU zijn van toepassing wanneer je een Europese consument bent.</p>
-          <p>Bij een geschil moedigen we je aan om ons eerst te contacteren om een minnelijke oplossing te zoeken. Als een geschil niet kan worden opgelost, valt het onder de exclusieve bevoegdheid van de Franse rechtbanken, tenzij het toepasselijke EU-recht anders vereist.</p>
+          <p>Deze Voorwaarden worden beheerst door en geïnterpreteerd in overeenstemming met het recht van <strong>België</strong>, ongeacht de bepalingen van internationaal privaatrecht. De dwingende consumentenbeschermingsbepalingen van de EU zijn van toepassing wanneer je een Europese consument bent.</p>
+          <p>Bij een geschil moedigen we je aan om ons eerst te contacteren om een minnelijke oplossing te zoeken. Als een geschil niet kan worden opgelost, valt het onder de bevoegdheid van de Belgische rechtbanken, tenzij het toepasselijke EU-recht anders vereist.</p>
           <p>Europese consumenten hebben ook het recht om gebruik te maken van het Europese platform voor onlinegeschillenbeslechting op <a href="https://ec.europa.eu/consumers/odr" className="text-green-700 underline" target="_blank" rel="noopener noreferrer">ec.europa.eu/consumers/odr</a>.</p>
         </Section>
 
@@ -446,7 +446,7 @@ function TermsNL() {
         <Section id="contact" title="16. Contact">
           <p>Voor vragen over deze Gebruiksvoorwaarden, contacteer:</p>
           <div className="rounded-lg bg-slate-50 px-4 py-3 text-xs ring-1 ring-slate-100">
-            <p>E-mail: <a href="mailto:support@cvixeo.com" className="text-green-700 underline">support@cvixeo.com</a></p>
+            <p>E-mail: <a href="mailto:info@cvixeo.com" className="text-green-700 underline">info@cvixeo.com</a></p>
             <p className="mt-1">Contactformulier: <Link href="/nl/contact" className="text-green-700 underline">cvixeo.com/nl/contact</Link></p>
           </div>
         </Section>
